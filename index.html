@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>打出来 · 语言拼写练习</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><h1>打出来</h1><p>认得不算会，打出来才算。英语 / 日语拼写练习</p></header>
+<nav>
+<button data-lang="en" class="active">英语</button><button data-lang="ja">日语</button>
+<button id="modeBtn">模式：看中文打</button><button id="wrongBtn">错题本 (<span id="wrongCount">0</span>)</button>
+<label class="import">导入题库<input id="file" type="file" accept=".csv,.tsv,.txt,.json" hidden></label>
+</nav>
+<section class="card">
+<div class="meta"><span id="progress"></span><span id="score"></span></div>
+<div id="prompt" class="prompt"></div><div id="hint" class="hint"></div>
+<div id="slots" class="slots" aria-label="拼写进度"></div>
+<input id="answer" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="在这里打字，回车检查">
+<div id="feedback"></div>
+<div class="row"><button id="speak">🔊 发音</button><button id="check" class="primary">检查</button><button id="show">看答案</button><button id="next">下一题 →</button></div>
+</section>
+<p class="note">发音用浏览器自带语音（iPhone / 安卓 / 电脑都能用，不用下载音频）。进度和错题只存在本机浏览器。题库格式见 README，可导入 CSV / TSV / JSON。</p>
+</main><script src="data/seed.js"></script><script src="app.js"></script></body></html>
