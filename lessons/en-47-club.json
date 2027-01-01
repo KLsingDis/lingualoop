@@ -1,0 +1,90 @@
+{
+  "id": "en-47-club",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "加入社团",
+  "goal": "说出想参加的活动，询问能否先体验。",
+  "phrases": [
+    [
+      "join",
+      "参加"
+    ],
+    [
+      "try",
+      "尝试"
+    ]
+  ],
+  "example": "I'd like to join the club. — 我想参加这个社团。",
+  "tip": "would like to 后接动词原形。把想加入换成想参观，用 visit。",
+  "practice": {
+    "listen": {
+      "source": "The art club meets on Tuesday. New members can visit on Friday.",
+      "prompt": "新人哪天能参观？",
+      "options": [
+        "周五",
+        "周二",
+        "周日"
+      ],
+      "answer": "周五"
+    },
+    "speak": {
+      "prompt": "告诉学长你想参观美术社。",
+      "model": "I'd like to visit the art club.",
+      "criteria": "明确想先参观，对象为美术社。"
+    },
+    "read": {
+      "source": "Dance club: room 2. Art club: room 5. Music club: hall.",
+      "prompt": "音乐社在哪儿？",
+      "options": [
+        "大厅",
+        "五号教室",
+        "二号教室"
+      ],
+      "answer": "大厅"
+    },
+    "write": {
+      "prompt": "给负责人发消息，你想加入音乐社。用 would like 和 music club。",
+      "answers": [
+        "I'd like to join the music club.",
+        "I would like to join the music club.",
+        "I’d like to join the music club."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The first class is free. Bring a towel, but you don't need a mat.",
+      "prompt": "必须自带什么？",
+      "options": [
+        "毛巾",
+        "垫子",
+        "两样都要"
+      ],
+      "answer": "毛巾"
+    },
+    "speak": {
+      "prompt": "问工作人员可以上一次体验课吗。",
+      "model": "Can I try a class?",
+      "criteria": "询问许可，表达先体验。"
+    },
+    "read": {
+      "source": "Trial lessons: call by Thursday. Email bookings are closed.",
+      "prompt": "怎么预约体验课？",
+      "options": [
+        "发邮件",
+        "打电话",
+        "两者都行"
+      ],
+      "answer": "打电话"
+    },
+    "write": {
+      "prompt": "给负责人发消息问能否参观舞蹈社。用 Can I 和 visit。",
+      "answers": [
+        "Can I visit the dance club?",
+        "Can I visit the dance club, please?",
+        "Can I please visit the dance club?"
+      ]
+    }
+  }
+}

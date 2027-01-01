@@ -30,7 +30,7 @@
   ],
   "example": "か ka · き ki · く ku · け ke · こ ko",
   "exampleAudio": "か、き、く、け、こ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "か",
@@ -103,6 +103,33 @@
       "answers": [
         "く"
       ]
+    }
+  },
+  "sounds": {
+    "か": {
+      "word": "かさ",
+      "gloss": "伞",
+      "compare": "が"
+    },
+    "き": {
+      "word": "きた",
+      "gloss": "北",
+      "compare": "ぎ"
+    },
+    "く": {
+      "word": "くも",
+      "gloss": "云",
+      "compare": "ぐ"
+    },
+    "け": {
+      "word": "けさ",
+      "gloss": "今早",
+      "compare": "げ"
+    },
+    "こ": {
+      "word": "こえ",
+      "gloss": "声音",
+      "compare": "ご"
     }
   }
 }

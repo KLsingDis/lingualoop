@@ -30,7 +30,7 @@
   ],
   "example": "ま ma · み mi · む mu · め me · も mo",
   "exampleAudio": "ま、み、む、め、も",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "ま",
@@ -103,6 +103,33 @@
       "answers": [
         "む"
       ]
+    }
+  },
+  "sounds": {
+    "ま": {
+      "word": "まど",
+      "gloss": "窗户",
+      "compare": "な"
+    },
+    "み": {
+      "word": "みず",
+      "gloss": "水",
+      "compare": "に"
+    },
+    "む": {
+      "word": "むし",
+      "gloss": "虫子",
+      "compare": "ぬ"
+    },
+    "め": {
+      "word": "めがね",
+      "gloss": "眼镜",
+      "compare": "ね"
+    },
+    "も": {
+      "word": "もも",
+      "gloss": "桃子",
+      "compare": "の"
     }
   }
 }

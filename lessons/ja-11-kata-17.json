@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-17",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名促音 · キテ キッテ カッタ",
+  "goal": "听辨促音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "キテ",
+      "片假名 · kite"
+    ],
+    [
+      "キッテ",
+      "片假名 · kitte"
+    ],
+    [
+      "カッタ",
+      "片假名 · katta"
+    ]
+  ],
+  "sounds": {
+    "キテ": {
+      "word": "キテ",
+      "gloss": "来",
+      "compare": "キッテ"
+    },
+    "キッテ": {
+      "word": "キッテ",
+      "gloss": "邮票",
+      "compare": "キテ"
+    },
+    "カッタ": {
+      "word": "カッタ",
+      "gloss": "买了",
+      "compare": "カタ"
+    }
+  },
+  "example": "キテ kite · キッテ kitte · カッタ katta",
+  "exampleAudio": "キテ、キッテ、カッタ",
+  "tip": "小っ／ッ占一拍，停住后再发下一个辅音。输入时重复下一辅音。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "キテ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "カッタ",
+        "キテ",
+        "キッテ"
+      ],
+      "answer": "キテ"
+    },
+    "speak": {
+      "prompt": "依次读出 キテ、カッタ",
+      "model": "キテ、カッタ",
+      "criteria": "核对读音、顺序和拍数，留意促音。"
+    },
+    "read": {
+      "source": "キッテ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "kitte",
+        "katta",
+        "kite"
+      ],
+      "answer": "kitte"
+    },
+    "write": {
+      "prompt": "用片假名输入 kite 对应的字形。",
+      "answers": [
+        "キテ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "キッテ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "キッテ",
+        "カッタ",
+        "キテ"
+      ],
+      "answer": "キッテ"
+    },
+    "speak": {
+      "prompt": "依次读出 キッテ、カッタ",
+      "model": "キッテ、カッタ",
+      "criteria": "核对读音、顺序和拍数，留意促音。"
+    },
+    "read": {
+      "source": "キテ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "katta",
+        "kite",
+        "kitte"
+      ],
+      "answer": "kite"
+    },
+    "write": {
+      "prompt": "用片假名输入 katta 对应的字形。",
+      "answers": [
+        "カッタ"
+      ]
+    }
+  }
+}

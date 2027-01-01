@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-08",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · シャ シュ ショ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "シャ",
+      "片假名 · sha"
+    ],
+    [
+      "シュ",
+      "片假名 · shu"
+    ],
+    [
+      "ショ",
+      "片假名 · sho"
+    ]
+  ],
+  "sounds": {
+    "シャ": {
+      "word": "シャシン",
+      "gloss": "照片",
+      "compare": "シヤ"
+    },
+    "シュ": {
+      "word": "シュミ",
+      "gloss": "爱好",
+      "compare": "シユ"
+    },
+    "ショ": {
+      "word": "トショカン",
+      "gloss": "图书馆",
+      "compare": "シヨ"
+    }
+  },
+  "example": "シャ sha · シュ shu · ショ sho",
+  "exampleAudio": "シャ、シュ、ショ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ショ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ショ",
+        "シャ",
+        "シュ"
+      ],
+      "answer": "ショ"
+    },
+    "speak": {
+      "prompt": "依次读出 ショ、シュ",
+      "model": "ショ、シュ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "シャ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "shu",
+        "sho",
+        "sha"
+      ],
+      "answer": "sha"
+    },
+    "write": {
+      "prompt": "用片假名输入 sho 对应的字形。",
+      "answers": [
+        "ショ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "シャ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "シュ",
+        "ショ",
+        "シャ"
+      ],
+      "answer": "シャ"
+    },
+    "speak": {
+      "prompt": "依次读出 シャ、シュ",
+      "model": "シャ、シュ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ショ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "sho",
+        "sha",
+        "shu"
+      ],
+      "answer": "sho"
+    },
+    "write": {
+      "prompt": "用片假名输入 shu 对应的字形。",
+      "answers": [
+        "シュ"
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "en-43-size",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "试穿后换尺码",
+  "goal": "表达太紧、太长并要求换另一件。",
+  "phrases": [
+    [
+      "too small",
+      "太小"
+    ],
+    [
+      "try on",
+      "试穿"
+    ]
+  ],
+  "example": "This shirt is too small. — 这件衬衫太小。",
+  "tip": "too 加形容词表示超出所需。要更大的用 bigger，要更小的用 smaller。",
+  "practice": {
+    "listen": {
+      "source": "The jacket fits, but the shirt is too big.",
+      "prompt": "什么太大了？",
+      "options": [
+        "夹克",
+        "衬衫",
+        "两件都大"
+      ],
+      "answer": "衬衫"
+    },
+    "speak": {
+      "prompt": "问能否试穿小一点的衬衫。",
+      "model": "Can I try on a smaller shirt?",
+      "criteria": "请求试穿，指定小一点的衬衫。"
+    },
+    "read": {
+      "source": "Blue coat: sleeves too short. Black coat: too heavy. Gray coat: fits well.",
+      "prompt": "哪个颜色合适？",
+      "options": [
+        "灰色",
+        "蓝色",
+        "黑色"
+      ],
+      "answer": "灰色"
+    },
+    "write": {
+      "prompt": "告诉店员这件夹克太大。用 this 和 too。",
+      "answers": [
+        "This jacket is too big.",
+        "This jacket is too large.",
+        "This jacket's too big.",
+        "This jacket’s too big."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The shoes are too tight. Do you have a larger size?",
+      "prompt": "顾客想怎么换？",
+      "options": [
+        "换大",
+        "换小",
+        "只换颜色"
+      ],
+      "answer": "换大"
+    },
+    "speak": {
+      "prompt": "告诉店员裤子太长，想看短一点的。",
+      "model": "These pants are too long. Do you have shorter ones?",
+      "criteria": "先说明裤长问题，再要短一点的。"
+    },
+    "read": {
+      "source": "Size guide: Small is out of stock. Medium and large are available.",
+      "prompt": "哪个尺码没有了？",
+      "options": [
+        "S",
+        "L",
+        "M"
+      ],
+      "answer": "S"
+    },
+    "write": {
+      "prompt": "问店员可以试穿这件外套吗。用 Can I 和 coat。",
+      "answers": [
+        "Can I try on this coat?",
+        "Can I try this coat on?",
+        "Can I try on this coat, please?"
+      ]
+    }
+  }
+}

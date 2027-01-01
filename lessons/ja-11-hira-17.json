@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-17",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名促音 · きて きって かった",
+  "goal": "听辨促音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "きて",
+      "平假名 · kite"
+    ],
+    [
+      "きって",
+      "平假名 · kitte"
+    ],
+    [
+      "かった",
+      "平假名 · katta"
+    ]
+  ],
+  "sounds": {
+    "きて": {
+      "word": "きて",
+      "gloss": "来",
+      "compare": "きって"
+    },
+    "きって": {
+      "word": "きって",
+      "gloss": "邮票",
+      "compare": "きて"
+    },
+    "かった": {
+      "word": "かった",
+      "gloss": "买了",
+      "compare": "かた"
+    }
+  },
+  "example": "きて kite · きって kitte · かった katta",
+  "exampleAudio": "きて、きって、かった",
+  "tip": "小っ／ッ占一拍，停住后再发下一个辅音。输入时重复下一辅音。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "きて",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "かった",
+        "きて",
+        "きって"
+      ],
+      "answer": "きて"
+    },
+    "speak": {
+      "prompt": "依次读出 きて、かった",
+      "model": "きて、かった",
+      "criteria": "核对读音、顺序和拍数，留意促音。"
+    },
+    "read": {
+      "source": "きって",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "kitte",
+        "katta",
+        "kite"
+      ],
+      "answer": "kitte"
+    },
+    "write": {
+      "prompt": "用平假名输入 kite 对应的字形。",
+      "answers": [
+        "きて"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "きって",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "きって",
+        "かった",
+        "きて"
+      ],
+      "answer": "きって"
+    },
+    "speak": {
+      "prompt": "依次读出 きって、かった",
+      "model": "きって、かった",
+      "criteria": "核对读音、顺序和拍数，留意促音。"
+    },
+    "read": {
+      "source": "きて",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "katta",
+        "kite",
+        "kitte"
+      ],
+      "answer": "kite"
+    },
+    "write": {
+      "prompt": "用平假名输入 katta 对应的字形。",
+      "answers": [
+        "かった"
+      ]
+    }
+  }
+}

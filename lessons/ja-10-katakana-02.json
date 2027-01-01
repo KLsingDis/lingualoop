@@ -30,7 +30,7 @@
   ],
   "example": "カ ka · キ ki · ク ku · ケ ke · コ ko",
   "exampleAudio": "カ、キ、ク、ケ、コ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "カ",
@@ -103,6 +103,33 @@
       "answers": [
         "ク"
       ]
+    }
+  },
+  "sounds": {
+    "カ": {
+      "word": "カサ",
+      "gloss": "伞",
+      "compare": "ガ"
+    },
+    "キ": {
+      "word": "キタ",
+      "gloss": "北",
+      "compare": "ギ"
+    },
+    "ク": {
+      "word": "クモ",
+      "gloss": "云",
+      "compare": "グ"
+    },
+    "ケ": {
+      "word": "ケサ",
+      "gloss": "今早",
+      "compare": "ゲ"
+    },
+    "コ": {
+      "word": "コエ",
+      "gloss": "声音",
+      "compare": "ゴ"
     }
   }
 }

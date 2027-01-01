@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-16",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · リャ リュ リョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "リャ",
+      "片假名 · rya"
+    ],
+    [
+      "リュ",
+      "片假名 · ryu"
+    ],
+    [
+      "リョ",
+      "片假名 · ryo"
+    ]
+  ],
+  "sounds": {
+    "リャ": {
+      "word": "リャク",
+      "gloss": "缩略",
+      "compare": "リヤ"
+    },
+    "リュ": {
+      "word": "リュウ",
+      "gloss": "龙",
+      "compare": "リユ"
+    },
+    "リョ": {
+      "word": "リョコウ",
+      "gloss": "旅行",
+      "compare": "リヨ"
+    }
+  },
+  "example": "リャ rya · リュ ryu · リョ ryo",
+  "exampleAudio": "リャ、リュ、リョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "リュ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "リュ",
+        "リョ",
+        "リャ"
+      ],
+      "answer": "リュ"
+    },
+    "speak": {
+      "prompt": "依次读出 リュ、リャ",
+      "model": "リュ、リャ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "リョ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "ryu",
+        "ryo",
+        "rya"
+      ],
+      "answer": "ryo"
+    },
+    "write": {
+      "prompt": "用片假名输入 ryu 对应的字形。",
+      "answers": [
+        "リュ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "リョ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "リャ",
+        "リュ",
+        "リョ"
+      ],
+      "answer": "リョ"
+    },
+    "speak": {
+      "prompt": "依次读出 リョ、リャ",
+      "model": "リョ、リャ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "リュ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "ryo",
+        "rya",
+        "ryu"
+      ],
+      "answer": "ryu"
+    },
+    "write": {
+      "prompt": "用片假名输入 rya 对应的字形。",
+      "answers": [
+        "リャ"
+      ]
+    }
+  }
+}

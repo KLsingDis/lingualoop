@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-18",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名长音 · ビル ビール ケーキ",
+  "goal": "听辨长音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ビル",
+      "片假名 · biru"
+    ],
+    [
+      "ビール",
+      "片假名 · bi-ru"
+    ],
+    [
+      "ケーキ",
+      "片假名 · ke-ki"
+    ]
+  ],
+  "sounds": {
+    "ビル": {
+      "word": "ビル",
+      "gloss": "大楼",
+      "compare": "ビール"
+    },
+    "ビール": {
+      "word": "ビール",
+      "gloss": "啤酒",
+      "compare": "ビル"
+    },
+    "ケーキ": {
+      "word": "ケーキ",
+      "gloss": "蛋糕",
+      "compare": "ケキ"
+    }
+  },
+  "example": "ビル biru · ビール bi-ru · ケーキ ke-ki",
+  "exampleAudio": "ビル、ビール、ケーキ",
+  "tip": "长音多占一拍。平假名留意元音，片假名用长音符号 ー，键入连字符。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ビル",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ビル",
+        "ビール",
+        "ケーキ"
+      ],
+      "answer": "ビル"
+    },
+    "speak": {
+      "prompt": "依次读出 ビル、ケーキ",
+      "model": "ビル、ケーキ",
+      "criteria": "核对读音、顺序和拍数，留意长音。"
+    },
+    "read": {
+      "source": "ビール",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "bi-ru",
+        "ke-ki",
+        "biru"
+      ],
+      "answer": "bi-ru"
+    },
+    "write": {
+      "prompt": "用片假名输入 biru 对应的字形。",
+      "answers": [
+        "ビル"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ビール",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ケーキ",
+        "ビル",
+        "ビール"
+      ],
+      "answer": "ビール"
+    },
+    "speak": {
+      "prompt": "依次读出 ビール、ケーキ",
+      "model": "ビール、ケーキ",
+      "criteria": "核对读音、顺序和拍数，留意长音。"
+    },
+    "read": {
+      "source": "ビル",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "ke-ki",
+        "biru",
+        "bi-ru"
+      ],
+      "answer": "biru"
+    },
+    "write": {
+      "prompt": "用片假名输入 ke-ki 对应的字形。",
+      "answers": [
+        "ケーキ"
+      ]
+    }
+  }
+}

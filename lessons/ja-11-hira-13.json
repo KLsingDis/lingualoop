@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-13",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名拗音 · びゃ びゅ びょ",
+  "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "びゃ",
+      "平假名 · bya"
+    ],
+    [
+      "びゅ",
+      "平假名 · byu"
+    ],
+    [
+      "びょ",
+      "平假名 · byo"
+    ]
+  ],
+  "sounds": {
+    "びゃ": {
+      "word": "さんびゃく",
+      "gloss": "三百",
+      "compare": "ひゃ"
+    },
+    "びゅ": {
+      "word": "びゅうびゅう",
+      "gloss": "大风呼啸",
+      "compare": "ひゅ"
+    },
+    "びょ": {
+      "word": "びょういん",
+      "gloss": "医院",
+      "compare": "ひょ"
+    }
+  },
+  "example": "びゃ bya · びゅ byu · びょ byo",
+  "exampleAudio": "びゃ、びゅ、びょ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "びゃ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "びゅ",
+        "びょ",
+        "びゃ"
+      ],
+      "answer": "びゃ"
+    },
+    "speak": {
+      "prompt": "依次读出 びゃ、びょ",
+      "model": "びゃ、びょ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "びゅ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "byu",
+        "byo",
+        "bya"
+      ],
+      "answer": "byu"
+    },
+    "write": {
+      "prompt": "用平假名输入 bya 对应的字形。",
+      "answers": [
+        "びゃ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "びゅ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "びゃ",
+        "びゅ",
+        "びょ"
+      ],
+      "answer": "びゅ"
+    },
+    "speak": {
+      "prompt": "依次读出 びゅ、びょ",
+      "model": "びゅ、びょ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "びゃ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "byo",
+        "bya",
+        "byu"
+      ],
+      "answer": "bya"
+    },
+    "write": {
+      "prompt": "用平假名输入 byo 对应的字形。",
+      "answers": [
+        "びょ"
+      ]
+    }
+  }
+}

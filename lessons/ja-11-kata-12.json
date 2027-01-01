@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-12",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · ヒャ ヒュ ヒョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ヒャ",
+      "片假名 · hya"
+    ],
+    [
+      "ヒュ",
+      "片假名 · hyu"
+    ],
+    [
+      "ヒョ",
+      "片假名 · hyo"
+    ]
+  ],
+  "sounds": {
+    "ヒャ": {
+      "word": "ヒャク",
+      "gloss": "一百",
+      "compare": "ヒヤ"
+    },
+    "ヒュ": {
+      "word": "ヒュウヒュウ",
+      "gloss": "风呼呼吹",
+      "compare": "ヒユ"
+    },
+    "ヒョ": {
+      "word": "ヒョウ",
+      "gloss": "豹",
+      "compare": "ヒヨ"
+    }
+  },
+  "example": "ヒャ hya · ヒュ hyu · ヒョ hyo",
+  "exampleAudio": "ヒャ、ヒュ、ヒョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ヒャ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ヒャ",
+        "ヒュ",
+        "ヒョ"
+      ],
+      "answer": "ヒャ"
+    },
+    "speak": {
+      "prompt": "依次读出 ヒャ、ヒョ",
+      "model": "ヒャ、ヒョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ヒュ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "hyu",
+        "hyo",
+        "hya"
+      ],
+      "answer": "hyu"
+    },
+    "write": {
+      "prompt": "用片假名输入 hya 对应的字形。",
+      "answers": [
+        "ヒャ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ヒュ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ヒョ",
+        "ヒャ",
+        "ヒュ"
+      ],
+      "answer": "ヒュ"
+    },
+    "speak": {
+      "prompt": "依次读出 ヒュ、ヒョ",
+      "model": "ヒュ、ヒョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ヒャ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "hyo",
+        "hya",
+        "hyu"
+      ],
+      "answer": "hya"
+    },
+    "write": {
+      "prompt": "用片假名输入 hyo 对应的字形。",
+      "answers": [
+        "ヒョ"
+      ]
+    }
+  }
+}

@@ -13,7 +13,7 @@ test('三条考试路线均有专项任务及换题复测', () => {
   }
 });
 
-test('两种语言各有二十五个生活场景，日常词和场景的每个播放入口都有音频', () => {
+test('两种语言各有五十个生活场景，日常词和场景的每个播放入口都有音频', () => {
   const fs = require('node:fs');
   const path = require('node:path');
   const window = {};
@@ -22,7 +22,8 @@ test('两种语言各有二十五个生活场景，日常词和场景的每个�
   }
   for (const [lang, locale] of [['en','en-US'],['ja','ja-JP']]) {
     const units = lessons.filter(l => l.lang === lang && (!l.track && l.level === '入门'));
-    assert.deepEqual(units.map(l => l.id.slice(3,5)), ['01','02','03','04','05','06','07','08','09','11','12','13','14','15','16','17','18','19','20','21','22','23','24','25','26']);
+    assert.deepEqual(units.map(l => l.id.slice(3,5)), ['01','02','03','04','05','06','07','08','09','11','12','13','14','15','16','17','18','19','20','21','22','23','24','25','26',
+      ...Array.from({ length: 25 }, (_, i) => String(31 + i))]);
     const texts = new Set(window.SEED[lang].map(row => row[0]));
     for (const unit of units) {
       for (const [word] of unit.phrases) texts.add(word);
@@ -60,7 +61,7 @@ test('寻找设施、确认库存和外送留言换题后，照搬初练句子�
   }
 });
 
-test('首月场景换题不能复用初练写句，17～26 的同轮材料不直接给出写句', () => {
+test('前两个月场景换题不能复用初练写句，17 起 的同轮材料不直接给出写句', () => {
   const Course = require('../course.js');
   const clean = s => s.normalize('NFKC').toLowerCase().replace(/[。.!?！？]+$/u, '');
   for (const u of lessons.filter(u => !u.track && u.level === '入门')) {
@@ -87,4 +88,28 @@ test('17～26 的两门语言不能照搬同一套选项位置', () => {
   assert.equal(en.length, 40);
   assert.equal(ja.length, 40);
   assert.ok(en.filter((x, i) => x === ja[i]).length < en.length / 2);
+});
+
+test('第二个月英日逐课配对，写句换信息，选择题不能跨语言照抄选项位置', () => {
+  const Course = require('../course.js');
+  const months = ['en', 'ja'].map(lang => lessons.filter(u => u.lang === lang && !u.track &&
+    Number(u.id.slice(3, 5)) >= 31 && Number(u.id.slice(3, 5)) <= 55));
+  assert.equal(months[0].length, 25);
+  assert.deepEqual(...months.map(list => list.map(u => u.id.slice(3))));
+  const keys = months.map(list => list.flatMap(u => [u.practice, u.retest].flatMap(r => {
+    assert.ok(r.write.answers.length >= 2, u.id);
+    const other = r === u.practice ? u.retest : u.practice;
+    for (const a of r.write.answers) {
+      assert.equal(Course.grade('write', other.write, a), false, u.id);
+    }
+    assert.equal(Course.grade('listen', r.listen, r.listen.answer, false), false);
+    return [r.listen, r.read].map(t => t.options.indexOf(t.answer));
+  })));
+  for (const answers of keys) {
+    for (const index of [0, 1, 2]) {
+      const count = answers.filter(k => k === index).length;
+      assert.ok(count >= 25 && count <= 42, '正确选项位置过于集中：' + count);
+    }
+  }
+  assert.ok(keys[0].filter((k, i) => k === keys[1][i]).length < 50);
 });

@@ -1,0 +1,90 @@
+{
+  "id": "en-42-rooms",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "挑选合租房间",
+  "goal": "比较房间大小、采光与安静程度。",
+  "phrases": [
+    [
+      "quiet",
+      "安静"
+    ],
+    [
+      "bright",
+      "明亮"
+    ]
+  ],
+  "example": "This room is brighter. — 这间更明亮。",
+  "tip": "bright 变 brighter，quiet 可用 quieter。对比 this room 和 that room，换优点再说。",
+  "practice": {
+    "listen": {
+      "source": "The front room is bigger, but the back room is quieter.",
+      "prompt": "想避开噪音选哪间？",
+      "options": [
+        "前面那间",
+        "两间一样",
+        "里面那间"
+      ],
+      "answer": "里面那间"
+    },
+    "speak": {
+      "prompt": "向房东提出想看一间安静的房间。",
+      "model": "I'd like to see a quiet room.",
+      "criteria": "提出看房请求，强调安静。"
+    },
+    "read": {
+      "source": "Room A: large, dark. Room B: small, sunny. Room C: small, dark.",
+      "prompt": "哪间日照好？",
+      "options": [
+        "B",
+        "A",
+        "C"
+      ],
+      "answer": "B"
+    },
+    "write": {
+      "prompt": "告诉室友这间房更安静。用 this room 和比较级。",
+      "answers": [
+        "This room is quieter.",
+        "This room's quieter.",
+        "This room’s quieter."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The room upstairs is bright, but there's no closet.",
+      "prompt": "楼上的房间缺什么？",
+      "options": [
+        "采光",
+        "壁橱",
+        "窗户"
+      ],
+      "answer": "壁橱"
+    },
+    "speak": {
+      "prompt": "问房东有没有更大的房间。",
+      "model": "Do you have a bigger room?",
+      "criteria": "询问可用房间，要求更大。"
+    },
+    "read": {
+      "source": "East room: desk included. West room: bed only. North room: no furniture.",
+      "prompt": "哪间有书桌？",
+      "options": [
+        "北边",
+        "东边",
+        "西边"
+      ],
+      "answer": "东边"
+    },
+    "write": {
+      "prompt": "给房东留言，想看明亮的房间。用 would like 和 bright。",
+      "answers": [
+        "I'd like to see a bright room.",
+        "I would like to see a bright room.",
+        "I’d like to see a bright room."
+      ]
+    }
+  }
+}

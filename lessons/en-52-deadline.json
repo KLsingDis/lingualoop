@@ -1,0 +1,90 @@
+{
+  "id": "en-52-deadline",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "商量延期",
+  "goal": "辨认截止时间和新的提交安排，礼貌请求延期。",
+  "phrases": [
+    [
+      "deadline",
+      "截止时间"
+    ],
+    [
+      "submit",
+      "提交"
+    ]
+  ],
+  "example": "Can I submit it tomorrow? — 可以明天交吗？",
+  "tip": "by Friday 包括周五当天，before Friday 要早于周五。换成周一，分别说两种期限。",
+  "practice": {
+    "listen": {
+      "source": "The deadline was Friday. Now it's Monday at noon.",
+      "prompt": "新的期限是？",
+      "options": [
+        "周一晚上",
+        "周一中午",
+        "周五中午"
+      ],
+      "answer": "周一中午"
+    },
+    "speak": {
+      "prompt": "问老师能否周五提交报告。",
+      "model": "Can I submit the report on Friday?",
+      "criteria": "征得同意，说明周五和报告。"
+    },
+    "read": {
+      "source": "Please send the title by Tuesday and the full report by Thursday.",
+      "prompt": "完整报告最晚哪天交？",
+      "options": [
+        "周二",
+        "周三",
+        "周四"
+      ],
+      "answer": "周四"
+    },
+    "write": {
+      "prompt": "告诉老师你会在周五前交报告，含周五当天。用 will、submit 和 by。",
+      "answers": [
+        "I'll submit the report by Friday.",
+        "I will submit the report by Friday.",
+        "I’ll submit the report by Friday."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Send the draft tonight. The final version can wait until next week.",
+      "prompt": "今晚要交哪份？",
+      "options": [
+        "草稿",
+        "两份",
+        "终稿"
+      ],
+      "answer": "草稿"
+    },
+    "speak": {
+      "prompt": "说明今晚不能提交，请求改到明天早上。",
+      "model": "I can't submit it tonight. Is tomorrow morning okay?",
+      "criteria": "说明今晚不行并征询明早是否可行。"
+    },
+    "read": {
+      "source": "The office closes at five. Online forms are accepted until eight tonight.",
+      "prompt": "线上最晚几点提交？",
+      "options": [
+        "五点",
+        "八点",
+        "六点"
+      ],
+      "answer": "八点"
+    },
+    "write": {
+      "prompt": "问老师可否周一交草稿。用 Can I 和 draft。",
+      "answers": [
+        "Can I submit the draft on Monday?",
+        "Can I turn in the draft on Monday?",
+        "Can I hand in the draft on Monday?"
+      ]
+    }
+  }
+}

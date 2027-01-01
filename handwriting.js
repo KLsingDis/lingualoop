@@ -55,6 +55,8 @@ const Handwriting = (() => {
     if (!context) return;
     clear();
     guide.textContent = visible ? answer : '';
+    guide.style.fontSize = answer && [...answer].length > 1
+      ? Math.floor(190 / [...answer].length) + 'px' : '';
     hint.textContent = answer ? '在淡色字样上描写，再输入检查。' : '在空格里默写，再输入检查。';
   }
 

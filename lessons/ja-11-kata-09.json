@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-09",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · ジャ ジュ ジョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ジャ",
+      "片假名 · ja"
+    ],
+    [
+      "ジュ",
+      "片假名 · ju"
+    ],
+    [
+      "ジョ",
+      "片假名 · jo"
+    ]
+  ],
+  "sounds": {
+    "ジャ": {
+      "word": "ジャマ",
+      "gloss": "妨碍",
+      "compare": "シャ"
+    },
+    "ジュ": {
+      "word": "ジュギョウ",
+      "gloss": "课",
+      "compare": "シュ"
+    },
+    "ジョ": {
+      "word": "ジョセイ",
+      "gloss": "女性",
+      "compare": "ショ"
+    }
+  },
+  "example": "ジャ ja · ジュ ju · ジョ jo",
+  "exampleAudio": "ジャ、ジュ、ジョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ジャ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ジャ",
+        "ジュ",
+        "ジョ"
+      ],
+      "answer": "ジャ"
+    },
+    "speak": {
+      "prompt": "依次读出 ジャ、ジョ",
+      "model": "ジャ、ジョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ジュ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "ju",
+        "jo",
+        "ja"
+      ],
+      "answer": "ju"
+    },
+    "write": {
+      "prompt": "用片假名输入 ja 对应的字形。",
+      "answers": [
+        "ジャ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ジュ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ジョ",
+        "ジャ",
+        "ジュ"
+      ],
+      "answer": "ジュ"
+    },
+    "speak": {
+      "prompt": "依次读出 ジュ、ジョ",
+      "model": "ジュ、ジョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ジャ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "jo",
+        "ja",
+        "ju"
+      ],
+      "answer": "ja"
+    },
+    "write": {
+      "prompt": "用片假名输入 jo 对应的字形。",
+      "answers": [
+        "ジョ"
+      ]
+    }
+  }
+}

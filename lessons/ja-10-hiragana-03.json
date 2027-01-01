@@ -30,7 +30,7 @@
   ],
   "example": "さ sa · し shi · す su · せ se · そ so",
   "exampleAudio": "さ、し、す、せ、そ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "さ",
@@ -103,6 +103,33 @@
       "answers": [
         "す"
       ]
+    }
+  },
+  "sounds": {
+    "さ": {
+      "word": "さかな",
+      "gloss": "鱼",
+      "compare": "ざ"
+    },
+    "し": {
+      "word": "しお",
+      "gloss": "盐",
+      "compare": "じ"
+    },
+    "す": {
+      "word": "すし",
+      "gloss": "寿司",
+      "compare": "ず"
+    },
+    "せ": {
+      "word": "せかい",
+      "gloss": "世界",
+      "compare": "ぜ"
+    },
+    "そ": {
+      "word": "そら",
+      "gloss": "天空",
+      "compare": "ぞ"
     }
   }
 }

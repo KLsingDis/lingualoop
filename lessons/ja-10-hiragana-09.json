@@ -30,7 +30,7 @@
   ],
   "example": "ら ra · り ri · る ru · れ re · ろ ro",
   "exampleAudio": "ら、り、る、れ、ろ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "ら",
@@ -103,6 +103,33 @@
       "answers": [
         "る"
       ]
+    }
+  },
+  "sounds": {
+    "ら": {
+      "word": "らく",
+      "gloss": "轻松",
+      "compare": "だ"
+    },
+    "り": {
+      "word": "りんご",
+      "gloss": "苹果",
+      "compare": "に"
+    },
+    "る": {
+      "word": "くるま",
+      "gloss": "汽车",
+      "compare": "ぬ"
+    },
+    "れ": {
+      "word": "れきし",
+      "gloss": "历史",
+      "compare": "で"
+    },
+    "ろ": {
+      "word": "ろく",
+      "gloss": "六",
+      "compare": "ど"
     }
   }
 }

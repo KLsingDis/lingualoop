@@ -30,7 +30,7 @@
   ],
   "example": "は ha · ひ hi · ふ fu · へ he · ほ ho",
   "exampleAudio": "は、ひ、ふ、へ、ほ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "は",
@@ -103,6 +103,33 @@
       "answers": [
         "ふ"
       ]
+    }
+  },
+  "sounds": {
+    "は": {
+      "word": "はな",
+      "gloss": "花",
+      "compare": "ば"
+    },
+    "ひ": {
+      "word": "ひる",
+      "gloss": "中午",
+      "compare": "び"
+    },
+    "ふ": {
+      "word": "ふね",
+      "gloss": "船",
+      "compare": "ぶ"
+    },
+    "へ": {
+      "word": "へや",
+      "gloss": "房间",
+      "compare": "べ"
+    },
+    "ほ": {
+      "word": "ほし",
+      "gloss": "星星",
+      "compare": "ぼ"
     }
   }
 }

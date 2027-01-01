@@ -1,0 +1,89 @@
+{
+  "id": "en-41-routes",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "比较出行路线",
+  "goal": "比较时间与费用，说明选择依据。",
+  "phrases": [
+    [
+      "faster",
+      "更快"
+    ],
+    [
+      "cheaper",
+      "更便宜"
+    ]
+  ],
+  "example": "The train is faster than the bus. — 电车比公交车快。",
+  "tip": "比较用形容词比较级加 than。fast 变 faster，cheap 变 cheaper。交换交通工具再说。",
+  "practice": {
+    "listen": {
+      "source": "The bus is cheaper, but the train saves ten minutes.",
+      "prompt": "想省时间选什么？",
+      "options": [
+        "电车",
+        "用时一样",
+        "公交车"
+      ],
+      "answer": "电车"
+    },
+    "speak": {
+      "prompt": "告诉朋友公交车比电车便宜。",
+      "model": "The bus is cheaper than the train.",
+      "criteria": "比较两种车，便宜的一方是公交车。"
+    },
+    "read": {
+      "source": "Bus to town: 35 minutes. Train: 20 minutes. Taxi: 25 minutes.",
+      "prompt": "哪种最快？",
+      "options": [
+        "公交车",
+        "电车",
+        "出租车"
+      ],
+      "answer": "电车"
+    },
+    "write": {
+      "prompt": "告诉朋友出租车比公交车快。用 the taxi 和比较级。",
+      "answers": [
+        "The taxi is faster than the bus.",
+        "The taxi is quicker than the bus."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Walking takes twenty minutes. By bike it takes only ten.",
+      "prompt": "骑车要多久？",
+      "options": [
+        "十分钟",
+        "二十分钟",
+        "三十分钟"
+      ],
+      "answer": "十分钟"
+    },
+    "speak": {
+      "prompt": "向朋友确认骑车是否比走路快。",
+      "model": "Is cycling faster than walking?",
+      "criteria": "问句比较骑车和步行的速度。"
+    },
+    "read": {
+      "source": "Train: 500 yen. Bus: 300 yen. Bike rental: 200 yen.",
+      "prompt": "哪种最省钱？",
+      "options": [
+        "公交车",
+        "租自行车",
+        "电车"
+      ],
+      "answer": "租自行车"
+    },
+    "write": {
+      "prompt": "告诉朋友电车比出租车便宜。用 the train 和 than。",
+      "answers": [
+        "The train is cheaper than the taxi.",
+        "The train is cheaper than a taxi.",
+        "The train is less expensive than a taxi."
+      ]
+    }
+  }
+}

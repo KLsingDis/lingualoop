@@ -1,0 +1,89 @@
+{
+  "id": "en-44-menu",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "比较午餐套餐",
+  "goal": "看懂套餐内容和另付费用，向朋友推荐。",
+  "phrases": [
+    [
+      "set meal",
+      "套餐"
+    ],
+    [
+      "salad",
+      "沙拉"
+    ]
+  ],
+  "example": "This set meal includes soup. — 这个套餐含汤。",
+  "tip": "单个套餐用 includes，提问用 Does 加 include。把汤换成饮料，分别说陈述句和问句。",
+  "practice": {
+    "listen": {
+      "source": "Lunch comes with tea. Coffee costs extra.",
+      "prompt": "哪种饮料要另付钱？",
+      "options": [
+        "咖啡",
+        "两种都要",
+        "茶"
+      ],
+      "answer": "咖啡"
+    },
+    "speak": {
+      "prompt": "向服务员问午餐是否包含汤。",
+      "model": "Does lunch include soup?",
+      "criteria": "问的是午餐价格是否包括汤。"
+    },
+    "read": {
+      "source": "A: rice and soup. B: rice and salad. C: noodles and tea.",
+      "prompt": "想吃米饭和沙拉选哪份？",
+      "options": [
+        "A",
+        "C",
+        "B"
+      ],
+      "answer": "B"
+    },
+    "write": {
+      "prompt": "问店员这个套餐包含沙拉吗。用 Does 和 this set meal。",
+      "answers": [
+        "Does this set meal include salad?",
+        "Does this set meal include a salad?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The fish set is cheaper. The chicken set comes with dessert.",
+      "prompt": "哪份带甜点？",
+      "options": [
+        "鱼套餐",
+        "鸡肉套餐",
+        "两份都有"
+      ],
+      "answer": "鸡肉套餐"
+    },
+    "speak": {
+      "prompt": "告诉朋友鱼套餐更便宜，但不带甜点。",
+      "model": "The fish set is cheaper, but dessert isn't included.",
+      "criteria": "比较价格并说明没有甜点。"
+    },
+    "read": {
+      "source": "Kids' lunch: juice included. Adult lunch: drinks cost extra.",
+      "prompt": "哪份饮料需另付？",
+      "options": [
+        "成人餐",
+        "都要付",
+        "儿童餐"
+      ],
+      "answer": "成人餐"
+    },
+    "write": {
+      "prompt": "告诉朋友午餐含咖啡。用 lunch 和 include 的正确形式。",
+      "answers": [
+        "Lunch includes coffee.",
+        "The lunch includes coffee.",
+        "Lunch includes a coffee."
+      ]
+    }
+  }
+}

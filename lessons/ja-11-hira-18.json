@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-18",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名长音 · おばさん おばあさん おじいさん",
+  "goal": "听辨长音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "おばさん",
+      "平假名 · obasan"
+    ],
+    [
+      "おばあさん",
+      "平假名 · obaasan"
+    ],
+    [
+      "おじいさん",
+      "平假名 · ojiisan"
+    ]
+  ],
+  "sounds": {
+    "おばさん": {
+      "word": "おばさん",
+      "gloss": "阿姨",
+      "compare": "おばあさん"
+    },
+    "おばあさん": {
+      "word": "おばあさん",
+      "gloss": "奶奶",
+      "compare": "おばさん"
+    },
+    "おじいさん": {
+      "word": "おじいさん",
+      "gloss": "爷爷",
+      "compare": "おじさん"
+    }
+  },
+  "example": "おばさん obasan · おばあさん obaasan · おじいさん ojiisan",
+  "exampleAudio": "おばさん、おばあさん、おじいさん",
+  "tip": "长音多占一拍。平假名留意元音，片假名用长音符号 ー，键入连字符。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "おばさん",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "おばさん",
+        "おばあさん",
+        "おじいさん"
+      ],
+      "answer": "おばさん"
+    },
+    "speak": {
+      "prompt": "依次读出 おばさん、おじいさん",
+      "model": "おばさん、おじいさん",
+      "criteria": "核对读音、顺序和拍数，留意长音。"
+    },
+    "read": {
+      "source": "おばあさん",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "obaasan",
+        "ojiisan",
+        "obasan"
+      ],
+      "answer": "obaasan"
+    },
+    "write": {
+      "prompt": "用平假名输入 obasan 对应的字形。",
+      "answers": [
+        "おばさん"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "おばあさん",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "おじいさん",
+        "おばさん",
+        "おばあさん"
+      ],
+      "answer": "おばあさん"
+    },
+    "speak": {
+      "prompt": "依次读出 おばあさん、おじいさん",
+      "model": "おばあさん、おじいさん",
+      "criteria": "核对读音、顺序和拍数，留意长音。"
+    },
+    "read": {
+      "source": "おばさん",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "ojiisan",
+        "obasan",
+        "obaasan"
+      ],
+      "answer": "obasan"
+    },
+    "write": {
+      "prompt": "用平假名输入 ojiisan 对应的字形。",
+      "answers": [
+        "おじいさん"
+      ]
+    }
+  }
+}

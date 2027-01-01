@@ -1,0 +1,96 @@
+{
+  "id": "en-36-call",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "接电话时说明近况",
+  "goal": "听出对方在做什么，约定回电。",
+  "phrases": [
+    [
+      "call back",
+      "回电话"
+    ],
+    [
+      "meeting",
+      "会议"
+    ]
+  ],
+  "example": "I'm in a meeting. — 我正在开会。",
+  "tip": "正在做事用 am 加动词 ing。承诺稍后再做用 will。换成开车后回电。",
+  "practice": {
+    "listen": {
+      "source": "I'm driving now. I'll call you after lunch.",
+      "prompt": "何时回电？",
+      "options": [
+        "午饭前",
+        "午饭后",
+        "开车时"
+      ],
+      "answer": "午饭后"
+    },
+    "speak": {
+      "prompt": "告诉同事正在吃饭，稍后回电话。",
+      "model": "I'm eating now. I'll call back later.",
+      "criteria": "说出正在吃饭和稍后回电。"
+    },
+    "read": {
+      "source": "At my desk until noon. In a meeting from two to four.",
+      "prompt": "下午三点在做什么？",
+      "options": [
+        "在工位",
+        "开会",
+        "吃饭"
+      ],
+      "answer": "开会"
+    },
+    "write": {
+      "prompt": "告诉朋友自己现在正在工作。用 work 的进行时，写出现在。",
+      "answers": [
+        "I'm working now.",
+        "I’m working now.",
+        "I am working now.",
+        "I'm working right now.",
+        "I'm currently working.",
+        "I’m working right now.",
+        "I’m currently working."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I finished work, but I'm on the train. Please text me.",
+      "prompt": "现在在哪里？",
+      "options": [
+        "电车上",
+        "家里",
+        "办公室"
+      ],
+      "answer": "电车上"
+    },
+    "speak": {
+      "prompt": "请同伴晚饭后给你回电话。",
+      "model": "Please call me back after dinner.",
+      "criteria": "要求回电，约在晚饭后。"
+    },
+    "read": {
+      "source": "Call me before class, not during class. I'll be free at noon.",
+      "prompt": "何时要求来电？",
+      "options": [
+        "只限课后",
+        "上课时",
+        "课前"
+      ],
+      "answer": "课前"
+    },
+    "write": {
+      "prompt": "给同事写你会在会议后回电。用 will 和 call back。",
+      "answers": [
+        "I'll call back after the meeting.",
+        "I will call back after the meeting.",
+        "I’ll call back after the meeting.",
+        "I'll call you back after the meeting.",
+        "I’ll call you back after the meeting."
+      ]
+    }
+  }
+}

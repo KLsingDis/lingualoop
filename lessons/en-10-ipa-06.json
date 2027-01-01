@@ -26,7 +26,7 @@
   ],
   "example": "p pen · b bag · t tea · d dog",
   "exampleAudio": "pen, bag, tea, dog",
-  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
   "practice": {
     "listen": {
       "source": "pen",
@@ -95,6 +95,28 @@
       "answers": [
         "t"
       ]
+    }
+  },
+  "sounds": {
+    "p": {
+      "word": "pen",
+      "gloss": "笔",
+      "compare": "/b/"
+    },
+    "b": {
+      "word": "bag",
+      "gloss": "包",
+      "compare": "/p/"
+    },
+    "t": {
+      "word": "tea",
+      "gloss": "茶",
+      "compare": "/d/"
+    },
+    "d": {
+      "word": "dog",
+      "gloss": "狗",
+      "compare": "/t/"
     }
   }
 }

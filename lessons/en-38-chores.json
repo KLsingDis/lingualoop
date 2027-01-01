@@ -1,0 +1,92 @@
+{
+  "id": "en-38-chores",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "合租家务",
+  "goal": "从轮值表读出谁负责哪一天，说明进度。",
+  "phrases": [
+    [
+      "clean",
+      "干净的；打扫"
+    ],
+    [
+      "kitchen",
+      "厨房"
+    ]
+  ],
+  "example": "I'm cleaning the kitchen. — 我在打扫厨房。",
+  "tip": "正在做用 cleaning，做完了可用 cleaned。改成打扫浴室，再换人称为 we。",
+  "practice": {
+    "listen": {
+      "source": "I cleaned the bathroom. I'm cleaning the hall now.",
+      "prompt": "现在打扫哪里？",
+      "options": [
+        "浴室",
+        "走廊",
+        "厨房"
+      ],
+      "answer": "走廊"
+    },
+    "speak": {
+      "prompt": "告诉室友你昨天打扫了厨房。",
+      "model": "I cleaned the kitchen yesterday.",
+      "criteria": "明确昨天、厨房和已完成。"
+    },
+    "read": {
+      "source": "Kitchen duty: Sam on Monday, Kim on Tuesday, Lee on Friday.",
+      "prompt": "周二谁值日？",
+      "options": [
+        "Lee",
+        "Kim",
+        "Sam"
+      ],
+      "answer": "Kim"
+    },
+    "write": {
+      "prompt": "告诉室友你正在打扫自己的房间。用 my 和进行时。",
+      "answers": [
+        "I'm cleaning my room.",
+        "I am cleaning my room.",
+        "I’m cleaning my room.",
+        "I'm cleaning my room now.",
+        "I’m cleaning my room now."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "It's my turn to clean today. Your turn is tomorrow.",
+      "prompt": "听话人哪天打扫？",
+      "options": [
+        "昨天",
+        "明天",
+        "今天"
+      ],
+      "answer": "明天"
+    },
+    "speak": {
+      "prompt": "向室友确认今天是否轮到你自己打扫。",
+      "model": "Is it my turn to clean today?",
+      "criteria": "确认今天和自己是否轮值。"
+    },
+    "read": {
+      "source": "The hall is clean. The kitchen still needs work. Leave the bathroom for tomorrow.",
+      "prompt": "哪里已打扫完？",
+      "options": [
+        "浴室",
+        "走廊",
+        "厨房"
+      ],
+      "answer": "走廊"
+    },
+    "write": {
+      "prompt": "告诉室友你们昨天打扫了走廊。用 we 和 hall。",
+      "answers": [
+        "We cleaned the hall yesterday.",
+        "Yesterday we cleaned the hall.",
+        "Yesterday, we cleaned the hall."
+      ]
+    }
+  }
+}

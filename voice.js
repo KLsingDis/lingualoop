@@ -10,18 +10,28 @@ const Voice = {
       env.speechSynthesis?.cancel();
     }
 
-    function play(locale, text, done) {
+    function play(locale, text, done, { rate = 1, repeat = 1 } = {}) {
       stop();
+      const parts = Array.isArray(text) ? text : [text];
+      const clips = library[locale];
+      let index = 0;
       function finish(source) {
         if (source !== current) return;
         current = null;
-        done?.();
+        if (++index < parts.length * repeat) next();
+        else done?.();
       }
-      function fallback() {
-        if (!env.speechSynthesis) return warn('暂无本地音频，请安装系统语音包或改用看中文打。');
-        const utter = current = new env.SpeechSynthesisUtterance(text);
+      function fallback(part) {
+        // 系统语音可能把 IPA 当作字母或标点读出，单音缺失时不猜读。
+        if (locale === 'en-GB' && /^\/.+\/$/.test(part)) {
+          return warn('音标单音不可用，请播放例词或检查本地发音文件。');
+        }
+        if (!env.speechSynthesis || !env.SpeechSynthesisUtterance) {
+          return warn('暂无本地音频，请安装系统语音包或改用看中文打。');
+        }
+        const utter = current = new env.SpeechSynthesisUtterance(part);
         utter.lang = locale;
-        utter.rate = 0.85;
+        utter.rate = 0.85 * rate;
         utter.onend = () => finish(utter);
         utter.onerror = () => {
           if (current !== utter) return;
@@ -30,17 +40,21 @@ const Voice = {
         };
         env.speechSynthesis.speak(utter);
       }
-      const clips = library[locale];
-      if (!clips || !Object.hasOwn(clips, text) || !env.Audio) return fallback();
-      const clip = current = new env.Audio(clips[text]);
-      clip.onended = () => finish(clip);
-      clip.onerror = () => {
-        if (current !== clip) return;
-        current = null;
-        clip.pause();
-        fallback();
-      };
-      clip.play()?.catch(clip.onerror);
+      function next() {
+        const part = parts[index % parts.length];
+        if (!clips || !Object.hasOwn(clips, part) || !env.Audio) return fallback(part);
+        const clip = current = new env.Audio(clips[part]);
+        clip.playbackRate = rate;
+        clip.onended = () => finish(clip);
+        clip.onerror = () => {
+          if (current !== clip) return;
+          current = null;
+          clip.pause();
+          fallback(part);
+        };
+        clip.play()?.catch(clip.onerror);
+      }
+      next();
     }
     return { play, stop };
   }

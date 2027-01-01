@@ -1,0 +1,92 @@
+{
+  "id": "en-32-breakfast",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "聊早餐和习惯",
+  "goal": "分清平时吃什么和今天实际吃了什么。",
+  "phrases": [
+    [
+      "usually",
+      "平时"
+    ],
+    [
+      "bread",
+      "面包"
+    ]
+  ],
+  "example": "I usually eat bread. — 我平时吃面包。",
+  "tip": "平时用 eat，过去用 ate，过去没吃用 didn't eat。试把面包换成鸡蛋。",
+  "practice": {
+    "listen": {
+      "source": "I usually eat eggs, but this morning I had rice.",
+      "prompt": "今天早上吃了什么？",
+      "options": [
+        "鸡蛋",
+        "米饭",
+        "面包"
+      ],
+      "answer": "米饭"
+    },
+    "speak": {
+      "prompt": "告诉室友今早吃了面包。",
+      "model": "I ate bread this morning.",
+      "criteria": "有今早、面包和已完成的动作。"
+    },
+    "read": {
+      "source": "Breakfast log: Monday, rice. Tuesday, eggs. Wednesday, bread.",
+      "prompt": "周二早餐吃什么？",
+      "options": [
+        "米饭",
+        "鸡蛋",
+        "面包"
+      ],
+      "answer": "鸡蛋"
+    },
+    "write": {
+      "prompt": "给朋友写今早吃了鸡蛋。用 ate，鸡蛋用复数。",
+      "answers": [
+        "I ate eggs this morning.",
+        "This morning I ate eggs.",
+        "This morning, I ate eggs."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "We had tea and fruit. We didn't have any bread.",
+      "prompt": "没吃什么？",
+      "options": [
+        "水果",
+        "两样都没吃",
+        "面包"
+      ],
+      "answer": "面包"
+    },
+    "speak": {
+      "prompt": "告诉朋友早上没吃鸡蛋。",
+      "model": "I didn't eat eggs this morning.",
+      "criteria": "否定过去，说明食物和时间。"
+    },
+    "read": {
+      "source": "Yesterday I skipped breakfast. Today I had soup at eight.",
+      "prompt": "哪天没吃早餐？",
+      "options": [
+        "今天",
+        "两天",
+        "昨天"
+      ],
+      "answer": "昨天"
+    },
+    "write": {
+      "prompt": "给朋友写昨天没吃面包。用 eat 的过去否定式。",
+      "answers": [
+        "I didn't eat bread yesterday.",
+        "I did not eat bread yesterday.",
+        "I didn't eat any bread yesterday.",
+        "I didn’t eat bread yesterday.",
+        "I didn’t eat any bread yesterday."
+      ]
+    }
+  }
+}

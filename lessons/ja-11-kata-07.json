@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-07",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · ギャ ギュ ギョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ギャ",
+      "片假名 · gya"
+    ],
+    [
+      "ギュ",
+      "片假名 · gyu"
+    ],
+    [
+      "ギョ",
+      "片假名 · gyo"
+    ]
+  ],
+  "sounds": {
+    "ギャ": {
+      "word": "ギャク",
+      "gloss": "相反",
+      "compare": "キャ"
+    },
+    "ギュ": {
+      "word": "ギュウニク",
+      "gloss": "牛肉",
+      "compare": "キュ"
+    },
+    "ギョ": {
+      "word": "キンギョ",
+      "gloss": "金鱼",
+      "compare": "キョ"
+    }
+  },
+  "example": "ギャ gya · ギュ gyu · ギョ gyo",
+  "exampleAudio": "ギャ、ギュ、ギョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ギュ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ギュ",
+        "ギョ",
+        "ギャ"
+      ],
+      "answer": "ギュ"
+    },
+    "speak": {
+      "prompt": "依次读出 ギュ、ギャ",
+      "model": "ギュ、ギャ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ギョ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "gyu",
+        "gyo",
+        "gya"
+      ],
+      "answer": "gyo"
+    },
+    "write": {
+      "prompt": "用片假名输入 gyu 对应的字形。",
+      "answers": [
+        "ギュ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ギョ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ギャ",
+        "ギュ",
+        "ギョ"
+      ],
+      "answer": "ギョ"
+    },
+    "speak": {
+      "prompt": "依次读出 ギョ、ギャ",
+      "model": "ギョ、ギャ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ギュ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "gyo",
+        "gya",
+        "gyu"
+      ],
+      "answer": "gyu"
+    },
+    "write": {
+      "prompt": "用片假名输入 gya 对应的字形。",
+      "answers": [
+        "ギャ"
+      ]
+    }
+  }
+}

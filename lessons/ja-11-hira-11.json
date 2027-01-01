@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-11",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名拗音 · にゃ にゅ にょ",
+  "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "にゃ",
+      "平假名 · nya"
+    ],
+    [
+      "にゅ",
+      "平假名 · nyu"
+    ],
+    [
+      "にょ",
+      "平假名 · nyo"
+    ]
+  ],
+  "sounds": {
+    "にゃ": {
+      "word": "にゃん",
+      "gloss": "喵",
+      "compare": "にや"
+    },
+    "にゅ": {
+      "word": "にゅうがく",
+      "gloss": "入学",
+      "compare": "にゆ"
+    },
+    "にょ": {
+      "word": "にょきにょき",
+      "gloss": "接连冒出",
+      "compare": "によ"
+    }
+  },
+  "example": "にゃ nya · にゅ nyu · にょ nyo",
+  "exampleAudio": "にゃ、にゅ、にょ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "にゅ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "にょ",
+        "にゃ",
+        "にゅ"
+      ],
+      "answer": "にゅ"
+    },
+    "speak": {
+      "prompt": "依次读出 にゅ、にゃ",
+      "model": "にゅ、にゃ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "にょ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "nyu",
+        "nyo",
+        "nya"
+      ],
+      "answer": "nyo"
+    },
+    "write": {
+      "prompt": "用平假名输入 nyu 对应的字形。",
+      "answers": [
+        "にゅ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "にょ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "にゅ",
+        "にょ",
+        "にゃ"
+      ],
+      "answer": "にょ"
+    },
+    "speak": {
+      "prompt": "依次读出 にょ、にゃ",
+      "model": "にょ、にゃ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "にゅ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "nyo",
+        "nya",
+        "nyu"
+      ],
+      "answer": "nyu"
+    },
+    "write": {
+      "prompt": "用平假名输入 nya 对应的字形。",
+      "answers": [
+        "にゃ"
+      ]
+    }
+  }
+}

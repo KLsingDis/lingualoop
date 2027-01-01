@@ -1,0 +1,94 @@
+{
+  "id": "en-37-cooking",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "厨房里分工",
+  "goal": "听懂正在做的步骤，告诉家人还要准备什么。",
+  "phrases": [
+    [
+      "cut",
+      "切"
+    ],
+    [
+      "wash",
+      "洗"
+    ]
+  ],
+  "example": "I'm washing the rice. — 我在洗米。",
+  "tip": "cut 写作 cutting，wash 写作 washing。把洗米换成切菜再造句。",
+  "practice": {
+    "listen": {
+      "source": "I'm cutting carrots. Can you wash the tomatoes?",
+      "prompt": "请你洗什么？",
+      "options": [
+        "米",
+        "胡萝卜",
+        "番茄"
+      ],
+      "answer": "番茄"
+    },
+    "speak": {
+      "prompt": "告诉家人正在切洋葱，请他们洗米。",
+      "model": "I'm cutting onions. Can you wash the rice?",
+      "criteria": "自己的动作与对方的任务都清楚。"
+    },
+    "read": {
+      "source": "Kai: wash rice. Emi: cut onions. Dad: make soup.",
+      "prompt": "谁切洋葱？",
+      "options": [
+        "Emi（エミ）",
+        "爸爸",
+        "凯（Kai）"
+      ],
+      "answer": "Emi（エミ）"
+    },
+    "write": {
+      "prompt": "告诉室友自己正在切番茄。用 cut 的进行时，番茄用复数。",
+      "answers": [
+        "I'm cutting tomatoes.",
+        "I am cutting tomatoes.",
+        "I’m cutting tomatoes.",
+        "I'm cutting the tomatoes.",
+        "I’m cutting the tomatoes."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I've washed the vegetables. Now I'm making soup.",
+      "prompt": "现在做什么？",
+      "options": [
+        "洗菜",
+        "做汤",
+        "切菜"
+      ],
+      "answer": "做汤"
+    },
+    "speak": {
+      "prompt": "告诉家人洗完米了，正在切菜。",
+      "model": "I washed the rice. Now I'm cutting vegetables.",
+      "criteria": "先完成和正在进行的动作有区别。"
+    },
+    "read": {
+      "source": "Wash the carrots first. Cut them before making the soup.",
+      "prompt": "洗完胡萝卜后紧接着做什么？",
+      "options": [
+        "开始煮汤",
+        "切胡萝卜",
+        "洗米"
+      ],
+      "answer": "切胡萝卜"
+    },
+    "write": {
+      "prompt": "告诉室友已经洗了苹果。用 washed 和 the，苹果用复数。",
+      "answers": [
+        "I washed the apples.",
+        "I've washed the apples.",
+        "I have washed the apples.",
+        "I already washed the apples.",
+        "I’ve washed the apples."
+      ]
+    }
+  }
+}

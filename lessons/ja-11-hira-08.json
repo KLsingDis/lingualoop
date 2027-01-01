@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-08",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名拗音 · しゃ しゅ しょ",
+  "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "しゃ",
+      "平假名 · sha"
+    ],
+    [
+      "しゅ",
+      "平假名 · shu"
+    ],
+    [
+      "しょ",
+      "平假名 · sho"
+    ]
+  ],
+  "sounds": {
+    "しゃ": {
+      "word": "しゃしん",
+      "gloss": "照片",
+      "compare": "しや"
+    },
+    "しゅ": {
+      "word": "しゅみ",
+      "gloss": "爱好",
+      "compare": "しゆ"
+    },
+    "しょ": {
+      "word": "としょかん",
+      "gloss": "图书馆",
+      "compare": "しよ"
+    }
+  },
+  "example": "しゃ sha · しゅ shu · しょ sho",
+  "exampleAudio": "しゃ、しゅ、しょ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "しゅ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "しょ",
+        "しゃ",
+        "しゅ"
+      ],
+      "answer": "しゅ"
+    },
+    "speak": {
+      "prompt": "依次读出 しゅ、しゃ",
+      "model": "しゅ、しゃ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "しょ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "shu",
+        "sho",
+        "sha"
+      ],
+      "answer": "sho"
+    },
+    "write": {
+      "prompt": "用平假名输入 shu 对应的字形。",
+      "answers": [
+        "しゅ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "しょ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "しゅ",
+        "しょ",
+        "しゃ"
+      ],
+      "answer": "しょ"
+    },
+    "speak": {
+      "prompt": "依次读出 しょ、しゃ",
+      "model": "しょ、しゃ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "しゅ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "sho",
+        "sha",
+        "shu"
+      ],
+      "answer": "shu"
+    },
+    "write": {
+      "prompt": "用平假名输入 sha 对应的字形。",
+      "answers": [
+        "しゃ"
+      ]
+    }
+  }
+}

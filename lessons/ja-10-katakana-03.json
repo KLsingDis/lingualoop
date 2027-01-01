@@ -30,7 +30,7 @@
   ],
   "example": "サ sa · シ shi · ス su · セ se · ソ so",
   "exampleAudio": "サ、シ、ス、セ、ソ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "サ",
@@ -103,6 +103,33 @@
       "answers": [
         "ス"
       ]
+    }
+  },
+  "sounds": {
+    "サ": {
+      "word": "サカナ",
+      "gloss": "鱼",
+      "compare": "ザ"
+    },
+    "シ": {
+      "word": "シオ",
+      "gloss": "盐",
+      "compare": "ジ"
+    },
+    "ス": {
+      "word": "スシ",
+      "gloss": "寿司",
+      "compare": "ズ"
+    },
+    "セ": {
+      "word": "セカイ",
+      "gloss": "世界",
+      "compare": "ゼ"
+    },
+    "ソ": {
+      "word": "ソラ",
+      "gloss": "天空",
+      "compare": "ゾ"
     }
   }
 }

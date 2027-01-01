@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-13",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · ビャ ビュ ビョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ビャ",
+      "片假名 · bya"
+    ],
+    [
+      "ビュ",
+      "片假名 · byu"
+    ],
+    [
+      "ビョ",
+      "片假名 · byo"
+    ]
+  ],
+  "sounds": {
+    "ビャ": {
+      "word": "サンビャク",
+      "gloss": "三百",
+      "compare": "ヒャ"
+    },
+    "ビュ": {
+      "word": "ビュウビュウ",
+      "gloss": "大风呼啸",
+      "compare": "ヒュ"
+    },
+    "ビョ": {
+      "word": "ビョウイン",
+      "gloss": "医院",
+      "compare": "ヒョ"
+    }
+  },
+  "example": "ビャ bya · ビュ byu · ビョ byo",
+  "exampleAudio": "ビャ、ビュ、ビョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ビュ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ビュ",
+        "ビョ",
+        "ビャ"
+      ],
+      "answer": "ビュ"
+    },
+    "speak": {
+      "prompt": "依次读出 ビュ、ビャ",
+      "model": "ビュ、ビャ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ビョ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "byu",
+        "byo",
+        "bya"
+      ],
+      "answer": "byo"
+    },
+    "write": {
+      "prompt": "用片假名输入 byu 对应的字形。",
+      "answers": [
+        "ビュ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ビョ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ビャ",
+        "ビュ",
+        "ビョ"
+      ],
+      "answer": "ビョ"
+    },
+    "speak": {
+      "prompt": "依次读出 ビョ、ビャ",
+      "model": "ビョ、ビャ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ビュ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "byo",
+        "bya",
+        "byu"
+      ],
+      "answer": "byu"
+    },
+    "write": {
+      "prompt": "用片假名输入 bya 对应的字形。",
+      "answers": [
+        "ビャ"
+      ]
+    }
+  }
+}

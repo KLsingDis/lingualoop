@@ -26,7 +26,7 @@
   ],
   "example": "k key · ɡ go · f fan · v van",
   "exampleAudio": "key, go, fan, van",
-  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
   "practice": {
     "listen": {
       "source": "key",
@@ -95,6 +95,28 @@
       "answers": [
         "f"
       ]
+    }
+  },
+  "sounds": {
+    "k": {
+      "word": "key",
+      "gloss": "钥匙",
+      "compare": "/ɡ/"
+    },
+    "ɡ": {
+      "word": "go",
+      "gloss": "去",
+      "compare": "/k/"
+    },
+    "f": {
+      "word": "fan",
+      "gloss": "风扇",
+      "compare": "/v/"
+    },
+    "v": {
+      "word": "van",
+      "gloss": "厢式车",
+      "compare": "/f/"
     }
   }
 }

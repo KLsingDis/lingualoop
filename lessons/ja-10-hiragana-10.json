@@ -22,7 +22,7 @@
   ],
   "example": "わ wa · を wo · ん n",
   "exampleAudio": "わ、を、ん",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "わ",
@@ -87,6 +87,23 @@
       "answers": [
         "ん"
       ]
+    }
+  },
+  "sounds": {
+    "わ": {
+      "word": "わに",
+      "gloss": "鳄鱼",
+      "compare": "あ"
+    },
+    "を": {
+      "word": "みずをのむ",
+      "gloss": "喝水",
+      "compare": "わ"
+    },
+    "ん": {
+      "word": "ほん",
+      "gloss": "书",
+      "compare": "な"
     }
   }
 }

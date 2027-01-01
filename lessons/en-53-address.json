@@ -1,0 +1,90 @@
+{
+  "id": "en-53-address",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "纠正送货地址",
+  "goal": "区分旧地址和新地址，确认楼层及房号。",
+  "phrases": [
+    [
+      "address",
+      "地址"
+    ],
+    [
+      "floor",
+      "楼层"
+    ]
+  ],
+  "example": "The address has changed. — 地址变了。",
+  "tip": "on 用于楼层，in 用于房间。把 on the second floor 改成在三号房间。",
+  "practice": {
+    "listen": {
+      "source": "It's room fifteen, not fifty. The building is next to the bank.",
+      "prompt": "正确房号是多少？",
+      "options": [
+        "15",
+        "5",
+        "50"
+      ],
+      "answer": "15"
+    },
+    "speak": {
+      "prompt": "向快递员说明你在二楼，不在一楼。",
+      "model": "I'm on the second floor, not the first.",
+      "criteria": "给出正确楼层并排除错误楼层。"
+    },
+    "read": {
+      "source": "Old address: 14 Park Road. New address: 40 Park Road. Use the side door.",
+      "prompt": "新地址门牌号是？",
+      "options": [
+        "40",
+        "4",
+        "14"
+      ],
+      "answer": "40"
+    },
+    "write": {
+      "prompt": "告诉快递员你在三楼。用 I 和序数词拼写。",
+      "answers": [
+        "I'm on the third floor.",
+        "I am on the third floor.",
+        "I’m on the third floor."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The room number is right, but the building should be B, not D.",
+      "prompt": "要送到哪栋？",
+      "options": [
+        "两栋都送",
+        "D",
+        "B"
+      ],
+      "answer": "B"
+    },
+    "speak": {
+      "prompt": "请对方再确认一次地址。",
+      "model": "Could you check the address again?",
+      "criteria": "礼貌请对方重新核实地址。"
+    },
+    "read": {
+      "source": "Send the box to room 6. Send the letter to room 9.",
+      "prompt": "信送到几号房？",
+      "options": [
+        "9",
+        "两个房间",
+        "6"
+      ],
+      "answer": "9"
+    },
+    "write": {
+      "prompt": "告诉快递员你在八号房。用 room，房号用英文。",
+      "answers": [
+        "I'm in room eight.",
+        "I am in room eight.",
+        "I’m in room eight."
+      ]
+    }
+  }
+}

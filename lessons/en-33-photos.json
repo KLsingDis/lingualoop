@@ -1,0 +1,90 @@
+{
+  "id": "en-33-photos",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "分享旅行照片",
+  "goal": "说出照片由谁拍、在哪里拍，征求分享许可。",
+  "phrases": [
+    [
+      "photo",
+      "照片"
+    ],
+    [
+      "camera",
+      "相机"
+    ]
+  ],
+  "example": "I took this photo in Kyoto. — 这张照片是我在京都拍的。",
+  "tip": "拍照用 take，过去用 took。指出一张用 this，多张用 these。换个城市说一遍。",
+  "practice": {
+    "listen": {
+      "source": "My brother took the photo. I lent him my camera.",
+      "prompt": "谁拍的照片？",
+      "options": [
+        "说话人",
+        "哥哥",
+        "朋友"
+      ],
+      "answer": "哥哥"
+    },
+    "speak": {
+      "prompt": "告诉朋友这张照片是昨天拍的，说清是你拍的。",
+      "model": "I took this photo yesterday.",
+      "criteria": "明确拍照人、这张照片和昨天。"
+    },
+    "read": {
+      "source": "Lake album: May, Kyoto. June, Osaka. July, Tokyo.",
+      "prompt": "大阪照片是几月的？",
+      "options": [
+        "六月",
+        "七月",
+        "五月"
+      ],
+      "answer": "六月"
+    },
+    "write": {
+      "prompt": "告诉同伴你在大阪拍了这张照片。用 took 和 this。",
+      "answers": [
+        "I took this photo in Osaka.",
+        "I took this picture in Osaka."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "You can share the mountain photo, but keep the family photo private.",
+      "prompt": "允许分享哪张？",
+      "options": [
+        "全家福",
+        "两张都可以",
+        "山景"
+      ],
+      "answer": "山景"
+    },
+    "speak": {
+      "prompt": "问朋友能否把这张照片发给姐姐。",
+      "model": "Can I send this photo to my sister?",
+      "criteria": "要征得同意，说明照片和接收人。"
+    },
+    "read": {
+      "source": "Please send only the beach photo to our group. Keep the rest private.",
+      "prompt": "群里应发哪张？",
+      "options": [
+        "家庭照",
+        "山景",
+        "海边"
+      ],
+      "answer": "海边"
+    },
+    "write": {
+      "prompt": "问朋友能把这张照片发给妈妈吗。用 Can I 和 send。",
+      "answers": [
+        "Can I send this photo to my mom?",
+        "Can I send this picture to my mother?",
+        "Can I send this photo to my mother?",
+        "Can I send this photo to my mum?"
+      ]
+    }
+  }
+}

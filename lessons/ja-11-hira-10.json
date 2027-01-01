@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-10",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名拗音 · ちゃ ちゅ ちょ",
+  "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "ちゃ",
+      "平假名 · cha"
+    ],
+    [
+      "ちゅ",
+      "平假名 · chu"
+    ],
+    [
+      "ちょ",
+      "平假名 · cho"
+    ]
+  ],
+  "sounds": {
+    "ちゃ": {
+      "word": "おちゃ",
+      "gloss": "茶",
+      "compare": "ちや"
+    },
+    "ちゅ": {
+      "word": "ちゅうい",
+      "gloss": "注意",
+      "compare": "ちゆ"
+    },
+    "ちょ": {
+      "word": "ちょき",
+      "gloss": "剪刀手",
+      "compare": "ちよ"
+    }
+  },
+  "example": "ちゃ cha · ちゅ chu · ちょ cho",
+  "exampleAudio": "ちゃ、ちゅ、ちょ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ちゃ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "ちゅ",
+        "ちょ",
+        "ちゃ"
+      ],
+      "answer": "ちゃ"
+    },
+    "speak": {
+      "prompt": "依次读出 ちゃ、ちょ",
+      "model": "ちゃ、ちょ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ちゅ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "chu",
+        "cho",
+        "cha"
+      ],
+      "answer": "chu"
+    },
+    "write": {
+      "prompt": "用平假名输入 cha 对应的字形。",
+      "answers": [
+        "ちゃ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ちゅ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "ちゃ",
+        "ちゅ",
+        "ちょ"
+      ],
+      "answer": "ちゅ"
+    },
+    "speak": {
+      "prompt": "依次读出 ちゅ、ちょ",
+      "model": "ちゅ、ちょ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ちゃ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "cho",
+        "cha",
+        "chu"
+      ],
+      "answer": "cha"
+    },
+    "write": {
+      "prompt": "用平假名输入 cho 对应的字形。",
+      "answers": [
+        "ちょ"
+      ]
+    }
+  }
+}

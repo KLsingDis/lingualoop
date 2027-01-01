@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-15",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · ミャ ミュ ミョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ミャ",
+      "片假名 · mya"
+    ],
+    [
+      "ミュ",
+      "片假名 · myu"
+    ],
+    [
+      "ミョ",
+      "片假名 · myo"
+    ]
+  ],
+  "sounds": {
+    "ミャ": {
+      "word": "ミャク",
+      "gloss": "脉搏",
+      "compare": "ミヤ"
+    },
+    "ミュ": {
+      "word": "ミュウジック",
+      "gloss": "音乐",
+      "compare": "ミユ"
+    },
+    "ミョ": {
+      "word": "ミョウジ",
+      "gloss": "姓氏",
+      "compare": "ミヨ"
+    }
+  },
+  "example": "ミャ mya · ミュ myu · ミョ myo",
+  "exampleAudio": "ミャ、ミュ、ミョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ミャ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ミャ",
+        "ミュ",
+        "ミョ"
+      ],
+      "answer": "ミャ"
+    },
+    "speak": {
+      "prompt": "依次读出 ミャ、ミョ",
+      "model": "ミャ、ミョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ミュ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "myu",
+        "myo",
+        "mya"
+      ],
+      "answer": "myu"
+    },
+    "write": {
+      "prompt": "用片假名输入 mya 对应的字形。",
+      "answers": [
+        "ミャ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ミュ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ミョ",
+        "ミャ",
+        "ミュ"
+      ],
+      "answer": "ミュ"
+    },
+    "speak": {
+      "prompt": "依次读出 ミュ、ミョ",
+      "model": "ミュ、ミョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ミャ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "myo",
+        "mya",
+        "myu"
+      ],
+      "answer": "mya"
+    },
+    "write": {
+      "prompt": "用片假名输入 myo 对应的字形。",
+      "answers": [
+        "ミョ"
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "en-50-gift",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "合选生日礼物",
+  "goal": "弄清收礼人的喜好和预算，提出建议。",
+  "phrases": [
+    [
+      "gift",
+      "礼物"
+    ],
+    [
+      "birthday",
+      "生日"
+    ]
+  ],
+  "example": "Let's buy a gift for Mia. — 我们给米娅买礼物吧。",
+  "tip": "buy something for someone 指给谁买东西，也可以说 buy someone something。试给爸爸买一本书。",
+  "practice": {
+    "listen": {
+      "source": "Sam likes music, but he already has these headphones. Let's get a book.",
+      "prompt": "最后建议送什么？",
+      "options": [
+        "耳机",
+        "书",
+        "唱片"
+      ],
+      "answer": "书"
+    },
+    "speak": {
+      "prompt": "提议为爸爸买一本书。",
+      "model": "Let's buy a book for Dad.",
+      "criteria": "建议采购，收礼人和礼物明确。"
+    },
+    "read": {
+      "source": "Our budget is 20 dollars. Scarf: 18. Bag: 25. Watch: 30.",
+      "prompt": "预算内能买哪样？",
+      "options": [
+        "手表",
+        "围巾",
+        "包"
+      ],
+      "answer": "围巾"
+    },
+    "write": {
+      "prompt": "提议给妈妈买花。用 Let's 和 flowers。",
+      "answers": [
+        "Let's buy flowers for Mom.",
+        "Let's buy Mom flowers.",
+        "Let’s buy flowers for Mom.",
+        "Let's buy some flowers for Mum.",
+        "Let's buy some flowers for Mom.",
+        "Let's buy flowers for Mum.",
+        "Let's buy Mum flowers.",
+        "Let’s buy Mom flowers.",
+        "Let’s buy some flowers for Mum.",
+        "Let’s buy some flowers for Mom.",
+        "Let’s buy flowers for Mum.",
+        "Let’s buy Mum flowers."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Her birthday is on Monday, but the party is on Saturday.",
+      "prompt": "聚会是哪天？",
+      "options": [
+        "周日",
+        "周六",
+        "周一"
+      ],
+      "answer": "周六"
+    },
+    "speak": {
+      "prompt": "问朋友想要什么生日礼物。",
+      "model": "What would you like for your birthday?",
+      "criteria": "询问愿望，点明生日。"
+    },
+    "read": {
+      "source": "Please sign the card by Friday. I'll buy the gift on Thursday.",
+      "prompt": "最迟何时签卡片？",
+      "options": [
+        "周六",
+        "周五",
+        "周四"
+      ],
+      "answer": "周五"
+    },
+    "write": {
+      "prompt": "告诉朋友昨天给妹妹买了包。用 bought 和 my sister。",
+      "answers": [
+        "I bought a bag for my sister yesterday.",
+        "I bought my sister a bag yesterday.",
+        "I bought a bag for my younger sister yesterday.",
+        "Yesterday I bought my sister a bag."
+      ]
+    }
+  }
+}

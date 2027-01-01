@@ -1,0 +1,89 @@
+{
+  "id": "en-45-studyspot",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "挑自习地点",
+  "goal": "对比拥挤程度和设施，说明偏好。",
+  "phrases": [
+    [
+      "crowded",
+      "拥挤"
+    ],
+    [
+      "library",
+      "图书馆"
+    ]
+  ],
+  "example": "The library is less crowded. — 图书馆人比较少。",
+  "tip": "less crowded 表示没那么挤，more crowded 表示更挤。换成咖啡馆说两种情况。",
+  "practice": {
+    "listen": {
+      "source": "The cafe is full. There are empty seats at the library.",
+      "prompt": "哪里还有座位？",
+      "options": [
+        "两处都没有",
+        "咖啡馆",
+        "图书馆"
+      ],
+      "answer": "图书馆"
+    },
+    "speak": {
+      "prompt": "问朋友图书馆现在挤不挤。",
+      "model": "Is the library crowded now?",
+      "criteria": "问当前状态，地点清楚。"
+    },
+    "read": {
+      "source": "Study room A has outlets. Room B has a printer. Room C is closed.",
+      "prompt": "要给电脑充电去哪间？",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": "A"
+    },
+    "write": {
+      "prompt": "告诉同伴咖啡馆更挤。用 the cafe 和 more。",
+      "answers": [
+        "The cafe is more crowded.",
+        "The café is more crowded."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The first floor is noisy. Let's study on the third floor.",
+      "prompt": "建议去哪层学习？",
+      "options": [
+        "三楼",
+        "二楼",
+        "一楼"
+      ],
+      "answer": "三楼"
+    },
+    "speak": {
+      "prompt": "说自己更喜欢安静的图书馆。",
+      "model": "I prefer the library because it's quiet.",
+      "criteria": "表达偏好和理由。"
+    },
+    "read": {
+      "source": "No talking on level two. Use level one for group work.",
+      "prompt": "小组讨论去哪层？",
+      "options": [
+        "一楼",
+        "二楼",
+        "两层都行"
+      ],
+      "answer": "一楼"
+    },
+    "write": {
+      "prompt": "问同伴车站现在挤不挤。用 station 和 now。",
+      "answers": [
+        "Is the station crowded now?",
+        "Is the station crowded right now?",
+        "Is the train station crowded now?"
+      ]
+    }
+  }
+}

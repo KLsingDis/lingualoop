@@ -1,0 +1,90 @@
+{
+  "id": "en-34-film",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "聊观影感受",
+  "goal": "区别故事和音乐的评价，用过去式表达感受。",
+  "phrases": [
+    [
+      "movie",
+      "电影"
+    ],
+    [
+      "interesting",
+      "有趣的"
+    ]
+  ],
+  "example": "The movie was interesting. — 电影很有趣。",
+  "tip": "一个对象用 was，多个用 were。试把一部电影换成两部电影。",
+  "practice": {
+    "listen": {
+      "source": "The story was short, but the music was beautiful.",
+      "prompt": "什么被称赞为优美？",
+      "options": [
+        "画面",
+        "音乐",
+        "故事"
+      ],
+      "answer": "音乐"
+    },
+    "speak": {
+      "prompt": "告诉朋友故事很有趣，但很长。",
+      "model": "The story was interesting but long.",
+      "criteria": "同时表达有趣和长，指过去看的故事。"
+    },
+    "read": {
+      "source": "Film club: The first movie was funny. The second was scary.",
+      "prompt": "哪部吓人？",
+      "options": [
+        "第二部",
+        "第一部",
+        "两部"
+      ],
+      "answer": "第二部"
+    },
+    "write": {
+      "prompt": "告诉同学电影很长，指刚看完的那部。用 movie 和过去式。",
+      "answers": [
+        "The movie was long.",
+        "That movie was long.",
+        "It was a long movie."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The first movie was boring. The second was much better.",
+      "prompt": "更喜欢哪一部？",
+      "options": [
+        "第一部",
+        "第二部",
+        "一样喜欢"
+      ],
+      "answer": "第二部"
+    },
+    "speak": {
+      "prompt": "问朋友昨天看的电影有趣吗。",
+      "model": "Was the movie interesting yesterday?",
+      "criteria": "口头提问，有昨天和有趣两个信息。"
+    },
+    "read": {
+      "source": "I loved the music, but the ending was sad.",
+      "prompt": "哪一部分让人难过？",
+      "options": [
+        "开头",
+        "音乐",
+        "结尾"
+      ],
+      "answer": "结尾"
+    },
+    "write": {
+      "prompt": "告诉朋友两部电影都很有趣。用 both 和 interesting。",
+      "answers": [
+        "Both movies were interesting.",
+        "Both of the movies were interesting.",
+        "Both of those movies were interesting."
+      ]
+    }
+  }
+}

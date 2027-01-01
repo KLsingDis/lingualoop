@@ -1008,7 +1008,7 @@ const LESSONS = [
     ],
     "example": "iː sheep · ɪ ship · e bed · æ cat",
     "exampleAudio": "sheep, ship, bed, cat",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "sheep",
@@ -1078,6 +1078,28 @@ const LESSONS = [
           "e"
         ]
       }
+    },
+    "sounds": {
+      "iː": {
+        "word": "sheep",
+        "gloss": "绵羊",
+        "compare": "/ɪ/"
+      },
+      "ɪ": {
+        "word": "ship",
+        "gloss": "船",
+        "compare": "/iː/"
+      },
+      "e": {
+        "word": "bed",
+        "gloss": "床",
+        "compare": "/æ/"
+      },
+      "æ": {
+        "word": "cat",
+        "gloss": "猫",
+        "compare": "/e/"
+      }
     }
   },
   {
@@ -1112,7 +1134,7 @@ const LESSONS = [
     ],
     "example": "ɑː father · ɒ hot · ɔː law · ʊ foot · uː food",
     "exampleAudio": "father, hot, law, foot, food",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "father",
@@ -1186,6 +1208,33 @@ const LESSONS = [
           "ɔː"
         ]
       }
+    },
+    "sounds": {
+      "ɑː": {
+        "word": "father",
+        "gloss": "父亲",
+        "compare": "/ʌ/"
+      },
+      "ɒ": {
+        "word": "hot",
+        "gloss": "热的",
+        "compare": "/ɔː/"
+      },
+      "ɔː": {
+        "word": "law",
+        "gloss": "法律",
+        "compare": "/ɒ/"
+      },
+      "ʊ": {
+        "word": "foot",
+        "gloss": "脚",
+        "compare": "/uː/"
+      },
+      "uː": {
+        "word": "food",
+        "gloss": "食物",
+        "compare": "/ʊ/"
+      }
     }
   },
   {
@@ -1212,7 +1261,7 @@ const LESSONS = [
     ],
     "example": "ʌ cup · ɜː bird · ə about",
     "exampleAudio": "cup, bird, about",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "cup",
@@ -1278,6 +1327,23 @@ const LESSONS = [
           "ə"
         ]
       }
+    },
+    "sounds": {
+      "ʌ": {
+        "word": "cup",
+        "gloss": "杯子",
+        "compare": "/ɑː/"
+      },
+      "ɜː": {
+        "word": "bird",
+        "gloss": "鸟",
+        "compare": "/ə/"
+      },
+      "ə": {
+        "word": "about",
+        "gloss": "关于",
+        "compare": "/ɜː/"
+      }
     }
   },
   {
@@ -1308,7 +1374,7 @@ const LESSONS = [
     ],
     "example": "eɪ day · aɪ time · ɔɪ boy · əʊ go",
     "exampleAudio": "day, time, boy, go",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "day",
@@ -1378,6 +1444,28 @@ const LESSONS = [
           "ɔɪ"
         ]
       }
+    },
+    "sounds": {
+      "eɪ": {
+        "word": "day",
+        "gloss": "白天",
+        "compare": "/aɪ/"
+      },
+      "aɪ": {
+        "word": "time",
+        "gloss": "时间",
+        "compare": "/eɪ/"
+      },
+      "ɔɪ": {
+        "word": "boy",
+        "gloss": "男孩",
+        "compare": "/ɔː/"
+      },
+      "əʊ": {
+        "word": "go",
+        "gloss": "去",
+        "compare": "/aʊ/"
+      }
     }
   },
   {
@@ -1408,7 +1496,7 @@ const LESSONS = [
     ],
     "example": "aʊ now · ɪə near · eə hair · ʊə tour",
     "exampleAudio": "now, near, hair, tour",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "now",
@@ -1478,6 +1566,28 @@ const LESSONS = [
           "eə"
         ]
       }
+    },
+    "sounds": {
+      "aʊ": {
+        "word": "now",
+        "gloss": "现在",
+        "compare": "/əʊ/"
+      },
+      "ɪə": {
+        "word": "near",
+        "gloss": "近的",
+        "compare": "/eə/"
+      },
+      "eə": {
+        "word": "hair",
+        "gloss": "头发",
+        "compare": "/ɪə/"
+      },
+      "ʊə": {
+        "word": "tour",
+        "gloss": "旅行",
+        "compare": "/ʊ/"
+      }
     }
   },
   {
@@ -1508,7 +1618,7 @@ const LESSONS = [
     ],
     "example": "p pen · b bag · t tea · d dog",
     "exampleAudio": "pen, bag, tea, dog",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "pen",
@@ -1578,6 +1688,28 @@ const LESSONS = [
           "t"
         ]
       }
+    },
+    "sounds": {
+      "p": {
+        "word": "pen",
+        "gloss": "笔",
+        "compare": "/b/"
+      },
+      "b": {
+        "word": "bag",
+        "gloss": "包",
+        "compare": "/p/"
+      },
+      "t": {
+        "word": "tea",
+        "gloss": "茶",
+        "compare": "/d/"
+      },
+      "d": {
+        "word": "dog",
+        "gloss": "狗",
+        "compare": "/t/"
+      }
     }
   },
   {
@@ -1608,7 +1740,7 @@ const LESSONS = [
     ],
     "example": "k key · ɡ go · f fan · v van",
     "exampleAudio": "key, go, fan, van",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "key",
@@ -1678,6 +1810,28 @@ const LESSONS = [
           "f"
         ]
       }
+    },
+    "sounds": {
+      "k": {
+        "word": "key",
+        "gloss": "钥匙",
+        "compare": "/ɡ/"
+      },
+      "ɡ": {
+        "word": "go",
+        "gloss": "去",
+        "compare": "/k/"
+      },
+      "f": {
+        "word": "fan",
+        "gloss": "风扇",
+        "compare": "/v/"
+      },
+      "v": {
+        "word": "van",
+        "gloss": "厢式车",
+        "compare": "/f/"
+      }
     }
   },
   {
@@ -1708,7 +1862,7 @@ const LESSONS = [
     ],
     "example": "θ thin · ð this · s see · z zoo",
     "exampleAudio": "thin, this, see, zoo",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "thin",
@@ -1778,6 +1932,28 @@ const LESSONS = [
           "s"
         ]
       }
+    },
+    "sounds": {
+      "θ": {
+        "word": "thin",
+        "gloss": "瘦的",
+        "compare": "/ð/"
+      },
+      "ð": {
+        "word": "this",
+        "gloss": "这个",
+        "compare": "/θ/"
+      },
+      "s": {
+        "word": "see",
+        "gloss": "看见",
+        "compare": "/z/"
+      },
+      "z": {
+        "word": "zoo",
+        "gloss": "动物园",
+        "compare": "/s/"
+      }
     }
   },
   {
@@ -1804,7 +1980,7 @@ const LESSONS = [
     ],
     "example": "ʃ shoe · ʒ vision · h hat",
     "exampleAudio": "shoe, vision, hat",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "shoe",
@@ -1870,6 +2046,23 @@ const LESSONS = [
           "h"
         ]
       }
+    },
+    "sounds": {
+      "ʃ": {
+        "word": "shoe",
+        "gloss": "鞋",
+        "compare": "/ʒ/"
+      },
+      "ʒ": {
+        "word": "vision",
+        "gloss": "视力",
+        "compare": "/ʃ/"
+      },
+      "h": {
+        "word": "hat",
+        "gloss": "帽子",
+        "compare": "/f/"
+      }
     }
   },
   {
@@ -1904,7 +2097,7 @@ const LESSONS = [
     ],
     "example": "tʃ chair · dʒ jam · m man · n net · ŋ sing",
     "exampleAudio": "chair, jam, man, net, sing",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "chair",
@@ -1978,6 +2171,33 @@ const LESSONS = [
           "m"
         ]
       }
+    },
+    "sounds": {
+      "tʃ": {
+        "word": "chair",
+        "gloss": "椅子",
+        "compare": "/dʒ/"
+      },
+      "dʒ": {
+        "word": "jam",
+        "gloss": "果酱",
+        "compare": "/tʃ/"
+      },
+      "m": {
+        "word": "man",
+        "gloss": "男人",
+        "compare": "/n/"
+      },
+      "n": {
+        "word": "net",
+        "gloss": "网",
+        "compare": "/ŋ/"
+      },
+      "ŋ": {
+        "word": "sing",
+        "gloss": "唱歌",
+        "compare": "/n/"
+      }
     }
   },
   {
@@ -2008,7 +2228,7 @@ const LESSONS = [
     ],
     "example": "l leaf · r red · j yes · w wet",
     "exampleAudio": "leaf, red, yes, wet",
-    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+    "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。 先听单音，再听例词。短促辅音结合例词辨认。",
     "practice": {
       "listen": {
         "source": "leaf",
@@ -2077,6 +2297,28 @@ const LESSONS = [
         "answers": [
           "j"
         ]
+      }
+    },
+    "sounds": {
+      "l": {
+        "word": "leaf",
+        "gloss": "叶子",
+        "compare": "/r/"
+      },
+      "r": {
+        "word": "red",
+        "gloss": "红色",
+        "compare": "/l/"
+      },
+      "j": {
+        "word": "yes",
+        "gloss": "是",
+        "compare": "/w/"
+      },
+      "w": {
+        "word": "wet",
+        "gloss": "湿的",
+        "compare": "/j/"
       }
     }
   },
@@ -3888,6 +4130,2287 @@ const LESSONS = [
     }
   },
   {
+    "id": "en-31-weekend",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "聊周末去向",
+    "goal": "说清哪天去了哪里，追问朋友的经历。",
+    "phrases": [
+      [
+        "yesterday",
+        "昨天"
+      ],
+      [
+        "park",
+        "公园"
+      ]
+    ],
+    "example": "I went to the park yesterday. — 昨天我去了公园。",
+    "tip": "go 的过去式是 went。问过去的事用 Did 加动词原形，试问对方有没有去公园。",
+    "practice": {
+      "listen": {
+        "source": "I went to the beach on Saturday and the park on Sunday.",
+        "prompt": "周六去了哪儿？",
+        "options": [
+          "海边",
+          "公园",
+          "书店"
+        ],
+        "answer": "海边"
+      },
+      "speak": {
+        "prompt": "向同学说你周日去了海边。",
+        "model": "I went to the beach on Sunday.",
+        "criteria": "说出周日、海边和过去的动作。"
+      },
+      "read": {
+        "source": "Saturday: I stayed home. Sunday: I visited the zoo.",
+        "prompt": "哪天去了动物园？",
+        "options": [
+          "周日",
+          "两天都去",
+          "周六"
+        ],
+        "answer": "周日"
+      },
+      "write": {
+        "prompt": "告诉朋友昨天去了图书馆。用 went 和 library。",
+        "answers": [
+          "I went to the library yesterday.",
+          "Yesterday I went to the library.",
+          "Yesterday, I went to the library."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I planned to go to the zoo, but I stayed home.",
+        "prompt": "最后在哪里？",
+        "options": [
+          "学校",
+          "动物园",
+          "家里"
+        ],
+        "answer": "家里"
+      },
+      "speak": {
+        "prompt": "问同伴昨天去没去动物园。",
+        "model": "Did you go to the zoo yesterday?",
+        "criteria": "问的是昨天是否去过，地点是动物园。"
+      },
+      "read": {
+        "source": "I went to the market with my sister. Dad stayed home.",
+        "prompt": "谁一起去了市场？",
+        "options": [
+          "爸爸",
+          "朋友",
+          "姐姐或妹妹"
+        ],
+        "answer": "姐姐或妹妹"
+      },
+      "write": {
+        "prompt": "问朋友周六去了公园吗。用 Did 开头。",
+        "answers": [
+          "Did you go to the park on Saturday?",
+          "Did you go to the park Saturday?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-32-breakfast",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "聊早餐和习惯",
+    "goal": "分清平时吃什么和今天实际吃了什么。",
+    "phrases": [
+      [
+        "usually",
+        "平时"
+      ],
+      [
+        "bread",
+        "面包"
+      ]
+    ],
+    "example": "I usually eat bread. — 我平时吃面包。",
+    "tip": "平时用 eat，过去用 ate，过去没吃用 didn't eat。试把面包换成鸡蛋。",
+    "practice": {
+      "listen": {
+        "source": "I usually eat eggs, but this morning I had rice.",
+        "prompt": "今天早上吃了什么？",
+        "options": [
+          "鸡蛋",
+          "米饭",
+          "面包"
+        ],
+        "answer": "米饭"
+      },
+      "speak": {
+        "prompt": "告诉室友今早吃了面包。",
+        "model": "I ate bread this morning.",
+        "criteria": "有今早、面包和已完成的动作。"
+      },
+      "read": {
+        "source": "Breakfast log: Monday, rice. Tuesday, eggs. Wednesday, bread.",
+        "prompt": "周二早餐吃什么？",
+        "options": [
+          "米饭",
+          "鸡蛋",
+          "面包"
+        ],
+        "answer": "鸡蛋"
+      },
+      "write": {
+        "prompt": "给朋友写今早吃了鸡蛋。用 ate，鸡蛋用复数。",
+        "answers": [
+          "I ate eggs this morning.",
+          "This morning I ate eggs.",
+          "This morning, I ate eggs."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "We had tea and fruit. We didn't have any bread.",
+        "prompt": "没吃什么？",
+        "options": [
+          "水果",
+          "两样都没吃",
+          "面包"
+        ],
+        "answer": "面包"
+      },
+      "speak": {
+        "prompt": "告诉朋友早上没吃鸡蛋。",
+        "model": "I didn't eat eggs this morning.",
+        "criteria": "否定过去，说明食物和时间。"
+      },
+      "read": {
+        "source": "Yesterday I skipped breakfast. Today I had soup at eight.",
+        "prompt": "哪天没吃早餐？",
+        "options": [
+          "今天",
+          "两天",
+          "昨天"
+        ],
+        "answer": "昨天"
+      },
+      "write": {
+        "prompt": "给朋友写昨天没吃面包。用 eat 的过去否定式。",
+        "answers": [
+          "I didn't eat bread yesterday.",
+          "I did not eat bread yesterday.",
+          "I didn't eat any bread yesterday.",
+          "I didn’t eat bread yesterday.",
+          "I didn’t eat any bread yesterday."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-33-photos",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "分享旅行照片",
+    "goal": "说出照片由谁拍、在哪里拍，征求分享许可。",
+    "phrases": [
+      [
+        "photo",
+        "照片"
+      ],
+      [
+        "camera",
+        "相机"
+      ]
+    ],
+    "example": "I took this photo in Kyoto. — 这张照片是我在京都拍的。",
+    "tip": "拍照用 take，过去用 took。指出一张用 this，多张用 these。换个城市说一遍。",
+    "practice": {
+      "listen": {
+        "source": "My brother took the photo. I lent him my camera.",
+        "prompt": "谁拍的照片？",
+        "options": [
+          "说话人",
+          "哥哥",
+          "朋友"
+        ],
+        "answer": "哥哥"
+      },
+      "speak": {
+        "prompt": "告诉朋友这张照片是昨天拍的，说清是你拍的。",
+        "model": "I took this photo yesterday.",
+        "criteria": "明确拍照人、这张照片和昨天。"
+      },
+      "read": {
+        "source": "Lake album: May, Kyoto. June, Osaka. July, Tokyo.",
+        "prompt": "大阪照片是几月的？",
+        "options": [
+          "六月",
+          "七月",
+          "五月"
+        ],
+        "answer": "六月"
+      },
+      "write": {
+        "prompt": "告诉同伴你在大阪拍了这张照片。用 took 和 this。",
+        "answers": [
+          "I took this photo in Osaka.",
+          "I took this picture in Osaka."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "You can share the mountain photo, but keep the family photo private.",
+        "prompt": "允许分享哪张？",
+        "options": [
+          "全家福",
+          "两张都可以",
+          "山景"
+        ],
+        "answer": "山景"
+      },
+      "speak": {
+        "prompt": "问朋友能否把这张照片发给姐姐。",
+        "model": "Can I send this photo to my sister?",
+        "criteria": "要征得同意，说明照片和接收人。"
+      },
+      "read": {
+        "source": "Please send only the beach photo to our group. Keep the rest private.",
+        "prompt": "群里应发哪张？",
+        "options": [
+          "家庭照",
+          "山景",
+          "海边"
+        ],
+        "answer": "海边"
+      },
+      "write": {
+        "prompt": "问朋友能把这张照片发给妈妈吗。用 Can I 和 send。",
+        "answers": [
+          "Can I send this photo to my mom?",
+          "Can I send this picture to my mother?",
+          "Can I send this photo to my mother?",
+          "Can I send this photo to my mum?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-34-film",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "聊观影感受",
+    "goal": "区别故事和音乐的评价，用过去式表达感受。",
+    "phrases": [
+      [
+        "movie",
+        "电影"
+      ],
+      [
+        "interesting",
+        "有趣的"
+      ]
+    ],
+    "example": "The movie was interesting. — 电影很有趣。",
+    "tip": "一个对象用 was，多个用 were。试把一部电影换成两部电影。",
+    "practice": {
+      "listen": {
+        "source": "The story was short, but the music was beautiful.",
+        "prompt": "什么被称赞为优美？",
+        "options": [
+          "画面",
+          "音乐",
+          "故事"
+        ],
+        "answer": "音乐"
+      },
+      "speak": {
+        "prompt": "告诉朋友故事很有趣，但很长。",
+        "model": "The story was interesting but long.",
+        "criteria": "同时表达有趣和长，指过去看的故事。"
+      },
+      "read": {
+        "source": "Film club: The first movie was funny. The second was scary.",
+        "prompt": "哪部吓人？",
+        "options": [
+          "第二部",
+          "第一部",
+          "两部"
+        ],
+        "answer": "第二部"
+      },
+      "write": {
+        "prompt": "告诉同学电影很长，指刚看完的那部。用 movie 和过去式。",
+        "answers": [
+          "The movie was long.",
+          "That movie was long.",
+          "It was a long movie."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The first movie was boring. The second was much better.",
+        "prompt": "更喜欢哪一部？",
+        "options": [
+          "第一部",
+          "第二部",
+          "一样喜欢"
+        ],
+        "answer": "第二部"
+      },
+      "speak": {
+        "prompt": "问朋友昨天看的电影有趣吗。",
+        "model": "Was the movie interesting yesterday?",
+        "criteria": "口头提问，有昨天和有趣两个信息。"
+      },
+      "read": {
+        "source": "I loved the music, but the ending was sad.",
+        "prompt": "哪一部分让人难过？",
+        "options": [
+          "开头",
+          "音乐",
+          "结尾"
+        ],
+        "answer": "结尾"
+      },
+      "write": {
+        "prompt": "告诉朋友两部电影都很有趣。用 both 和 interesting。",
+        "answers": [
+          "Both movies were interesting.",
+          "Both of the movies were interesting.",
+          "Both of those movies were interesting."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-35-class",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "复盘第一堂课",
+    "goal": "区分已经学过和还没学过的内容，描述上课体验。",
+    "phrases": [
+      [
+        "lesson",
+        "课"
+      ],
+      [
+        "difficult",
+        "难的"
+      ]
+    ],
+    "example": "The first lesson was difficult. — 第一堂课很难。",
+    "tip": "学了用 learned，没学用 didn't learn。用这两种形式说说昨天的课。",
+    "practice": {
+      "listen": {
+        "source": "We learned five words and wrote two sentences.",
+        "prompt": "写了几句话？",
+        "options": [
+          "五句",
+          "两句",
+          "七句"
+        ],
+        "answer": "两句"
+      },
+      "speak": {
+        "prompt": "告诉老师昨天学了三个新词。",
+        "model": "I learned three new words yesterday.",
+        "criteria": "提到昨天、三个和新词。"
+      },
+      "read": {
+        "source": "Monday: reading. Tuesday: writing. Friday: speaking.",
+        "prompt": "哪天练写作？",
+        "options": [
+          "周一",
+          "周五",
+          "周二"
+        ],
+        "answer": "周二"
+      },
+      "write": {
+        "prompt": "给同学写昨天学了两个新词。用 learned 或 learnt，数字拼写。",
+        "answers": [
+          "I learned two new words yesterday.",
+          "I learnt two new words yesterday.",
+          "Yesterday I learned two new words."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "Reading was easy. Writing was hard, so I practiced again.",
+        "prompt": "为什么又练了一遍？",
+        "options": [
+          "听不清",
+          "写很难",
+          "读很难"
+        ],
+        "answer": "写很难"
+      },
+      "speak": {
+        "prompt": "向同伴说明昨天的课并不难。",
+        "model": "Yesterday's lesson wasn't difficult.",
+        "criteria": "说明昨天的课，正确表达不难。"
+      },
+      "read": {
+        "source": "I learned the words, but I haven't learned the grammar yet.",
+        "prompt": "哪项还没学？",
+        "options": [
+          "单词",
+          "两项都没学",
+          "语法"
+        ],
+        "answer": "语法"
+      },
+      "write": {
+        "prompt": "给朋友写今天的课很简单。用 lesson 和 easy 的过去表达。",
+        "answers": [
+          "Today's lesson was easy.",
+          "The lesson was easy today.",
+          "Today’s lesson was easy."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-36-call",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "接电话时说明近况",
+    "goal": "听出对方在做什么，约定回电。",
+    "phrases": [
+      [
+        "call back",
+        "回电话"
+      ],
+      [
+        "meeting",
+        "会议"
+      ]
+    ],
+    "example": "I'm in a meeting. — 我正在开会。",
+    "tip": "正在做事用 am 加动词 ing。承诺稍后再做用 will。换成开车后回电。",
+    "practice": {
+      "listen": {
+        "source": "I'm driving now. I'll call you after lunch.",
+        "prompt": "何时回电？",
+        "options": [
+          "午饭前",
+          "午饭后",
+          "开车时"
+        ],
+        "answer": "午饭后"
+      },
+      "speak": {
+        "prompt": "告诉同事正在吃饭，稍后回电话。",
+        "model": "I'm eating now. I'll call back later.",
+        "criteria": "说出正在吃饭和稍后回电。"
+      },
+      "read": {
+        "source": "At my desk until noon. In a meeting from two to four.",
+        "prompt": "下午三点在做什么？",
+        "options": [
+          "在工位",
+          "开会",
+          "吃饭"
+        ],
+        "answer": "开会"
+      },
+      "write": {
+        "prompt": "告诉朋友自己现在正在工作。用 work 的进行时，写出现在。",
+        "answers": [
+          "I'm working now.",
+          "I’m working now.",
+          "I am working now.",
+          "I'm working right now.",
+          "I'm currently working.",
+          "I’m working right now.",
+          "I’m currently working."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I finished work, but I'm on the train. Please text me.",
+        "prompt": "现在在哪里？",
+        "options": [
+          "电车上",
+          "家里",
+          "办公室"
+        ],
+        "answer": "电车上"
+      },
+      "speak": {
+        "prompt": "请同伴晚饭后给你回电话。",
+        "model": "Please call me back after dinner.",
+        "criteria": "要求回电，约在晚饭后。"
+      },
+      "read": {
+        "source": "Call me before class, not during class. I'll be free at noon.",
+        "prompt": "何时要求来电？",
+        "options": [
+          "只限课后",
+          "上课时",
+          "课前"
+        ],
+        "answer": "课前"
+      },
+      "write": {
+        "prompt": "给同事写你会在会议后回电。用 will 和 call back。",
+        "answers": [
+          "I'll call back after the meeting.",
+          "I will call back after the meeting.",
+          "I’ll call back after the meeting.",
+          "I'll call you back after the meeting.",
+          "I’ll call you back after the meeting."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-37-cooking",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "厨房里分工",
+    "goal": "听懂正在做的步骤，告诉家人还要准备什么。",
+    "phrases": [
+      [
+        "cut",
+        "切"
+      ],
+      [
+        "wash",
+        "洗"
+      ]
+    ],
+    "example": "I'm washing the rice. — 我在洗米。",
+    "tip": "cut 写作 cutting，wash 写作 washing。把洗米换成切菜再造句。",
+    "practice": {
+      "listen": {
+        "source": "I'm cutting carrots. Can you wash the tomatoes?",
+        "prompt": "请你洗什么？",
+        "options": [
+          "米",
+          "胡萝卜",
+          "番茄"
+        ],
+        "answer": "番茄"
+      },
+      "speak": {
+        "prompt": "告诉家人正在切洋葱，请他们洗米。",
+        "model": "I'm cutting onions. Can you wash the rice?",
+        "criteria": "自己的动作与对方的任务都清楚。"
+      },
+      "read": {
+        "source": "Kai: wash rice. Emi: cut onions. Dad: make soup.",
+        "prompt": "谁切洋葱？",
+        "options": [
+          "Emi（エミ）",
+          "爸爸",
+          "凯（Kai）"
+        ],
+        "answer": "Emi（エミ）"
+      },
+      "write": {
+        "prompt": "告诉室友自己正在切番茄。用 cut 的进行时，番茄用复数。",
+        "answers": [
+          "I'm cutting tomatoes.",
+          "I am cutting tomatoes.",
+          "I’m cutting tomatoes.",
+          "I'm cutting the tomatoes.",
+          "I’m cutting the tomatoes."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I've washed the vegetables. Now I'm making soup.",
+        "prompt": "现在做什么？",
+        "options": [
+          "洗菜",
+          "做汤",
+          "切菜"
+        ],
+        "answer": "做汤"
+      },
+      "speak": {
+        "prompt": "告诉家人洗完米了，正在切菜。",
+        "model": "I washed the rice. Now I'm cutting vegetables.",
+        "criteria": "先完成和正在进行的动作有区别。"
+      },
+      "read": {
+        "source": "Wash the carrots first. Cut them before making the soup.",
+        "prompt": "洗完胡萝卜后紧接着做什么？",
+        "options": [
+          "开始煮汤",
+          "切胡萝卜",
+          "洗米"
+        ],
+        "answer": "切胡萝卜"
+      },
+      "write": {
+        "prompt": "告诉室友已经洗了苹果。用 washed 和 the，苹果用复数。",
+        "answers": [
+          "I washed the apples.",
+          "I've washed the apples.",
+          "I have washed the apples.",
+          "I already washed the apples.",
+          "I’ve washed the apples."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-38-chores",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "合租家务",
+    "goal": "从轮值表读出谁负责哪一天，说明进度。",
+    "phrases": [
+      [
+        "clean",
+        "干净的；打扫"
+      ],
+      [
+        "kitchen",
+        "厨房"
+      ]
+    ],
+    "example": "I'm cleaning the kitchen. — 我在打扫厨房。",
+    "tip": "正在做用 cleaning，做完了可用 cleaned。改成打扫浴室，再换人称为 we。",
+    "practice": {
+      "listen": {
+        "source": "I cleaned the bathroom. I'm cleaning the hall now.",
+        "prompt": "现在打扫哪里？",
+        "options": [
+          "浴室",
+          "走廊",
+          "厨房"
+        ],
+        "answer": "走廊"
+      },
+      "speak": {
+        "prompt": "告诉室友你昨天打扫了厨房。",
+        "model": "I cleaned the kitchen yesterday.",
+        "criteria": "明确昨天、厨房和已完成。"
+      },
+      "read": {
+        "source": "Kitchen duty: Sam on Monday, Kim on Tuesday, Lee on Friday.",
+        "prompt": "周二谁值日？",
+        "options": [
+          "Lee",
+          "Kim",
+          "Sam"
+        ],
+        "answer": "Kim"
+      },
+      "write": {
+        "prompt": "告诉室友你正在打扫自己的房间。用 my 和进行时。",
+        "answers": [
+          "I'm cleaning my room.",
+          "I am cleaning my room.",
+          "I’m cleaning my room.",
+          "I'm cleaning my room now.",
+          "I’m cleaning my room now."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "It's my turn to clean today. Your turn is tomorrow.",
+        "prompt": "听话人哪天打扫？",
+        "options": [
+          "昨天",
+          "明天",
+          "今天"
+        ],
+        "answer": "明天"
+      },
+      "speak": {
+        "prompt": "向室友确认今天是否轮到你自己打扫。",
+        "model": "Is it my turn to clean today?",
+        "criteria": "确认今天和自己是否轮值。"
+      },
+      "read": {
+        "source": "The hall is clean. The kitchen still needs work. Leave the bathroom for tomorrow.",
+        "prompt": "哪里已打扫完？",
+        "options": [
+          "浴室",
+          "走廊",
+          "厨房"
+        ],
+        "answer": "走廊"
+      },
+      "write": {
+        "prompt": "告诉室友你们昨天打扫了走廊。用 we 和 hall。",
+        "answers": [
+          "We cleaned the hall yesterday.",
+          "Yesterday we cleaned the hall.",
+          "Yesterday, we cleaned the hall."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-39-pickup",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "接人时辨认衣着",
+    "goal": "通过衣服特征找到人，并核实身份。",
+    "phrases": [
+      [
+        "wear",
+        "穿上衣"
+      ],
+      [
+        "jacket",
+        "夹克"
+      ]
+    ],
+    "example": "I'm wearing a blue jacket. — 我穿着蓝夹克。",
+    "tip": "穿着用 be wearing，单数夹克前加 a。把自己换成妹妹时注意 be 的变化。",
+    "practice": {
+      "listen": {
+        "source": "My sister is wearing a red jacket and carrying a black bag.",
+        "prompt": "夹克什么颜色？",
+        "options": [
+          "红色",
+          "蓝色",
+          "黑色"
+        ],
+        "answer": "红色"
+      },
+      "speak": {
+        "prompt": "告诉接站的人你穿白衬衫。",
+        "model": "I'm wearing a white shirt.",
+        "criteria": "明确自己、白色与衬衫。"
+      },
+      "read": {
+        "source": "Find Ben in a green shirt. His brother has a blue shirt.",
+        "prompt": "Ben 穿什么颜色？",
+        "options": [
+          "蓝色",
+          "红色",
+          "绿色"
+        ],
+        "answer": "绿色"
+      },
+      "write": {
+        "prompt": "告诉朋友你穿着黑夹克。用 wear 的进行时。",
+        "answers": [
+          "I'm wearing a black jacket.",
+          "I am wearing a black jacket.",
+          "I’m wearing a black jacket."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The man in blue shoes is my dad. I'm wearing white shoes.",
+        "prompt": "谁穿蓝鞋？",
+        "options": [
+          "说话人",
+          "两人都穿",
+          "爸爸"
+        ],
+        "answer": "爸爸"
+      },
+      "speak": {
+        "prompt": "问同伴穿红夹克的人是不是他哥哥。",
+        "model": "Is the person in the red jacket your brother?",
+        "criteria": "用颜色和衣物指人，询问关系。"
+      },
+      "read": {
+        "source": "Mia has red shoes and a white bag. Eva has a red bag and black shoes.",
+        "prompt": "谁拿着红色的包？",
+        "options": [
+          "Eva",
+          "Mia",
+          "两人"
+        ],
+        "answer": "Eva"
+      },
+      "write": {
+        "prompt": "告诉朋友你妹妹穿着黑鞋。用 my sister 和 wearing。",
+        "answers": [
+          "My sister is wearing black shoes.",
+          "My younger sister is wearing black shoes.",
+          "My sister's wearing black shoes.",
+          "My sister’s wearing black shoes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-40-queue",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "排队和等位",
+    "goal": "问清还要等多久，转告同伴队伍进度。",
+    "phrases": [
+      [
+        "line",
+        "队伍"
+      ],
+      [
+        "wait",
+        "等待"
+      ]
+    ],
+    "example": "We're waiting in line. — 我们在排队。",
+    "tip": "How long 问时长，How many 问人数。把还有多少人改成还要等多久。",
+    "practice": {
+      "listen": {
+        "source": "There are three people ahead of us. The wait is ten minutes.",
+        "prompt": "还需等几分钟？",
+        "options": [
+          "三分钟",
+          "十分钟",
+          "十三分钟"
+        ],
+        "answer": "十分钟"
+      },
+      "speak": {
+        "prompt": "向店员询问还要等几分钟。",
+        "model": "How many more minutes do we need to wait?",
+        "criteria": "明确要问剩余分钟数。"
+      },
+      "read": {
+        "source": "Ticket 8: ready. Ticket 9: next. Ticket 10: please wait.",
+        "prompt": "下一个号码是几号？",
+        "options": [
+          "八号",
+          "十号",
+          "九号"
+        ],
+        "answer": "九号"
+      },
+      "write": {
+        "prompt": "告诉朋友我们还要等五分钟。用 wait 和 five more minutes。",
+        "answers": [
+          "We need to wait five more minutes.",
+          "We have to wait five more minutes.",
+          "We'll wait five more minutes.",
+          "We must wait five more minutes.",
+          "We’ll wait five more minutes."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The line outside is long. Only two people are waiting inside.",
+        "prompt": "里面有几人在等？",
+        "options": [
+          "两人",
+          "三人",
+          "没有人"
+        ],
+        "answer": "两人"
+      },
+      "speak": {
+        "prompt": "告诉同伴你在外面排队。",
+        "model": "I'm waiting in line outside.",
+        "criteria": "正在排队且位置在室外。"
+      },
+      "read": {
+        "source": "Queue A: six people. Queue B: four people. Queue C: closed.",
+        "prompt": "开放队伍中哪队短？",
+        "options": [
+          "A",
+          "C",
+          "B"
+        ],
+        "answer": "B"
+      },
+      "write": {
+        "prompt": "问朋友前面还有几个人。用 How many 和 ahead of us。",
+        "answers": [
+          "How many people are ahead of us?",
+          "How many people are there ahead of us?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-41-routes",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "比较出行路线",
+    "goal": "比较时间与费用，说明选择依据。",
+    "phrases": [
+      [
+        "faster",
+        "更快"
+      ],
+      [
+        "cheaper",
+        "更便宜"
+      ]
+    ],
+    "example": "The train is faster than the bus. — 电车比公交车快。",
+    "tip": "比较用形容词比较级加 than。fast 变 faster，cheap 变 cheaper。交换交通工具再说。",
+    "practice": {
+      "listen": {
+        "source": "The bus is cheaper, but the train saves ten minutes.",
+        "prompt": "想省时间选什么？",
+        "options": [
+          "电车",
+          "用时一样",
+          "公交车"
+        ],
+        "answer": "电车"
+      },
+      "speak": {
+        "prompt": "告诉朋友公交车比电车便宜。",
+        "model": "The bus is cheaper than the train.",
+        "criteria": "比较两种车，便宜的一方是公交车。"
+      },
+      "read": {
+        "source": "Bus to town: 35 minutes. Train: 20 minutes. Taxi: 25 minutes.",
+        "prompt": "哪种最快？",
+        "options": [
+          "公交车",
+          "电车",
+          "出租车"
+        ],
+        "answer": "电车"
+      },
+      "write": {
+        "prompt": "告诉朋友出租车比公交车快。用 the taxi 和比较级。",
+        "answers": [
+          "The taxi is faster than the bus.",
+          "The taxi is quicker than the bus."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "Walking takes twenty minutes. By bike it takes only ten.",
+        "prompt": "骑车要多久？",
+        "options": [
+          "十分钟",
+          "二十分钟",
+          "三十分钟"
+        ],
+        "answer": "十分钟"
+      },
+      "speak": {
+        "prompt": "向朋友确认骑车是否比走路快。",
+        "model": "Is cycling faster than walking?",
+        "criteria": "问句比较骑车和步行的速度。"
+      },
+      "read": {
+        "source": "Train: 500 yen. Bus: 300 yen. Bike rental: 200 yen.",
+        "prompt": "哪种最省钱？",
+        "options": [
+          "公交车",
+          "租自行车",
+          "电车"
+        ],
+        "answer": "租自行车"
+      },
+      "write": {
+        "prompt": "告诉朋友电车比出租车便宜。用 the train 和 than。",
+        "answers": [
+          "The train is cheaper than the taxi.",
+          "The train is cheaper than a taxi.",
+          "The train is less expensive than a taxi."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-42-rooms",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "挑选合租房间",
+    "goal": "比较房间大小、采光与安静程度。",
+    "phrases": [
+      [
+        "quiet",
+        "安静"
+      ],
+      [
+        "bright",
+        "明亮"
+      ]
+    ],
+    "example": "This room is brighter. — 这间更明亮。",
+    "tip": "bright 变 brighter，quiet 可用 quieter。对比 this room 和 that room，换优点再说。",
+    "practice": {
+      "listen": {
+        "source": "The front room is bigger, but the back room is quieter.",
+        "prompt": "想避开噪音选哪间？",
+        "options": [
+          "前面那间",
+          "两间一样",
+          "里面那间"
+        ],
+        "answer": "里面那间"
+      },
+      "speak": {
+        "prompt": "向房东提出想看一间安静的房间。",
+        "model": "I'd like to see a quiet room.",
+        "criteria": "提出看房请求，强调安静。"
+      },
+      "read": {
+        "source": "Room A: large, dark. Room B: small, sunny. Room C: small, dark.",
+        "prompt": "哪间日照好？",
+        "options": [
+          "B",
+          "A",
+          "C"
+        ],
+        "answer": "B"
+      },
+      "write": {
+        "prompt": "告诉室友这间房更安静。用 this room 和比较级。",
+        "answers": [
+          "This room is quieter.",
+          "This room's quieter.",
+          "This room’s quieter."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The room upstairs is bright, but there's no closet.",
+        "prompt": "楼上的房间缺什么？",
+        "options": [
+          "采光",
+          "壁橱",
+          "窗户"
+        ],
+        "answer": "壁橱"
+      },
+      "speak": {
+        "prompt": "问房东有没有更大的房间。",
+        "model": "Do you have a bigger room?",
+        "criteria": "询问可用房间，要求更大。"
+      },
+      "read": {
+        "source": "East room: desk included. West room: bed only. North room: no furniture.",
+        "prompt": "哪间有书桌？",
+        "options": [
+          "北边",
+          "东边",
+          "西边"
+        ],
+        "answer": "东边"
+      },
+      "write": {
+        "prompt": "给房东留言，想看明亮的房间。用 would like 和 bright。",
+        "answers": [
+          "I'd like to see a bright room.",
+          "I would like to see a bright room.",
+          "I’d like to see a bright room."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-43-size",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "试穿后换尺码",
+    "goal": "表达太紧、太长并要求换另一件。",
+    "phrases": [
+      [
+        "too small",
+        "太小"
+      ],
+      [
+        "try on",
+        "试穿"
+      ]
+    ],
+    "example": "This shirt is too small. — 这件衬衫太小。",
+    "tip": "too 加形容词表示超出所需。要更大的用 bigger，要更小的用 smaller。",
+    "practice": {
+      "listen": {
+        "source": "The jacket fits, but the shirt is too big.",
+        "prompt": "什么太大了？",
+        "options": [
+          "夹克",
+          "衬衫",
+          "两件都大"
+        ],
+        "answer": "衬衫"
+      },
+      "speak": {
+        "prompt": "问能否试穿小一点的衬衫。",
+        "model": "Can I try on a smaller shirt?",
+        "criteria": "请求试穿，指定小一点的衬衫。"
+      },
+      "read": {
+        "source": "Blue coat: sleeves too short. Black coat: too heavy. Gray coat: fits well.",
+        "prompt": "哪个颜色合适？",
+        "options": [
+          "灰色",
+          "蓝色",
+          "黑色"
+        ],
+        "answer": "灰色"
+      },
+      "write": {
+        "prompt": "告诉店员这件夹克太大。用 this 和 too。",
+        "answers": [
+          "This jacket is too big.",
+          "This jacket is too large.",
+          "This jacket's too big.",
+          "This jacket’s too big."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The shoes are too tight. Do you have a larger size?",
+        "prompt": "顾客想怎么换？",
+        "options": [
+          "换大",
+          "换小",
+          "只换颜色"
+        ],
+        "answer": "换大"
+      },
+      "speak": {
+        "prompt": "告诉店员裤子太长，想看短一点的。",
+        "model": "These pants are too long. Do you have shorter ones?",
+        "criteria": "先说明裤长问题，再要短一点的。"
+      },
+      "read": {
+        "source": "Size guide: Small is out of stock. Medium and large are available.",
+        "prompt": "哪个尺码没有了？",
+        "options": [
+          "S",
+          "L",
+          "M"
+        ],
+        "answer": "S"
+      },
+      "write": {
+        "prompt": "问店员可以试穿这件外套吗。用 Can I 和 coat。",
+        "answers": [
+          "Can I try on this coat?",
+          "Can I try this coat on?",
+          "Can I try on this coat, please?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-44-menu",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "比较午餐套餐",
+    "goal": "看懂套餐内容和另付费用，向朋友推荐。",
+    "phrases": [
+      [
+        "set meal",
+        "套餐"
+      ],
+      [
+        "salad",
+        "沙拉"
+      ]
+    ],
+    "example": "This set meal includes soup. — 这个套餐含汤。",
+    "tip": "单个套餐用 includes，提问用 Does 加 include。把汤换成饮料，分别说陈述句和问句。",
+    "practice": {
+      "listen": {
+        "source": "Lunch comes with tea. Coffee costs extra.",
+        "prompt": "哪种饮料要另付钱？",
+        "options": [
+          "咖啡",
+          "两种都要",
+          "茶"
+        ],
+        "answer": "咖啡"
+      },
+      "speak": {
+        "prompt": "向服务员问午餐是否包含汤。",
+        "model": "Does lunch include soup?",
+        "criteria": "问的是午餐价格是否包括汤。"
+      },
+      "read": {
+        "source": "A: rice and soup. B: rice and salad. C: noodles and tea.",
+        "prompt": "想吃米饭和沙拉选哪份？",
+        "options": [
+          "A",
+          "C",
+          "B"
+        ],
+        "answer": "B"
+      },
+      "write": {
+        "prompt": "问店员这个套餐包含沙拉吗。用 Does 和 this set meal。",
+        "answers": [
+          "Does this set meal include salad?",
+          "Does this set meal include a salad?"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The fish set is cheaper. The chicken set comes with dessert.",
+        "prompt": "哪份带甜点？",
+        "options": [
+          "鱼套餐",
+          "鸡肉套餐",
+          "两份都有"
+        ],
+        "answer": "鸡肉套餐"
+      },
+      "speak": {
+        "prompt": "告诉朋友鱼套餐更便宜，但不带甜点。",
+        "model": "The fish set is cheaper, but dessert isn't included.",
+        "criteria": "比较价格并说明没有甜点。"
+      },
+      "read": {
+        "source": "Kids' lunch: juice included. Adult lunch: drinks cost extra.",
+        "prompt": "哪份饮料需另付？",
+        "options": [
+          "成人餐",
+          "都要付",
+          "儿童餐"
+        ],
+        "answer": "成人餐"
+      },
+      "write": {
+        "prompt": "告诉朋友午餐含咖啡。用 lunch 和 include 的正确形式。",
+        "answers": [
+          "Lunch includes coffee.",
+          "The lunch includes coffee.",
+          "Lunch includes a coffee."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-45-studyspot",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "挑自习地点",
+    "goal": "对比拥挤程度和设施，说明偏好。",
+    "phrases": [
+      [
+        "crowded",
+        "拥挤"
+      ],
+      [
+        "library",
+        "图书馆"
+      ]
+    ],
+    "example": "The library is less crowded. — 图书馆人比较少。",
+    "tip": "less crowded 表示没那么挤，more crowded 表示更挤。换成咖啡馆说两种情况。",
+    "practice": {
+      "listen": {
+        "source": "The cafe is full. There are empty seats at the library.",
+        "prompt": "哪里还有座位？",
+        "options": [
+          "两处都没有",
+          "咖啡馆",
+          "图书馆"
+        ],
+        "answer": "图书馆"
+      },
+      "speak": {
+        "prompt": "问朋友图书馆现在挤不挤。",
+        "model": "Is the library crowded now?",
+        "criteria": "问当前状态，地点清楚。"
+      },
+      "read": {
+        "source": "Study room A has outlets. Room B has a printer. Room C is closed.",
+        "prompt": "要给电脑充电去哪间？",
+        "options": [
+          "A",
+          "B",
+          "C"
+        ],
+        "answer": "A"
+      },
+      "write": {
+        "prompt": "告诉同伴咖啡馆更挤。用 the cafe 和 more。",
+        "answers": [
+          "The cafe is more crowded.",
+          "The café is more crowded."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The first floor is noisy. Let's study on the third floor.",
+        "prompt": "建议去哪层学习？",
+        "options": [
+          "三楼",
+          "二楼",
+          "一楼"
+        ],
+        "answer": "三楼"
+      },
+      "speak": {
+        "prompt": "说自己更喜欢安静的图书馆。",
+        "model": "I prefer the library because it's quiet.",
+        "criteria": "表达偏好和理由。"
+      },
+      "read": {
+        "source": "No talking on level two. Use level one for group work.",
+        "prompt": "小组讨论去哪层？",
+        "options": [
+          "一楼",
+          "二楼",
+          "两层都行"
+        ],
+        "answer": "一楼"
+      },
+      "write": {
+        "prompt": "问同伴车站现在挤不挤。用 station 和 now。",
+        "answers": [
+          "Is the station crowded now?",
+          "Is the station crowded right now?",
+          "Is the train station crowded now?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-46-hobby",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "交流兴趣和频率",
+    "goal": "说出一周做几次，分清习惯和临时计划。",
+    "phrases": [
+      [
+        "twice a week",
+        "每周两次"
+      ],
+      [
+        "swim",
+        "游泳"
+      ]
+    ],
+    "example": "I swim twice a week. — 我每周游两次泳。",
+    "tip": "一次用 once，两次用 twice，三次用 three times。把游泳换成跑步并改变次数。",
+    "practice": {
+      "listen": {
+        "source": "I swim on Mondays and Fridays. I run on Sundays.",
+        "prompt": "哪天跑步？",
+        "options": [
+          "周日",
+          "周一",
+          "周五"
+        ],
+        "answer": "周日"
+      },
+      "speak": {
+        "prompt": "告诉同伴你每周游泳三次。",
+        "model": "I swim three times a week.",
+        "criteria": "说出游泳、每周和三次。"
+      },
+      "read": {
+        "source": "Music club: practice every Tuesday and Thursday. No weekend practice.",
+        "prompt": "每周练几次？",
+        "options": [
+          "三次",
+          "一次",
+          "两次"
+        ],
+        "answer": "两次"
+      },
+      "write": {
+        "prompt": "给同学写你每周跑两次。用 run 和 twice。",
+        "answers": [
+          "I run twice a week.",
+          "I run twice per week.",
+          "I run two times a week."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I used to play every day. Now I only play on Saturdays.",
+        "prompt": "现在每周几次？",
+        "options": [
+          "每天",
+          "一次",
+          "两次"
+        ],
+        "answer": "一次"
+      },
+      "speak": {
+        "prompt": "问同伴每周跑几次。",
+        "model": "How often do you run each week?",
+        "criteria": "询问频率，限定每周和跑步。"
+      },
+      "read": {
+        "source": "Pool timetable: evening sessions on Monday and Wednesday. Friday mornings only.",
+        "prompt": "哪天只有上午场？",
+        "options": [
+          "周三",
+          "周一",
+          "周五"
+        ],
+        "answer": "周五"
+      },
+      "write": {
+        "prompt": "问朋友每周游几次泳。用 How many times 和 swim。",
+        "answers": [
+          "How many times a week do you swim?",
+          "How many times do you swim a week?",
+          "How many times do you swim each week?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-47-club",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "加入社团",
+    "goal": "说出想参加的活动，询问能否先体验。",
+    "phrases": [
+      [
+        "join",
+        "参加"
+      ],
+      [
+        "try",
+        "尝试"
+      ]
+    ],
+    "example": "I'd like to join the club. — 我想参加这个社团。",
+    "tip": "would like to 后接动词原形。把想加入换成想参观，用 visit。",
+    "practice": {
+      "listen": {
+        "source": "The art club meets on Tuesday. New members can visit on Friday.",
+        "prompt": "新人哪天能参观？",
+        "options": [
+          "周五",
+          "周二",
+          "周日"
+        ],
+        "answer": "周五"
+      },
+      "speak": {
+        "prompt": "告诉学长你想参观美术社。",
+        "model": "I'd like to visit the art club.",
+        "criteria": "明确想先参观，对象为美术社。"
+      },
+      "read": {
+        "source": "Dance club: room 2. Art club: room 5. Music club: hall.",
+        "prompt": "音乐社在哪儿？",
+        "options": [
+          "大厅",
+          "五号教室",
+          "二号教室"
+        ],
+        "answer": "大厅"
+      },
+      "write": {
+        "prompt": "给负责人发消息，你想加入音乐社。用 would like 和 music club。",
+        "answers": [
+          "I'd like to join the music club.",
+          "I would like to join the music club.",
+          "I’d like to join the music club."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The first class is free. Bring a towel, but you don't need a mat.",
+        "prompt": "必须自带什么？",
+        "options": [
+          "毛巾",
+          "垫子",
+          "两样都要"
+        ],
+        "answer": "毛巾"
+      },
+      "speak": {
+        "prompt": "问工作人员可以上一次体验课吗。",
+        "model": "Can I try a class?",
+        "criteria": "询问许可，表达先体验。"
+      },
+      "read": {
+        "source": "Trial lessons: call by Thursday. Email bookings are closed.",
+        "prompt": "怎么预约体验课？",
+        "options": [
+          "发邮件",
+          "打电话",
+          "两者都行"
+        ],
+        "answer": "打电话"
+      },
+      "write": {
+        "prompt": "给负责人发消息问能否参观舞蹈社。用 Can I 和 visit。",
+        "answers": [
+          "Can I visit the dance club?",
+          "Can I visit the dance club, please?",
+          "Can I please visit the dance club?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-48-picnic",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "一起准备野餐",
+    "goal": "分清谁带什么，提出分工和邀请。",
+    "phrases": [
+      [
+        "bring",
+        "带去"
+      ],
+      [
+        "drinks",
+        "饮料"
+      ]
+    ],
+    "example": "I'll bring the drinks. — 我来带饮料。",
+    "tip": "I'll 表示主动承担，Can you 请对方做事。把饮料换成水果再说。",
+    "practice": {
+      "listen": {
+        "source": "I'll bring bread. Can you bring some fruit? Mia has the drinks.",
+        "prompt": "你被请托带什么？",
+        "options": [
+          "面包",
+          "饮料",
+          "水果"
+        ],
+        "answer": "水果"
+      },
+      "speak": {
+        "prompt": "主动告诉朋友你会带水果和水。",
+        "model": "I'll bring fruit and water.",
+        "criteria": "由自己负责，两样东西齐全。"
+      },
+      "read": {
+        "source": "Leo: cups. Ana: plates. Kim: napkins.",
+        "prompt": "谁带盘子？",
+        "options": [
+          "Leo",
+          "Kim",
+          "Ana"
+        ],
+        "answer": "Ana"
+      },
+      "write": {
+        "prompt": "发消息告诉大家你会带面包和水。用 will 或缩写，面包在前。",
+        "answers": [
+          "I'll bring bread and water.",
+          "I will bring bread and water.",
+          "I’ll bring bread and water.",
+          "I'll bring the bread and water.",
+          "I’ll bring the bread and water."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "We have enough cups, but we need more plates.",
+        "prompt": "还缺什么？",
+        "options": [
+          "杯子",
+          "盘子",
+          "都有富余"
+        ],
+        "answer": "盘子"
+      },
+      "speak": {
+        "prompt": "问同伴能否带几个盘子来。",
+        "model": "Can you bring some plates?",
+        "criteria": "向同伴提出带盘子来的请求。"
+      },
+      "read": {
+        "source": "Update: don't bring ice. We need two bags of fruit and three bottles of water.",
+        "prompt": "水需要几瓶？",
+        "options": [
+          "零瓶",
+          "两瓶",
+          "三瓶"
+        ],
+        "answer": "三瓶"
+      },
+      "write": {
+        "prompt": "请同伴带些杯子来。用 Can you 和 some。",
+        "answers": [
+          "Can you bring some cups?",
+          "Can you please bring some cups?",
+          "Can you bring some cups, please?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-49-trip",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "安排短途出游",
+    "goal": "说明打算去哪里、什么时候返回。",
+    "phrases": [
+      [
+        "next week",
+        "下周"
+      ],
+      [
+        "plan",
+        "计划"
+      ]
+    ],
+    "example": "I'm going to visit Kyoto next week. — 我打算下周去京都。",
+    "tip": "be going to 加动词原形表示计划。将 visit 换成 leave，补上出发时间。",
+    "practice": {
+      "listen": {
+        "source": "We're leaving on Friday morning and coming back on Sunday night.",
+        "prompt": "什么时候回来？",
+        "options": [
+          "周日早上",
+          "周五早上",
+          "周日晚上"
+        ],
+        "answer": "周日晚上"
+      },
+      "speak": {
+        "prompt": "告诉朋友你打算周六去大阪。",
+        "model": "I'm going to visit Osaka on Saturday.",
+        "criteria": "计划去大阪，日期为周六。"
+      },
+      "read": {
+        "source": "Day one: lake. Day two: castle. Day three: market before departure.",
+        "prompt": "哪天去城堡？",
+        "options": [
+          "第三天",
+          "第一天",
+          "第二天"
+        ],
+        "answer": "第二天"
+      },
+      "write": {
+        "prompt": "告诉朋友你打算下周去东京。用 going to visit。",
+        "answers": [
+          "I'm going to visit Tokyo next week.",
+          "I am going to visit Tokyo next week.",
+          "I’m going to visit Tokyo next week.",
+          "Next week I'm going to visit Tokyo.",
+          "Next week I’m going to visit Tokyo."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "We planned to leave at eight, but the bus now leaves at nine.",
+        "prompt": "新的出发时间？",
+        "options": [
+          "九点",
+          "八点",
+          "十点"
+        ],
+        "answer": "九点"
+      },
+      "speak": {
+        "prompt": "问同伴打算什么时候回来。",
+        "model": "When are you planning to come back?",
+        "criteria": "询问返回时间，语气表明是计划。"
+      },
+      "read": {
+        "source": "Sunday: check out at ten. Lunch at noon. Return train at two.",
+        "prompt": "回程电车几点开？",
+        "options": [
+          "十点",
+          "十二点",
+          "两点"
+        ],
+        "answer": "两点"
+      },
+      "write": {
+        "prompt": "告诉朋友你打算周一回家。用 going to 和 home。",
+        "answers": [
+          "I'm going to go home on Monday.",
+          "I am going to go home on Monday.",
+          "I'm going to return home on Monday.",
+          "I'm going to come home on Monday.",
+          "I am going to return home on Monday.",
+          "I'm going to head home on Monday.",
+          "I’m going to go home on Monday.",
+          "I’m going to return home on Monday.",
+          "I’m going to come home on Monday.",
+          "I’m going to head home on Monday."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-50-gift",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "合选生日礼物",
+    "goal": "弄清收礼人的喜好和预算，提出建议。",
+    "phrases": [
+      [
+        "gift",
+        "礼物"
+      ],
+      [
+        "birthday",
+        "生日"
+      ]
+    ],
+    "example": "Let's buy a gift for Mia. — 我们给米娅买礼物吧。",
+    "tip": "buy something for someone 指给谁买东西，也可以说 buy someone something。试给爸爸买一本书。",
+    "practice": {
+      "listen": {
+        "source": "Sam likes music, but he already has these headphones. Let's get a book.",
+        "prompt": "最后建议送什么？",
+        "options": [
+          "耳机",
+          "书",
+          "唱片"
+        ],
+        "answer": "书"
+      },
+      "speak": {
+        "prompt": "提议为爸爸买一本书。",
+        "model": "Let's buy a book for Dad.",
+        "criteria": "建议采购，收礼人和礼物明确。"
+      },
+      "read": {
+        "source": "Our budget is 20 dollars. Scarf: 18. Bag: 25. Watch: 30.",
+        "prompt": "预算内能买哪样？",
+        "options": [
+          "手表",
+          "围巾",
+          "包"
+        ],
+        "answer": "围巾"
+      },
+      "write": {
+        "prompt": "提议给妈妈买花。用 Let's 和 flowers。",
+        "answers": [
+          "Let's buy flowers for Mom.",
+          "Let's buy Mom flowers.",
+          "Let’s buy flowers for Mom.",
+          "Let's buy some flowers for Mum.",
+          "Let's buy some flowers for Mom.",
+          "Let's buy flowers for Mum.",
+          "Let's buy Mum flowers.",
+          "Let’s buy Mom flowers.",
+          "Let’s buy some flowers for Mum.",
+          "Let’s buy some flowers for Mom.",
+          "Let’s buy flowers for Mum.",
+          "Let’s buy Mum flowers."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "Her birthday is on Monday, but the party is on Saturday.",
+        "prompt": "聚会是哪天？",
+        "options": [
+          "周日",
+          "周六",
+          "周一"
+        ],
+        "answer": "周六"
+      },
+      "speak": {
+        "prompt": "问朋友想要什么生日礼物。",
+        "model": "What would you like for your birthday?",
+        "criteria": "询问愿望，点明生日。"
+      },
+      "read": {
+        "source": "Please sign the card by Friday. I'll buy the gift on Thursday.",
+        "prompt": "最迟何时签卡片？",
+        "options": [
+          "周六",
+          "周五",
+          "周四"
+        ],
+        "answer": "周五"
+      },
+      "write": {
+        "prompt": "告诉朋友昨天给妹妹买了包。用 bought 和 my sister。",
+        "answers": [
+          "I bought a bag for my sister yesterday.",
+          "I bought my sister a bag yesterday.",
+          "I bought a bag for my younger sister yesterday.",
+          "Yesterday I bought my sister a bag."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-51-shift",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "协商换班",
+    "goal": "核对原排班和换班后的时间，确认谁接手。",
+    "phrases": [
+      [
+        "shift",
+        "班次"
+      ],
+      [
+        "switch",
+        "交换、轮换"
+      ]
+    ],
+    "example": "Can we switch shifts? — 我们能换班吗？",
+    "tip": "Can you work 问对方能否上班，I can work 表示自己可以。替换日期和时段。",
+    "practice": {
+      "listen": {
+        "source": "I was on the morning shift. Now I'm working tonight.",
+        "prompt": "改完后何时上班？",
+        "options": [
+          "今早",
+          "今晚",
+          "明早"
+        ],
+        "answer": "今晚"
+      },
+      "speak": {
+        "prompt": "向同事提出把周六的班换到周日。",
+        "model": "Can I work on Sunday instead of Saturday?",
+        "criteria": "指出原来周六，希望改成周日。"
+      },
+      "read": {
+        "source": "Morning: Jo. Afternoon: Lin. Night: Ken.",
+        "prompt": "谁上夜班？",
+        "options": [
+          "Ken",
+          "Lin",
+          "Jo"
+        ],
+        "answer": "Ken"
+      },
+      "write": {
+        "prompt": "告诉同事你周五能上班。用 can 和 work。",
+        "answers": [
+          "I can work on Friday.",
+          "I can work Friday.",
+          "On Friday I can work."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I can cover for you on Monday, but not on Tuesday.",
+        "prompt": "哪天可以代班？",
+        "options": [
+          "周一",
+          "周二",
+          "两天"
+        ],
+        "answer": "周一"
+      },
+      "speak": {
+        "prompt": "说明你明天早上不能上班，晚上可以。",
+        "model": "I can't work tomorrow morning, but I can work tomorrow night.",
+        "criteria": "明确明天的两个时段和各自可行性。"
+      },
+      "read": {
+        "source": "Update: Eva has taken Tom's Friday shift. Tom will work on Sunday.",
+        "prompt": "周五最终谁上班？",
+        "options": [
+          "两人",
+          "Tom",
+          "Eva"
+        ],
+        "answer": "Eva"
+      },
+      "write": {
+        "prompt": "问同事周二能上班吗。用 Can you 和 work。",
+        "answers": [
+          "Can you work on Tuesday?",
+          "Can you work Tuesday?",
+          "Can you work on Tuesday, please?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-52-deadline",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "商量延期",
+    "goal": "辨认截止时间和新的提交安排，礼貌请求延期。",
+    "phrases": [
+      [
+        "deadline",
+        "截止时间"
+      ],
+      [
+        "submit",
+        "提交"
+      ]
+    ],
+    "example": "Can I submit it tomorrow? — 可以明天交吗？",
+    "tip": "by Friday 包括周五当天，before Friday 要早于周五。换成周一，分别说两种期限。",
+    "practice": {
+      "listen": {
+        "source": "The deadline was Friday. Now it's Monday at noon.",
+        "prompt": "新的期限是？",
+        "options": [
+          "周一晚上",
+          "周一中午",
+          "周五中午"
+        ],
+        "answer": "周一中午"
+      },
+      "speak": {
+        "prompt": "问老师能否周五提交报告。",
+        "model": "Can I submit the report on Friday?",
+        "criteria": "征得同意，说明周五和报告。"
+      },
+      "read": {
+        "source": "Please send the title by Tuesday and the full report by Thursday.",
+        "prompt": "完整报告最晚哪天交？",
+        "options": [
+          "周二",
+          "周三",
+          "周四"
+        ],
+        "answer": "周四"
+      },
+      "write": {
+        "prompt": "告诉老师你会在周五前交报告，含周五当天。用 will、submit 和 by。",
+        "answers": [
+          "I'll submit the report by Friday.",
+          "I will submit the report by Friday.",
+          "I’ll submit the report by Friday."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "Send the draft tonight. The final version can wait until next week.",
+        "prompt": "今晚要交哪份？",
+        "options": [
+          "草稿",
+          "两份",
+          "终稿"
+        ],
+        "answer": "草稿"
+      },
+      "speak": {
+        "prompt": "说明今晚不能提交，请求改到明天早上。",
+        "model": "I can't submit it tonight. Is tomorrow morning okay?",
+        "criteria": "说明今晚不行并征询明早是否可行。"
+      },
+      "read": {
+        "source": "The office closes at five. Online forms are accepted until eight tonight.",
+        "prompt": "线上最晚几点提交？",
+        "options": [
+          "五点",
+          "八点",
+          "六点"
+        ],
+        "answer": "八点"
+      },
+      "write": {
+        "prompt": "问老师可否周一交草稿。用 Can I 和 draft。",
+        "answers": [
+          "Can I submit the draft on Monday?",
+          "Can I turn in the draft on Monday?",
+          "Can I hand in the draft on Monday?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-53-address",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "纠正送货地址",
+    "goal": "区分旧地址和新地址，确认楼层及房号。",
+    "phrases": [
+      [
+        "address",
+        "地址"
+      ],
+      [
+        "floor",
+        "楼层"
+      ]
+    ],
+    "example": "The address has changed. — 地址变了。",
+    "tip": "on 用于楼层，in 用于房间。把 on the second floor 改成在三号房间。",
+    "practice": {
+      "listen": {
+        "source": "It's room fifteen, not fifty. The building is next to the bank.",
+        "prompt": "正确房号是多少？",
+        "options": [
+          "15",
+          "5",
+          "50"
+        ],
+        "answer": "15"
+      },
+      "speak": {
+        "prompt": "向快递员说明你在二楼，不在一楼。",
+        "model": "I'm on the second floor, not the first.",
+        "criteria": "给出正确楼层并排除错误楼层。"
+      },
+      "read": {
+        "source": "Old address: 14 Park Road. New address: 40 Park Road. Use the side door.",
+        "prompt": "新地址门牌号是？",
+        "options": [
+          "40",
+          "4",
+          "14"
+        ],
+        "answer": "40"
+      },
+      "write": {
+        "prompt": "告诉快递员你在三楼。用 I 和序数词拼写。",
+        "answers": [
+          "I'm on the third floor.",
+          "I am on the third floor.",
+          "I’m on the third floor."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The room number is right, but the building should be B, not D.",
+        "prompt": "要送到哪栋？",
+        "options": [
+          "两栋都送",
+          "D",
+          "B"
+        ],
+        "answer": "B"
+      },
+      "speak": {
+        "prompt": "请对方再确认一次地址。",
+        "model": "Could you check the address again?",
+        "criteria": "礼貌请对方重新核实地址。"
+      },
+      "read": {
+        "source": "Send the box to room 6. Send the letter to room 9.",
+        "prompt": "信送到几号房？",
+        "options": [
+          "9",
+          "两个房间",
+          "6"
+        ],
+        "answer": "9"
+      },
+      "write": {
+        "prompt": "告诉快递员你在八号房。用 room，房号用英文。",
+        "answers": [
+          "I'm in room eight.",
+          "I am in room eight.",
+          "I’m in room eight."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-54-orderfix",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "纠正错单",
+    "goal": "对照订单和实物，指出差错并要求更换。",
+    "phrases": [
+      [
+        "order",
+        "点餐、下单"
+      ],
+      [
+        "instead of",
+        "代替"
+      ]
+    ],
+    "example": "I ordered tea, not coffee. — 我点的是茶，不是咖啡。",
+    "tip": "I ordered 说明原订单，I got 表示实际拿到的。交换两种饮料，看看意思怎样变。",
+    "practice": {
+      "listen": {
+        "source": "I ordered two sandwiches, but I only got one.",
+        "prompt": "还缺几份？",
+        "options": [
+          "两份",
+          "一份",
+          "三份"
+        ],
+        "answer": "一份"
+      },
+      "speak": {
+        "prompt": "向服务员说明点了汤却收到沙拉。",
+        "model": "I ordered soup, but I got a salad.",
+        "criteria": "说清原订单和实收，方向不能颠倒。"
+      },
+      "read": {
+        "source": "Receipt: one tea, two coffees. Tray: one tea, one coffee.",
+        "prompt": "缺哪种饮料？",
+        "options": [
+          "都不缺",
+          "茶",
+          "咖啡"
+        ],
+        "answer": "咖啡"
+      },
+      "write": {
+        "prompt": "给店员留言，你点了两杯茶。用 ordered 和 cups，数字用 two 或 2。",
+        "answers": [
+          "I ordered two cups of tea.",
+          "I ordered 2 cups of tea."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I asked for cold milk. This milk is hot. Could you change it?",
+        "prompt": "原来想要什么？",
+        "options": [
+          "热茶",
+          "热牛奶",
+          "冷牛奶"
+        ],
+        "answer": "冷牛奶"
+      },
+      "speak": {
+        "prompt": "向店员说明想要冷饮，请换掉热饮。",
+        "model": "I wanted a cold drink. Could you replace this hot one?",
+        "criteria": "冷热差别明确，并提出更换。"
+      },
+      "read": {
+        "source": "We can replace the soup now. A new sandwich will take ten minutes.",
+        "prompt": "什么能马上换？",
+        "options": [
+          "汤",
+          "三明治",
+          "两样"
+        ],
+        "answer": "汤"
+      },
+      "write": {
+        "prompt": "请店员把咖啡换成茶。用 Could you 和 replace。",
+        "answers": [
+          "Could you replace the coffee with tea?",
+          "Could you please replace the coffee with tea?",
+          "Could you replace my coffee with tea?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-55-recap",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "向缺席的朋友转述安排",
+    "goal": "整合多次更改，向第三人转述最终约定。",
+    "phrases": [
+      [
+        "finally",
+        "最终"
+      ],
+      [
+        "decide",
+        "决定"
+      ]
+    ],
+    "example": "We decided to meet at noon. — 我们决定中午见。",
+    "tip": "decided to 接动词原形，说明已经作出的决定。换成决定坐公交车再说。",
+    "practice": {
+      "listen": {
+        "source": "We first chose the park. Then it started raining, so we decided to meet at the station.",
+        "prompt": "最后在哪儿见？",
+        "options": [
+          "公园",
+          "家里",
+          "车站"
+        ],
+        "answer": "车站"
+      },
+      "speak": {
+        "prompt": "告诉没来开会的朋友，你们决定明天在图书馆见。",
+        "model": "We decided to meet at the library tomorrow.",
+        "criteria": "转述已定安排，时间和地点都清楚。"
+      },
+      "read": {
+        "source": "Jo: How about ten? Lee: Too early. Jo: Eleven then? Lee: Yes, see you then.",
+        "prompt": "双方最后同意几点？",
+        "options": [
+          "十一点",
+          "还没定",
+          "十点"
+        ],
+        "answer": "十一点"
+      },
+      "write": {
+        "prompt": "告诉朋友你们决定坐公交车去。用 we 和 decided，交通方式用 by。",
+        "answers": [
+          "We decided to go by bus.",
+          "We decided to travel by bus."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "We didn't cancel the trip. We moved it from Saturday to Monday because of the weather.",
+        "prompt": "旅行最终怎样安排？",
+        "options": [
+          "取消",
+          "仍周六",
+          "改周一"
+        ],
+        "answer": "改周一"
+      },
+      "speak": {
+        "prompt": "告诉同伴活动没有取消，只是改到室内。",
+        "model": "We didn't cancel the event. We moved it indoors.",
+        "criteria": "明确仍举办，改到室内。"
+      },
+      "read": {
+        "source": "Final plan: Ana brings lunch. Ben buys tickets. Kim sends the map. Ignore yesterday's list.",
+        "prompt": "谁负责地图？",
+        "options": [
+          "Ben",
+          "Kim",
+          "Ana"
+        ],
+        "answer": "Kim"
+      },
+      "write": {
+        "prompt": "告诉朋友你们决定步行去。用 we 和 decided，交通方式用 on。",
+        "answers": [
+          "We decided to go on foot.",
+          "We decided to travel on foot."
+        ]
+      }
+    }
+  },
+  {
     "level": "零基础",
     "license": "原创 · MIT",
     "id": "ja-00-first-kana",
@@ -4914,7 +7437,7 @@ const LESSONS = [
     ],
     "example": "あ a · い i · う u · え e · お o",
     "exampleAudio": "あ、い、う、え、お",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "あ",
@@ -4988,6 +7511,33 @@ const LESSONS = [
           "う"
         ]
       }
+    },
+    "sounds": {
+      "あ": {
+        "word": "あさ",
+        "gloss": "早晨",
+        "compare": "い"
+      },
+      "い": {
+        "word": "いぬ",
+        "gloss": "狗",
+        "compare": "え"
+      },
+      "う": {
+        "word": "うみ",
+        "gloss": "海",
+        "compare": "お"
+      },
+      "え": {
+        "word": "えき",
+        "gloss": "车站",
+        "compare": "い"
+      },
+      "お": {
+        "word": "おと",
+        "gloss": "声音",
+        "compare": "う"
+      }
     }
   },
   {
@@ -5022,7 +7572,7 @@ const LESSONS = [
     ],
     "example": "か ka · き ki · く ku · け ke · こ ko",
     "exampleAudio": "か、き、く、け、こ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "か",
@@ -5096,6 +7646,33 @@ const LESSONS = [
           "く"
         ]
       }
+    },
+    "sounds": {
+      "か": {
+        "word": "かさ",
+        "gloss": "伞",
+        "compare": "が"
+      },
+      "き": {
+        "word": "きた",
+        "gloss": "北",
+        "compare": "ぎ"
+      },
+      "く": {
+        "word": "くも",
+        "gloss": "云",
+        "compare": "ぐ"
+      },
+      "け": {
+        "word": "けさ",
+        "gloss": "今早",
+        "compare": "げ"
+      },
+      "こ": {
+        "word": "こえ",
+        "gloss": "声音",
+        "compare": "ご"
+      }
     }
   },
   {
@@ -5130,7 +7707,7 @@ const LESSONS = [
     ],
     "example": "さ sa · し shi · す su · せ se · そ so",
     "exampleAudio": "さ、し、す、せ、そ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "さ",
@@ -5204,6 +7781,33 @@ const LESSONS = [
           "す"
         ]
       }
+    },
+    "sounds": {
+      "さ": {
+        "word": "さかな",
+        "gloss": "鱼",
+        "compare": "ざ"
+      },
+      "し": {
+        "word": "しお",
+        "gloss": "盐",
+        "compare": "じ"
+      },
+      "す": {
+        "word": "すし",
+        "gloss": "寿司",
+        "compare": "ず"
+      },
+      "せ": {
+        "word": "せかい",
+        "gloss": "世界",
+        "compare": "ぜ"
+      },
+      "そ": {
+        "word": "そら",
+        "gloss": "天空",
+        "compare": "ぞ"
+      }
     }
   },
   {
@@ -5238,7 +7842,7 @@ const LESSONS = [
     ],
     "example": "た ta · ち chi · つ tsu · て te · と to",
     "exampleAudio": "た、ち、つ、て、と",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "た",
@@ -5312,6 +7916,33 @@ const LESSONS = [
           "つ"
         ]
       }
+    },
+    "sounds": {
+      "た": {
+        "word": "たこ",
+        "gloss": "章鱼",
+        "compare": "だ"
+      },
+      "ち": {
+        "word": "ちず",
+        "gloss": "地图",
+        "compare": "ぢ"
+      },
+      "つ": {
+        "word": "つき",
+        "gloss": "月亮",
+        "compare": "づ"
+      },
+      "て": {
+        "word": "てがみ",
+        "gloss": "信",
+        "compare": "で"
+      },
+      "と": {
+        "word": "とり",
+        "gloss": "鸟",
+        "compare": "ど"
+      }
     }
   },
   {
@@ -5346,7 +7977,7 @@ const LESSONS = [
     ],
     "example": "な na · に ni · ぬ nu · ね ne · の no",
     "exampleAudio": "な、に、ぬ、ね、の",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "な",
@@ -5420,6 +8051,33 @@ const LESSONS = [
           "ぬ"
         ]
       }
+    },
+    "sounds": {
+      "な": {
+        "word": "なつ",
+        "gloss": "夏天",
+        "compare": "ま"
+      },
+      "に": {
+        "word": "にく",
+        "gloss": "肉",
+        "compare": "み"
+      },
+      "ぬ": {
+        "word": "ぬの",
+        "gloss": "布",
+        "compare": "む"
+      },
+      "ね": {
+        "word": "ねこ",
+        "gloss": "猫",
+        "compare": "め"
+      },
+      "の": {
+        "word": "のり",
+        "gloss": "海苔",
+        "compare": "も"
+      }
     }
   },
   {
@@ -5454,7 +8112,7 @@ const LESSONS = [
     ],
     "example": "は ha · ひ hi · ふ fu · へ he · ほ ho",
     "exampleAudio": "は、ひ、ふ、へ、ほ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "は",
@@ -5528,6 +8186,33 @@ const LESSONS = [
           "ふ"
         ]
       }
+    },
+    "sounds": {
+      "は": {
+        "word": "はな",
+        "gloss": "花",
+        "compare": "ば"
+      },
+      "ひ": {
+        "word": "ひる",
+        "gloss": "中午",
+        "compare": "び"
+      },
+      "ふ": {
+        "word": "ふね",
+        "gloss": "船",
+        "compare": "ぶ"
+      },
+      "へ": {
+        "word": "へや",
+        "gloss": "房间",
+        "compare": "べ"
+      },
+      "ほ": {
+        "word": "ほし",
+        "gloss": "星星",
+        "compare": "ぼ"
+      }
     }
   },
   {
@@ -5562,7 +8247,7 @@ const LESSONS = [
     ],
     "example": "ま ma · み mi · む mu · め me · も mo",
     "exampleAudio": "ま、み、む、め、も",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "ま",
@@ -5636,6 +8321,33 @@ const LESSONS = [
           "む"
         ]
       }
+    },
+    "sounds": {
+      "ま": {
+        "word": "まど",
+        "gloss": "窗户",
+        "compare": "な"
+      },
+      "み": {
+        "word": "みず",
+        "gloss": "水",
+        "compare": "に"
+      },
+      "む": {
+        "word": "むし",
+        "gloss": "虫子",
+        "compare": "ぬ"
+      },
+      "め": {
+        "word": "めがね",
+        "gloss": "眼镜",
+        "compare": "ね"
+      },
+      "も": {
+        "word": "もも",
+        "gloss": "桃子",
+        "compare": "の"
+      }
     }
   },
   {
@@ -5662,7 +8374,7 @@ const LESSONS = [
     ],
     "example": "や ya · ゆ yu · よ yo",
     "exampleAudio": "や、ゆ、よ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "や",
@@ -5728,6 +8440,23 @@ const LESSONS = [
           "よ"
         ]
       }
+    },
+    "sounds": {
+      "や": {
+        "word": "やま",
+        "gloss": "山",
+        "compare": "あ"
+      },
+      "ゆ": {
+        "word": "ゆき",
+        "gloss": "雪",
+        "compare": "う"
+      },
+      "よ": {
+        "word": "よる",
+        "gloss": "夜晚",
+        "compare": "お"
+      }
     }
   },
   {
@@ -5762,7 +8491,7 @@ const LESSONS = [
     ],
     "example": "ら ra · り ri · る ru · れ re · ろ ro",
     "exampleAudio": "ら、り、る、れ、ろ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "ら",
@@ -5836,6 +8565,33 @@ const LESSONS = [
           "る"
         ]
       }
+    },
+    "sounds": {
+      "ら": {
+        "word": "らく",
+        "gloss": "轻松",
+        "compare": "だ"
+      },
+      "り": {
+        "word": "りんご",
+        "gloss": "苹果",
+        "compare": "に"
+      },
+      "る": {
+        "word": "くるま",
+        "gloss": "汽车",
+        "compare": "ぬ"
+      },
+      "れ": {
+        "word": "れきし",
+        "gloss": "历史",
+        "compare": "で"
+      },
+      "ろ": {
+        "word": "ろく",
+        "gloss": "六",
+        "compare": "ど"
+      }
     }
   },
   {
@@ -5862,7 +8618,7 @@ const LESSONS = [
     ],
     "example": "わ wa · を wo · ん n",
     "exampleAudio": "わ、を、ん",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "わ",
@@ -5928,6 +8684,23 @@ const LESSONS = [
           "ん"
         ]
       }
+    },
+    "sounds": {
+      "わ": {
+        "word": "わに",
+        "gloss": "鳄鱼",
+        "compare": "あ"
+      },
+      "を": {
+        "word": "みずをのむ",
+        "gloss": "喝水",
+        "compare": "わ"
+      },
+      "ん": {
+        "word": "ほん",
+        "gloss": "书",
+        "compare": "な"
+      }
     }
   },
   {
@@ -5962,7 +8735,7 @@ const LESSONS = [
     ],
     "example": "ア a · イ i · ウ u · エ e · オ o",
     "exampleAudio": "ア、イ、ウ、エ、オ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "ア",
@@ -6036,6 +8809,33 @@ const LESSONS = [
           "ウ"
         ]
       }
+    },
+    "sounds": {
+      "ア": {
+        "word": "アサ",
+        "gloss": "早晨",
+        "compare": "イ"
+      },
+      "イ": {
+        "word": "イヌ",
+        "gloss": "狗",
+        "compare": "エ"
+      },
+      "ウ": {
+        "word": "ウミ",
+        "gloss": "海",
+        "compare": "オ"
+      },
+      "エ": {
+        "word": "エキ",
+        "gloss": "车站",
+        "compare": "イ"
+      },
+      "オ": {
+        "word": "オト",
+        "gloss": "声音",
+        "compare": "ウ"
+      }
     }
   },
   {
@@ -6070,7 +8870,7 @@ const LESSONS = [
     ],
     "example": "カ ka · キ ki · ク ku · ケ ke · コ ko",
     "exampleAudio": "カ、キ、ク、ケ、コ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "カ",
@@ -6144,6 +8944,33 @@ const LESSONS = [
           "ク"
         ]
       }
+    },
+    "sounds": {
+      "カ": {
+        "word": "カサ",
+        "gloss": "伞",
+        "compare": "ガ"
+      },
+      "キ": {
+        "word": "キタ",
+        "gloss": "北",
+        "compare": "ギ"
+      },
+      "ク": {
+        "word": "クモ",
+        "gloss": "云",
+        "compare": "グ"
+      },
+      "ケ": {
+        "word": "ケサ",
+        "gloss": "今早",
+        "compare": "ゲ"
+      },
+      "コ": {
+        "word": "コエ",
+        "gloss": "声音",
+        "compare": "ゴ"
+      }
     }
   },
   {
@@ -6178,7 +9005,7 @@ const LESSONS = [
     ],
     "example": "サ sa · シ shi · ス su · セ se · ソ so",
     "exampleAudio": "サ、シ、ス、セ、ソ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "サ",
@@ -6252,6 +9079,33 @@ const LESSONS = [
           "ス"
         ]
       }
+    },
+    "sounds": {
+      "サ": {
+        "word": "サカナ",
+        "gloss": "鱼",
+        "compare": "ザ"
+      },
+      "シ": {
+        "word": "シオ",
+        "gloss": "盐",
+        "compare": "ジ"
+      },
+      "ス": {
+        "word": "スシ",
+        "gloss": "寿司",
+        "compare": "ズ"
+      },
+      "セ": {
+        "word": "セカイ",
+        "gloss": "世界",
+        "compare": "ゼ"
+      },
+      "ソ": {
+        "word": "ソラ",
+        "gloss": "天空",
+        "compare": "ゾ"
+      }
     }
   },
   {
@@ -6286,7 +9140,7 @@ const LESSONS = [
     ],
     "example": "タ ta · チ chi · ツ tsu · テ te · ト to",
     "exampleAudio": "タ、チ、ツ、テ、ト",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "タ",
@@ -6360,6 +9214,33 @@ const LESSONS = [
           "ツ"
         ]
       }
+    },
+    "sounds": {
+      "タ": {
+        "word": "タコ",
+        "gloss": "章鱼",
+        "compare": "ダ"
+      },
+      "チ": {
+        "word": "チズ",
+        "gloss": "地图",
+        "compare": "ヂ"
+      },
+      "ツ": {
+        "word": "ツキ",
+        "gloss": "月亮",
+        "compare": "ヅ"
+      },
+      "テ": {
+        "word": "テガミ",
+        "gloss": "信",
+        "compare": "デ"
+      },
+      "ト": {
+        "word": "トリ",
+        "gloss": "鸟",
+        "compare": "ド"
+      }
     }
   },
   {
@@ -6394,7 +9275,7 @@ const LESSONS = [
     ],
     "example": "ナ na · ニ ni · ヌ nu · ネ ne · ノ no",
     "exampleAudio": "ナ、ニ、ヌ、ネ、ノ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "ナ",
@@ -6468,6 +9349,33 @@ const LESSONS = [
           "ヌ"
         ]
       }
+    },
+    "sounds": {
+      "ナ": {
+        "word": "ナツ",
+        "gloss": "夏天",
+        "compare": "マ"
+      },
+      "ニ": {
+        "word": "ニク",
+        "gloss": "肉",
+        "compare": "ミ"
+      },
+      "ヌ": {
+        "word": "ヌノ",
+        "gloss": "布",
+        "compare": "ム"
+      },
+      "ネ": {
+        "word": "ネコ",
+        "gloss": "猫",
+        "compare": "メ"
+      },
+      "ノ": {
+        "word": "ノリ",
+        "gloss": "海苔",
+        "compare": "モ"
+      }
     }
   },
   {
@@ -6502,7 +9410,7 @@ const LESSONS = [
     ],
     "example": "ハ ha · ヒ hi · フ fu · ヘ he · ホ ho",
     "exampleAudio": "ハ、ヒ、フ、ヘ、ホ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "ハ",
@@ -6576,6 +9484,33 @@ const LESSONS = [
           "フ"
         ]
       }
+    },
+    "sounds": {
+      "ハ": {
+        "word": "ハナ",
+        "gloss": "花",
+        "compare": "バ"
+      },
+      "ヒ": {
+        "word": "ヒル",
+        "gloss": "中午",
+        "compare": "ビ"
+      },
+      "フ": {
+        "word": "フネ",
+        "gloss": "船",
+        "compare": "ブ"
+      },
+      "ヘ": {
+        "word": "ヘヤ",
+        "gloss": "房间",
+        "compare": "ベ"
+      },
+      "ホ": {
+        "word": "ホシ",
+        "gloss": "星星",
+        "compare": "ボ"
+      }
     }
   },
   {
@@ -6610,7 +9545,7 @@ const LESSONS = [
     ],
     "example": "マ ma · ミ mi · ム mu · メ me · モ mo",
     "exampleAudio": "マ、ミ、ム、メ、モ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "マ",
@@ -6684,6 +9619,33 @@ const LESSONS = [
           "ム"
         ]
       }
+    },
+    "sounds": {
+      "マ": {
+        "word": "マド",
+        "gloss": "窗户",
+        "compare": "ナ"
+      },
+      "ミ": {
+        "word": "ミズ",
+        "gloss": "水",
+        "compare": "ニ"
+      },
+      "ム": {
+        "word": "ムシ",
+        "gloss": "虫子",
+        "compare": "ヌ"
+      },
+      "メ": {
+        "word": "メガネ",
+        "gloss": "眼镜",
+        "compare": "ネ"
+      },
+      "モ": {
+        "word": "モモ",
+        "gloss": "桃子",
+        "compare": "ノ"
+      }
     }
   },
   {
@@ -6710,7 +9672,7 @@ const LESSONS = [
     ],
     "example": "ヤ ya · ユ yu · ヨ yo",
     "exampleAudio": "ヤ、ユ、ヨ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "ヤ",
@@ -6776,6 +9738,23 @@ const LESSONS = [
           "ヨ"
         ]
       }
+    },
+    "sounds": {
+      "ヤ": {
+        "word": "ヤマ",
+        "gloss": "山",
+        "compare": "ア"
+      },
+      "ユ": {
+        "word": "ユキ",
+        "gloss": "雪",
+        "compare": "ウ"
+      },
+      "ヨ": {
+        "word": "ヨル",
+        "gloss": "夜晚",
+        "compare": "オ"
+      }
     }
   },
   {
@@ -6810,7 +9789,7 @@ const LESSONS = [
     ],
     "example": "ラ ra · リ ri · ル ru · レ re · ロ ro",
     "exampleAudio": "ラ、リ、ル、レ、ロ",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
     "practice": {
       "listen": {
         "source": "ラ",
@@ -6884,6 +9863,33 @@ const LESSONS = [
           "ル"
         ]
       }
+    },
+    "sounds": {
+      "ラ": {
+        "word": "ラク",
+        "gloss": "轻松",
+        "compare": "ダ"
+      },
+      "リ": {
+        "word": "リンゴ",
+        "gloss": "苹果",
+        "compare": "ニ"
+      },
+      "ル": {
+        "word": "クルマ",
+        "gloss": "汽车",
+        "compare": "ヌ"
+      },
+      "レ": {
+        "word": "レキシ",
+        "gloss": "历史",
+        "compare": "デ"
+      },
+      "ロ": {
+        "word": "ロク",
+        "gloss": "六",
+        "compare": "ド"
+      }
     }
   },
   {
@@ -6910,7 +9916,7 @@ const LESSONS = [
     ],
     "example": "ワ wa · ヲ wo · ン n",
     "exampleAudio": "ワ、ヲ、ン",
-    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+    "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。 を／ヲ 通常读作 o，与 お／オ 同音。",
     "practice": {
       "listen": {
         "source": "ワ",
@@ -6974,6 +9980,2115 @@ const LESSONS = [
         "prompt": "输入与 n 配对的片假名。",
         "answers": [
           "ン"
+        ]
+      }
+    },
+    "sounds": {
+      "ワ": {
+        "word": "ワニ",
+        "gloss": "鳄鱼",
+        "compare": "ア"
+      },
+      "ヲ": {
+        "word": "ミズヲノム",
+        "gloss": "喝水",
+        "compare": "ワ"
+      },
+      "ン": {
+        "word": "ホン",
+        "gloss": "书",
+        "compare": "ナ"
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-01",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名浊音 · が ぎ ぐ げ ご",
+    "goal": "听辨浊音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "が",
+        "平假名 · ga"
+      ],
+      [
+        "ぎ",
+        "平假名 · gi"
+      ],
+      [
+        "ぐ",
+        "平假名 · gu"
+      ],
+      [
+        "げ",
+        "平假名 · ge"
+      ],
+      [
+        "ご",
+        "平假名 · go"
+      ]
+    ],
+    "sounds": {
+      "が": {
+        "word": "がっこう",
+        "gloss": "学校",
+        "compare": "か"
+      },
+      "ぎ": {
+        "word": "かぎ",
+        "gloss": "钥匙",
+        "compare": "き"
+      },
+      "ぐ": {
+        "word": "ぐみ",
+        "gloss": "软糖",
+        "compare": "く"
+      },
+      "げ": {
+        "word": "げんき",
+        "gloss": "精神好",
+        "compare": "け"
+      },
+      "ご": {
+        "word": "ごはん",
+        "gloss": "饭",
+        "compare": "こ"
+      }
+    },
+    "example": "が ga · ぎ gi · ぐ gu · げ ge · ご go",
+    "exampleAudio": "が、ぎ、ぐ、げ、ご",
+    "tip": "先听清音，再比较右上角符号带来的变化。对照时留意声带振动。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "が",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぎ",
+          "ぐ",
+          "げ",
+          "ご",
+          "が"
+        ],
+        "answer": "が"
+      },
+      "speak": {
+        "prompt": "依次读出 が、ぐ",
+        "model": "が、ぐ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ぎ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gi",
+          "gu",
+          "ge",
+          "go",
+          "ga"
+        ],
+        "answer": "gi"
+      },
+      "write": {
+        "prompt": "用平假名输入 ga 对应的字形。",
+        "answers": [
+          "が"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ぎ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "げ",
+          "ご",
+          "が",
+          "ぎ",
+          "ぐ"
+        ],
+        "answer": "ぎ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぎ、ぐ",
+        "model": "ぎ、ぐ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "が",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gu",
+          "ge",
+          "go",
+          "ga",
+          "gi"
+        ],
+        "answer": "ga"
+      },
+      "write": {
+        "prompt": "用平假名输入 gu 对应的字形。",
+        "answers": [
+          "ぐ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-02",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名浊音 · ざ じ ず ぜ ぞ",
+    "goal": "听辨浊音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "ざ",
+        "平假名 · za"
+      ],
+      [
+        "じ",
+        "平假名 · ji"
+      ],
+      [
+        "ず",
+        "平假名 · zu"
+      ],
+      [
+        "ぜ",
+        "平假名 · ze"
+      ],
+      [
+        "ぞ",
+        "平假名 · zo"
+      ]
+    ],
+    "sounds": {
+      "ざ": {
+        "word": "ざっし",
+        "gloss": "杂志",
+        "compare": "さ"
+      },
+      "じ": {
+        "word": "じかん",
+        "gloss": "时间",
+        "compare": "し"
+      },
+      "ず": {
+        "word": "みず",
+        "gloss": "水",
+        "compare": "す"
+      },
+      "ぜ": {
+        "word": "かぜ",
+        "gloss": "风",
+        "compare": "せ"
+      },
+      "ぞ": {
+        "word": "ぞう",
+        "gloss": "大象",
+        "compare": "そ"
+      }
+    },
+    "example": "ざ za · じ ji · ず zu · ぜ ze · ぞ zo",
+    "exampleAudio": "ざ、じ、ず、ぜ、ぞ",
+    "tip": "先听清音，再比较右上角符号带来的变化。对照时留意声带振动。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "じ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ず",
+          "ぜ",
+          "ぞ",
+          "ざ",
+          "じ"
+        ],
+        "answer": "じ"
+      },
+      "speak": {
+        "prompt": "依次读出 じ、ぜ",
+        "model": "じ、ぜ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ず",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ji",
+          "zu",
+          "ze",
+          "zo",
+          "za"
+        ],
+        "answer": "zu"
+      },
+      "write": {
+        "prompt": "用平假名输入 ji 对应的字形。",
+        "answers": [
+          "じ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ず",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぞ",
+          "ざ",
+          "じ",
+          "ず",
+          "ぜ"
+        ],
+        "answer": "ず"
+      },
+      "speak": {
+        "prompt": "依次读出 ず、ぜ",
+        "model": "ず、ぜ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "じ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "zu",
+          "ze",
+          "zo",
+          "za",
+          "ji"
+        ],
+        "answer": "ji"
+      },
+      "write": {
+        "prompt": "用平假名输入 ze 对应的字形。",
+        "answers": [
+          "ぜ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-03",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名浊音 · だ ぢ づ で ど",
+    "goal": "听辨浊音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "だ",
+        "平假名 · da"
+      ],
+      [
+        "ぢ",
+        "平假名 · di"
+      ],
+      [
+        "づ",
+        "平假名 · du"
+      ],
+      [
+        "で",
+        "平假名 · de"
+      ],
+      [
+        "ど",
+        "平假名 · do"
+      ]
+    ],
+    "sounds": {
+      "だ": {
+        "word": "だれ",
+        "gloss": "谁",
+        "compare": "た"
+      },
+      "ぢ": {
+        "word": "はなぢ",
+        "gloss": "鼻血",
+        "compare": "ち"
+      },
+      "づ": {
+        "word": "つづく",
+        "gloss": "继续",
+        "compare": "つ"
+      },
+      "で": {
+        "word": "でんわ",
+        "gloss": "电话",
+        "compare": "て"
+      },
+      "ど": {
+        "word": "まど",
+        "gloss": "窗户",
+        "compare": "と"
+      }
+    },
+    "example": "だ da · ぢ di · づ du · で de · ど do",
+    "exampleAudio": "だ、ぢ、づ、で、ど",
+    "tip": "先听清音，再比较右上角符号带来的变化。ぢ、づ与じ、ず通常同音。输入ぢ用 di，づ用 du。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "づ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "で",
+          "ど",
+          "だ",
+          "ぢ",
+          "づ"
+        ],
+        "answer": "づ"
+      },
+      "speak": {
+        "prompt": "依次读出 づ、ど",
+        "model": "づ、ど",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "で",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "di",
+          "du",
+          "de",
+          "do",
+          "da"
+        ],
+        "answer": "de"
+      },
+      "write": {
+        "prompt": "用平假名输入 du 对应的字形。",
+        "answers": [
+          "づ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "で",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "だ",
+          "ぢ",
+          "づ",
+          "で",
+          "ど"
+        ],
+        "answer": "で"
+      },
+      "speak": {
+        "prompt": "依次读出 で、ど",
+        "model": "で、ど",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "づ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "du",
+          "de",
+          "do",
+          "da",
+          "di"
+        ],
+        "answer": "du"
+      },
+      "write": {
+        "prompt": "用平假名输入 do 对应的字形。",
+        "answers": [
+          "ど"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-04",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名浊音 · ば び ぶ べ ぼ",
+    "goal": "听辨浊音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "ば",
+        "平假名 · ba"
+      ],
+      [
+        "び",
+        "平假名 · bi"
+      ],
+      [
+        "ぶ",
+        "平假名 · bu"
+      ],
+      [
+        "べ",
+        "平假名 · be"
+      ],
+      [
+        "ぼ",
+        "平假名 · bo"
+      ]
+    ],
+    "sounds": {
+      "ば": {
+        "word": "ばしょ",
+        "gloss": "地点",
+        "compare": "は"
+      },
+      "び": {
+        "word": "えび",
+        "gloss": "虾",
+        "compare": "ひ"
+      },
+      "ぶ": {
+        "word": "ぶた",
+        "gloss": "猪",
+        "compare": "ふ"
+      },
+      "べ": {
+        "word": "かべ",
+        "gloss": "墙壁",
+        "compare": "へ"
+      },
+      "ぼ": {
+        "word": "ぼく",
+        "gloss": "我",
+        "compare": "ほ"
+      }
+    },
+    "example": "ば ba · び bi · ぶ bu · べ be · ぼ bo",
+    "exampleAudio": "ば、び、ぶ、べ、ぼ",
+    "tip": "先听清音，再比较右上角符号带来的变化。对照时留意声带振动。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "べ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぼ",
+          "ば",
+          "び",
+          "ぶ",
+          "べ"
+        ],
+        "answer": "べ"
+      },
+      "speak": {
+        "prompt": "依次读出 べ、ば",
+        "model": "べ、ば",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ぼ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "bi",
+          "bu",
+          "be",
+          "bo",
+          "ba"
+        ],
+        "answer": "bo"
+      },
+      "write": {
+        "prompt": "用平假名输入 be 对应的字形。",
+        "answers": [
+          "べ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ぼ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "び",
+          "ぶ",
+          "べ",
+          "ぼ",
+          "ば"
+        ],
+        "answer": "ぼ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぼ、ば",
+        "model": "ぼ、ば",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "べ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "bu",
+          "be",
+          "bo",
+          "ba",
+          "bi"
+        ],
+        "answer": "be"
+      },
+      "write": {
+        "prompt": "用平假名输入 ba 对应的字形。",
+        "answers": [
+          "ば"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-05",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名半浊音 · ぱ ぴ ぷ ぺ ぽ",
+    "goal": "听辨半浊音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "ぱ",
+        "平假名 · pa"
+      ],
+      [
+        "ぴ",
+        "平假名 · pi"
+      ],
+      [
+        "ぷ",
+        "平假名 · pu"
+      ],
+      [
+        "ぺ",
+        "平假名 · pe"
+      ],
+      [
+        "ぽ",
+        "平假名 · po"
+      ]
+    ],
+    "sounds": {
+      "ぱ": {
+        "word": "ぱん",
+        "gloss": "面包",
+        "compare": "ば"
+      },
+      "ぴ": {
+        "word": "えんぴつ",
+        "gloss": "铅笔",
+        "compare": "び"
+      },
+      "ぷ": {
+        "word": "ぷりん",
+        "gloss": "布丁",
+        "compare": "ぶ"
+      },
+      "ぺ": {
+        "word": "ぺん",
+        "gloss": "笔",
+        "compare": "べ"
+      },
+      "ぽ": {
+        "word": "さんぽ",
+        "gloss": "散步",
+        "compare": "ぼ"
+      }
+    },
+    "example": "ぱ pa · ぴ pi · ぷ pu · ぺ pe · ぽ po",
+    "exampleAudio": "ぱ、ぴ、ぷ、ぺ、ぽ",
+    "tip": "先听清音，再比较右上角符号带来的变化。半浊音带小圆圈，分别和同一行的浊音比较。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ぽ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぱ",
+          "ぴ",
+          "ぷ",
+          "ぺ",
+          "ぽ"
+        ],
+        "answer": "ぽ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぽ、ぴ",
+        "model": "ぽ、ぴ",
+        "criteria": "核对读音、顺序和拍数，留意半浊音。"
+      },
+      "read": {
+        "source": "ぱ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pi",
+          "pu",
+          "pe",
+          "po",
+          "pa"
+        ],
+        "answer": "pa"
+      },
+      "write": {
+        "prompt": "用平假名输入 po 对应的字形。",
+        "answers": [
+          "ぽ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ぱ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぷ",
+          "ぺ",
+          "ぽ",
+          "ぱ",
+          "ぴ"
+        ],
+        "answer": "ぱ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぱ、ぴ",
+        "model": "ぱ、ぴ",
+        "criteria": "核对读音、顺序和拍数，留意半浊音。"
+      },
+      "read": {
+        "source": "ぽ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pu",
+          "pe",
+          "po",
+          "pa",
+          "pi"
+        ],
+        "answer": "po"
+      },
+      "write": {
+        "prompt": "用平假名输入 pi 对应的字形。",
+        "answers": [
+          "ぴ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-06",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · きゃ きゅ きょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "きゃ",
+        "平假名 · kya"
+      ],
+      [
+        "きゅ",
+        "平假名 · kyu"
+      ],
+      [
+        "きょ",
+        "平假名 · kyo"
+      ]
+    ],
+    "sounds": {
+      "きゃ": {
+        "word": "きゃく",
+        "gloss": "客人",
+        "compare": "きや"
+      },
+      "きゅ": {
+        "word": "きゅう",
+        "gloss": "九",
+        "compare": "きゆ"
+      },
+      "きょ": {
+        "word": "きょねん",
+        "gloss": "去年",
+        "compare": "きよ"
+      }
+    },
+    "example": "きゃ kya · きゅ kyu · きょ kyo",
+    "exampleAudio": "きゃ、きゅ、きょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "きょ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "きゃ",
+          "きゅ",
+          "きょ"
+        ],
+        "answer": "きょ"
+      },
+      "speak": {
+        "prompt": "依次读出 きょ、きゅ",
+        "model": "きょ、きゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "きゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "kyu",
+          "kyo",
+          "kya"
+        ],
+        "answer": "kya"
+      },
+      "write": {
+        "prompt": "用平假名输入 kyo 对应的字形。",
+        "answers": [
+          "きょ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "きゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "きょ",
+          "きゃ",
+          "きゅ"
+        ],
+        "answer": "きゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 きゃ、きゅ",
+        "model": "きゃ、きゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "きょ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "kyo",
+          "kya",
+          "kyu"
+        ],
+        "answer": "kyo"
+      },
+      "write": {
+        "prompt": "用平假名输入 kyu 对应的字形。",
+        "answers": [
+          "きゅ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-07",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · ぎゃ ぎゅ ぎょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "ぎゃ",
+        "平假名 · gya"
+      ],
+      [
+        "ぎゅ",
+        "平假名 · gyu"
+      ],
+      [
+        "ぎょ",
+        "平假名 · gyo"
+      ]
+    ],
+    "sounds": {
+      "ぎゃ": {
+        "word": "ぎゃく",
+        "gloss": "相反",
+        "compare": "きゃ"
+      },
+      "ぎゅ": {
+        "word": "ぎゅうにく",
+        "gloss": "牛肉",
+        "compare": "きゅ"
+      },
+      "ぎょ": {
+        "word": "きんぎょ",
+        "gloss": "金鱼",
+        "compare": "きょ"
+      }
+    },
+    "example": "ぎゃ gya · ぎゅ gyu · ぎょ gyo",
+    "exampleAudio": "ぎゃ、ぎゅ、ぎょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ぎゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぎゅ",
+          "ぎょ",
+          "ぎゃ"
+        ],
+        "answer": "ぎゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぎゃ、ぎょ",
+        "model": "ぎゃ、ぎょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ぎゅ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gyu",
+          "gyo",
+          "gya"
+        ],
+        "answer": "gyu"
+      },
+      "write": {
+        "prompt": "用平假名输入 gya 对应的字形。",
+        "answers": [
+          "ぎゃ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ぎゅ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぎゃ",
+          "ぎゅ",
+          "ぎょ"
+        ],
+        "answer": "ぎゅ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぎゅ、ぎょ",
+        "model": "ぎゅ、ぎょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ぎゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gyo",
+          "gya",
+          "gyu"
+        ],
+        "answer": "gya"
+      },
+      "write": {
+        "prompt": "用平假名输入 gyo 对应的字形。",
+        "answers": [
+          "ぎょ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-08",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · しゃ しゅ しょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "しゃ",
+        "平假名 · sha"
+      ],
+      [
+        "しゅ",
+        "平假名 · shu"
+      ],
+      [
+        "しょ",
+        "平假名 · sho"
+      ]
+    ],
+    "sounds": {
+      "しゃ": {
+        "word": "しゃしん",
+        "gloss": "照片",
+        "compare": "しや"
+      },
+      "しゅ": {
+        "word": "しゅみ",
+        "gloss": "爱好",
+        "compare": "しゆ"
+      },
+      "しょ": {
+        "word": "としょかん",
+        "gloss": "图书馆",
+        "compare": "しよ"
+      }
+    },
+    "example": "しゃ sha · しゅ shu · しょ sho",
+    "exampleAudio": "しゃ、しゅ、しょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "しゅ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "しょ",
+          "しゃ",
+          "しゅ"
+        ],
+        "answer": "しゅ"
+      },
+      "speak": {
+        "prompt": "依次读出 しゅ、しゃ",
+        "model": "しゅ、しゃ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "しょ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "shu",
+          "sho",
+          "sha"
+        ],
+        "answer": "sho"
+      },
+      "write": {
+        "prompt": "用平假名输入 shu 对应的字形。",
+        "answers": [
+          "しゅ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "しょ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "しゅ",
+          "しょ",
+          "しゃ"
+        ],
+        "answer": "しょ"
+      },
+      "speak": {
+        "prompt": "依次读出 しょ、しゃ",
+        "model": "しょ、しゃ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "しゅ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "sho",
+          "sha",
+          "shu"
+        ],
+        "answer": "shu"
+      },
+      "write": {
+        "prompt": "用平假名输入 sha 对应的字形。",
+        "answers": [
+          "しゃ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-09",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · じゃ じゅ じょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "じゃ",
+        "平假名 · ja"
+      ],
+      [
+        "じゅ",
+        "平假名 · ju"
+      ],
+      [
+        "じょ",
+        "平假名 · jo"
+      ]
+    ],
+    "sounds": {
+      "じゃ": {
+        "word": "じゃま",
+        "gloss": "妨碍",
+        "compare": "しゃ"
+      },
+      "じゅ": {
+        "word": "じゅぎょう",
+        "gloss": "课",
+        "compare": "しゅ"
+      },
+      "じょ": {
+        "word": "じょせい",
+        "gloss": "女性",
+        "compare": "しょ"
+      }
+    },
+    "example": "じゃ ja · じゅ ju · じょ jo",
+    "exampleAudio": "じゃ、じゅ、じょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "じょ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "じゃ",
+          "じゅ",
+          "じょ"
+        ],
+        "answer": "じょ"
+      },
+      "speak": {
+        "prompt": "依次读出 じょ、じゅ",
+        "model": "じょ、じゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "じゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ju",
+          "jo",
+          "ja"
+        ],
+        "answer": "ja"
+      },
+      "write": {
+        "prompt": "用平假名输入 jo 对应的字形。",
+        "answers": [
+          "じょ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "じゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "じょ",
+          "じゃ",
+          "じゅ"
+        ],
+        "answer": "じゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 じゃ、じゅ",
+        "model": "じゃ、じゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "じょ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "jo",
+          "ja",
+          "ju"
+        ],
+        "answer": "jo"
+      },
+      "write": {
+        "prompt": "用平假名输入 ju 对应的字形。",
+        "answers": [
+          "じゅ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-10",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · ちゃ ちゅ ちょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "ちゃ",
+        "平假名 · cha"
+      ],
+      [
+        "ちゅ",
+        "平假名 · chu"
+      ],
+      [
+        "ちょ",
+        "平假名 · cho"
+      ]
+    ],
+    "sounds": {
+      "ちゃ": {
+        "word": "おちゃ",
+        "gloss": "茶",
+        "compare": "ちや"
+      },
+      "ちゅ": {
+        "word": "ちゅうい",
+        "gloss": "注意",
+        "compare": "ちゆ"
+      },
+      "ちょ": {
+        "word": "ちょき",
+        "gloss": "剪刀手",
+        "compare": "ちよ"
+      }
+    },
+    "example": "ちゃ cha · ちゅ chu · ちょ cho",
+    "exampleAudio": "ちゃ、ちゅ、ちょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ちゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ちゅ",
+          "ちょ",
+          "ちゃ"
+        ],
+        "answer": "ちゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 ちゃ、ちょ",
+        "model": "ちゃ、ちょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ちゅ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "chu",
+          "cho",
+          "cha"
+        ],
+        "answer": "chu"
+      },
+      "write": {
+        "prompt": "用平假名输入 cha 对应的字形。",
+        "answers": [
+          "ちゃ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ちゅ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ちゃ",
+          "ちゅ",
+          "ちょ"
+        ],
+        "answer": "ちゅ"
+      },
+      "speak": {
+        "prompt": "依次读出 ちゅ、ちょ",
+        "model": "ちゅ、ちょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ちゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "cho",
+          "cha",
+          "chu"
+        ],
+        "answer": "cha"
+      },
+      "write": {
+        "prompt": "用平假名输入 cho 对应的字形。",
+        "answers": [
+          "ちょ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-11",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · にゃ にゅ にょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "にゃ",
+        "平假名 · nya"
+      ],
+      [
+        "にゅ",
+        "平假名 · nyu"
+      ],
+      [
+        "にょ",
+        "平假名 · nyo"
+      ]
+    ],
+    "sounds": {
+      "にゃ": {
+        "word": "にゃん",
+        "gloss": "喵",
+        "compare": "にや"
+      },
+      "にゅ": {
+        "word": "にゅうがく",
+        "gloss": "入学",
+        "compare": "にゆ"
+      },
+      "にょ": {
+        "word": "にょきにょき",
+        "gloss": "接连冒出",
+        "compare": "によ"
+      }
+    },
+    "example": "にゃ nya · にゅ nyu · にょ nyo",
+    "exampleAudio": "にゃ、にゅ、にょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "にゅ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "にょ",
+          "にゃ",
+          "にゅ"
+        ],
+        "answer": "にゅ"
+      },
+      "speak": {
+        "prompt": "依次读出 にゅ、にゃ",
+        "model": "にゅ、にゃ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "にょ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "nyu",
+          "nyo",
+          "nya"
+        ],
+        "answer": "nyo"
+      },
+      "write": {
+        "prompt": "用平假名输入 nyu 对应的字形。",
+        "answers": [
+          "にゅ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "にょ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "にゅ",
+          "にょ",
+          "にゃ"
+        ],
+        "answer": "にょ"
+      },
+      "speak": {
+        "prompt": "依次读出 にょ、にゃ",
+        "model": "にょ、にゃ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "にゅ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "nyo",
+          "nya",
+          "nyu"
+        ],
+        "answer": "nyu"
+      },
+      "write": {
+        "prompt": "用平假名输入 nya 对应的字形。",
+        "answers": [
+          "にゃ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-12",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · ひゃ ひゅ ひょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "ひゃ",
+        "平假名 · hya"
+      ],
+      [
+        "ひゅ",
+        "平假名 · hyu"
+      ],
+      [
+        "ひょ",
+        "平假名 · hyo"
+      ]
+    ],
+    "sounds": {
+      "ひゃ": {
+        "word": "ひゃく",
+        "gloss": "一百",
+        "compare": "ひや"
+      },
+      "ひゅ": {
+        "word": "ひゅうひゅう",
+        "gloss": "风呼呼吹",
+        "compare": "ひゆ"
+      },
+      "ひょ": {
+        "word": "ひょう",
+        "gloss": "豹",
+        "compare": "ひよ"
+      }
+    },
+    "example": "ひゃ hya · ひゅ hyu · ひょ hyo",
+    "exampleAudio": "ひゃ、ひゅ、ひょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ひょ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ひゃ",
+          "ひゅ",
+          "ひょ"
+        ],
+        "answer": "ひょ"
+      },
+      "speak": {
+        "prompt": "依次读出 ひょ、ひゅ",
+        "model": "ひょ、ひゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ひゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "hyu",
+          "hyo",
+          "hya"
+        ],
+        "answer": "hya"
+      },
+      "write": {
+        "prompt": "用平假名输入 hyo 对应的字形。",
+        "answers": [
+          "ひょ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ひゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ひょ",
+          "ひゃ",
+          "ひゅ"
+        ],
+        "answer": "ひゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 ひゃ、ひゅ",
+        "model": "ひゃ、ひゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ひょ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "hyo",
+          "hya",
+          "hyu"
+        ],
+        "answer": "hyo"
+      },
+      "write": {
+        "prompt": "用平假名输入 hyu 对应的字形。",
+        "answers": [
+          "ひゅ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-13",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · びゃ びゅ びょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "びゃ",
+        "平假名 · bya"
+      ],
+      [
+        "びゅ",
+        "平假名 · byu"
+      ],
+      [
+        "びょ",
+        "平假名 · byo"
+      ]
+    ],
+    "sounds": {
+      "びゃ": {
+        "word": "さんびゃく",
+        "gloss": "三百",
+        "compare": "ひゃ"
+      },
+      "びゅ": {
+        "word": "びゅうびゅう",
+        "gloss": "大风呼啸",
+        "compare": "ひゅ"
+      },
+      "びょ": {
+        "word": "びょういん",
+        "gloss": "医院",
+        "compare": "ひょ"
+      }
+    },
+    "example": "びゃ bya · びゅ byu · びょ byo",
+    "exampleAudio": "びゃ、びゅ、びょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "びゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "びゅ",
+          "びょ",
+          "びゃ"
+        ],
+        "answer": "びゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 びゃ、びょ",
+        "model": "びゃ、びょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "びゅ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "byu",
+          "byo",
+          "bya"
+        ],
+        "answer": "byu"
+      },
+      "write": {
+        "prompt": "用平假名输入 bya 对应的字形。",
+        "answers": [
+          "びゃ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "びゅ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "びゃ",
+          "びゅ",
+          "びょ"
+        ],
+        "answer": "びゅ"
+      },
+      "speak": {
+        "prompt": "依次读出 びゅ、びょ",
+        "model": "びゅ、びょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "びゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "byo",
+          "bya",
+          "byu"
+        ],
+        "answer": "bya"
+      },
+      "write": {
+        "prompt": "用平假名输入 byo 对应的字形。",
+        "answers": [
+          "びょ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-14",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · ぴゃ ぴゅ ぴょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "ぴゃ",
+        "平假名 · pya"
+      ],
+      [
+        "ぴゅ",
+        "平假名 · pyu"
+      ],
+      [
+        "ぴょ",
+        "平假名 · pyo"
+      ]
+    ],
+    "sounds": {
+      "ぴゃ": {
+        "word": "ろっぴゃく",
+        "gloss": "六百",
+        "compare": "びゃ"
+      },
+      "ぴゅ": {
+        "word": "ぴゅう",
+        "gloss": "窜过的声音",
+        "compare": "びゅ"
+      },
+      "ぴょ": {
+        "word": "ぴょん",
+        "gloss": "轻快一跳",
+        "compare": "びょ"
+      }
+    },
+    "example": "ぴゃ pya · ぴゅ pyu · ぴょ pyo",
+    "exampleAudio": "ぴゃ、ぴゅ、ぴょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ぴゅ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぴょ",
+          "ぴゃ",
+          "ぴゅ"
+        ],
+        "answer": "ぴゅ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぴゅ、ぴゃ",
+        "model": "ぴゅ、ぴゃ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ぴょ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pyu",
+          "pyo",
+          "pya"
+        ],
+        "answer": "pyo"
+      },
+      "write": {
+        "prompt": "用平假名输入 pyu 对应的字形。",
+        "answers": [
+          "ぴゅ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ぴょ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "ぴゅ",
+          "ぴょ",
+          "ぴゃ"
+        ],
+        "answer": "ぴょ"
+      },
+      "speak": {
+        "prompt": "依次读出 ぴょ、ぴゃ",
+        "model": "ぴょ、ぴゃ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ぴゅ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pyo",
+          "pya",
+          "pyu"
+        ],
+        "answer": "pyu"
+      },
+      "write": {
+        "prompt": "用平假名输入 pya 对应的字形。",
+        "answers": [
+          "ぴゃ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-15",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · みゃ みゅ みょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "みゃ",
+        "平假名 · mya"
+      ],
+      [
+        "みゅ",
+        "平假名 · myu"
+      ],
+      [
+        "みょ",
+        "平假名 · myo"
+      ]
+    ],
+    "sounds": {
+      "みゃ": {
+        "word": "みゃく",
+        "gloss": "脉搏",
+        "compare": "みや"
+      },
+      "みゅ": {
+        "word": "みゅうじっく",
+        "gloss": "音乐",
+        "compare": "みゆ"
+      },
+      "みょ": {
+        "word": "みょうじ",
+        "gloss": "姓氏",
+        "compare": "みよ"
+      }
+    },
+    "example": "みゃ mya · みゅ myu · みょ myo",
+    "exampleAudio": "みゃ、みゅ、みょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "みょ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "みゃ",
+          "みゅ",
+          "みょ"
+        ],
+        "answer": "みょ"
+      },
+      "speak": {
+        "prompt": "依次读出 みょ、みゅ",
+        "model": "みょ、みゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "みゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "myu",
+          "myo",
+          "mya"
+        ],
+        "answer": "mya"
+      },
+      "write": {
+        "prompt": "用平假名输入 myo 对应的字形。",
+        "answers": [
+          "みょ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "みゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "みょ",
+          "みゃ",
+          "みゅ"
+        ],
+        "answer": "みゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 みゃ、みゅ",
+        "model": "みゃ、みゅ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "みょ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "myo",
+          "mya",
+          "myu"
+        ],
+        "answer": "myo"
+      },
+      "write": {
+        "prompt": "用平假名输入 myu 对应的字形。",
+        "answers": [
+          "みゅ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-16",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名拗音 · りゃ りゅ りょ",
+    "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "りゃ",
+        "平假名 · rya"
+      ],
+      [
+        "りゅ",
+        "平假名 · ryu"
+      ],
+      [
+        "りょ",
+        "平假名 · ryo"
+      ]
+    ],
+    "sounds": {
+      "りゃ": {
+        "word": "りゃく",
+        "gloss": "缩略",
+        "compare": "りや"
+      },
+      "りゅ": {
+        "word": "りゅう",
+        "gloss": "龙",
+        "compare": "りゆ"
+      },
+      "りょ": {
+        "word": "りょこう",
+        "gloss": "旅行",
+        "compare": "りよ"
+      }
+    },
+    "example": "りゃ rya · りゅ ryu · りょ ryo",
+    "exampleAudio": "りゃ、りゅ、りょ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "りゃ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "りゅ",
+          "りょ",
+          "りゃ"
+        ],
+        "answer": "りゃ"
+      },
+      "speak": {
+        "prompt": "依次读出 りゃ、りょ",
+        "model": "りゃ、りょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "りゅ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ryu",
+          "ryo",
+          "rya"
+        ],
+        "answer": "ryu"
+      },
+      "write": {
+        "prompt": "用平假名输入 rya 对应的字形。",
+        "answers": [
+          "りゃ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "りゅ",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "りゃ",
+          "りゅ",
+          "りょ"
+        ],
+        "answer": "りゅ"
+      },
+      "speak": {
+        "prompt": "依次读出 りゅ、りょ",
+        "model": "りゅ、りょ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "りゃ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ryo",
+          "rya",
+          "ryu"
+        ],
+        "answer": "rya"
+      },
+      "write": {
+        "prompt": "用平假名输入 ryo 对应的字形。",
+        "answers": [
+          "りょ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-17",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名促音 · きて きって かった",
+    "goal": "听辨促音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "きて",
+        "平假名 · kite"
+      ],
+      [
+        "きって",
+        "平假名 · kitte"
+      ],
+      [
+        "かった",
+        "平假名 · katta"
+      ]
+    ],
+    "sounds": {
+      "きて": {
+        "word": "きて",
+        "gloss": "来",
+        "compare": "きって"
+      },
+      "きって": {
+        "word": "きって",
+        "gloss": "邮票",
+        "compare": "きて"
+      },
+      "かった": {
+        "word": "かった",
+        "gloss": "买了",
+        "compare": "かた"
+      }
+    },
+    "example": "きて kite · きって kitte · かった katta",
+    "exampleAudio": "きて、きって、かった",
+    "tip": "小っ／ッ占一拍，停住后再发下一个辅音。输入时重复下一辅音。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "きて",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "かった",
+          "きて",
+          "きって"
+        ],
+        "answer": "きて"
+      },
+      "speak": {
+        "prompt": "依次读出 きて、かった",
+        "model": "きて、かった",
+        "criteria": "核对读音、顺序和拍数，留意促音。"
+      },
+      "read": {
+        "source": "きって",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "kitte",
+          "katta",
+          "kite"
+        ],
+        "answer": "kitte"
+      },
+      "write": {
+        "prompt": "用平假名输入 kite 对应的字形。",
+        "answers": [
+          "きて"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "きって",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "きって",
+          "かった",
+          "きて"
+        ],
+        "answer": "きって"
+      },
+      "speak": {
+        "prompt": "依次读出 きって、かった",
+        "model": "きって、かった",
+        "criteria": "核对读音、顺序和拍数，留意促音。"
+      },
+      "read": {
+        "source": "きて",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "katta",
+          "kite",
+          "kitte"
+        ],
+        "answer": "kite"
+      },
+      "write": {
+        "prompt": "用平假名输入 katta 对应的字形。",
+        "answers": [
+          "かった"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-hira-18",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "平假名长音 · おばさん おばあさん おじいさん",
+    "goal": "听辨长音，按拍朗读并独立输入平假名。",
+    "phrases": [
+      [
+        "おばさん",
+        "平假名 · obasan"
+      ],
+      [
+        "おばあさん",
+        "平假名 · obaasan"
+      ],
+      [
+        "おじいさん",
+        "平假名 · ojiisan"
+      ]
+    ],
+    "sounds": {
+      "おばさん": {
+        "word": "おばさん",
+        "gloss": "阿姨",
+        "compare": "おばあさん"
+      },
+      "おばあさん": {
+        "word": "おばあさん",
+        "gloss": "奶奶",
+        "compare": "おばさん"
+      },
+      "おじいさん": {
+        "word": "おじいさん",
+        "gloss": "爷爷",
+        "compare": "おじさん"
+      }
+    },
+    "example": "おばさん obasan · おばあさん obaasan · おじいさん ojiisan",
+    "exampleAudio": "おばさん、おばあさん、おじいさん",
+    "tip": "长音多占一拍。平假名留意元音，片假名用长音符号 ー，键入连字符。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "おばさん",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "おばさん",
+          "おばあさん",
+          "おじいさん"
+        ],
+        "answer": "おばさん"
+      },
+      "speak": {
+        "prompt": "依次读出 おばさん、おじいさん",
+        "model": "おばさん、おじいさん",
+        "criteria": "核对读音、顺序和拍数，留意长音。"
+      },
+      "read": {
+        "source": "おばあさん",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "obaasan",
+          "ojiisan",
+          "obasan"
+        ],
+        "answer": "obaasan"
+      },
+      "write": {
+        "prompt": "用平假名输入 obasan 对应的字形。",
+        "answers": [
+          "おばさん"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "おばあさん",
+        "prompt": "听完后选出对应的平假名。",
+        "options": [
+          "おじいさん",
+          "おばさん",
+          "おばあさん"
+        ],
+        "answer": "おばあさん"
+      },
+      "speak": {
+        "prompt": "依次读出 おばあさん、おじいさん",
+        "model": "おばあさん、おじいさん",
+        "criteria": "核对读音、顺序和拍数，留意长音。"
+      },
+      "read": {
+        "source": "おばさん",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ojiisan",
+          "obasan",
+          "obaasan"
+        ],
+        "answer": "obasan"
+      },
+      "write": {
+        "prompt": "用平假名输入 ojiisan 对应的字形。",
+        "answers": [
+          "おじいさん"
         ]
       }
     }
@@ -7067,6 +12182,2098 @@ const LESSONS = [
         "answers": [
           "田中さんは大阪出身です。",
           "田中さんは大阪の出身です。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-01",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名浊音 · ガ ギ グ ゲ ゴ",
+    "goal": "听辨浊音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ガ",
+        "片假名 · ga"
+      ],
+      [
+        "ギ",
+        "片假名 · gi"
+      ],
+      [
+        "グ",
+        "片假名 · gu"
+      ],
+      [
+        "ゲ",
+        "片假名 · ge"
+      ],
+      [
+        "ゴ",
+        "片假名 · go"
+      ]
+    ],
+    "sounds": {
+      "ガ": {
+        "word": "ガッコウ",
+        "gloss": "学校",
+        "compare": "カ"
+      },
+      "ギ": {
+        "word": "カギ",
+        "gloss": "钥匙",
+        "compare": "キ"
+      },
+      "グ": {
+        "word": "グミ",
+        "gloss": "软糖",
+        "compare": "ク"
+      },
+      "ゲ": {
+        "word": "ゲンキ",
+        "gloss": "精神好",
+        "compare": "ケ"
+      },
+      "ゴ": {
+        "word": "ゴハン",
+        "gloss": "饭",
+        "compare": "コ"
+      }
+    },
+    "example": "ガ ga · ギ gi · グ gu · ゲ ge · ゴ go",
+    "exampleAudio": "ガ、ギ、グ、ゲ、ゴ",
+    "tip": "先听清音，再比较右上角符号带来的变化。对照时留意声带振动。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ギ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ギ",
+          "グ",
+          "ゲ",
+          "ゴ",
+          "ガ"
+        ],
+        "answer": "ギ"
+      },
+      "speak": {
+        "prompt": "依次读出 ギ、ゲ",
+        "model": "ギ、ゲ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "グ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gi",
+          "gu",
+          "ge",
+          "go",
+          "ga"
+        ],
+        "answer": "gu"
+      },
+      "write": {
+        "prompt": "用片假名输入 gi 对应的字形。",
+        "answers": [
+          "ギ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "グ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ゲ",
+          "ゴ",
+          "ガ",
+          "ギ",
+          "グ"
+        ],
+        "answer": "グ"
+      },
+      "speak": {
+        "prompt": "依次读出 グ、ゲ",
+        "model": "グ、ゲ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ギ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gu",
+          "ge",
+          "go",
+          "ga",
+          "gi"
+        ],
+        "answer": "gi"
+      },
+      "write": {
+        "prompt": "用片假名输入 ge 对应的字形。",
+        "answers": [
+          "ゲ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-02",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名浊音 · ザ ジ ズ ゼ ゾ",
+    "goal": "听辨浊音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ザ",
+        "片假名 · za"
+      ],
+      [
+        "ジ",
+        "片假名 · ji"
+      ],
+      [
+        "ズ",
+        "片假名 · zu"
+      ],
+      [
+        "ゼ",
+        "片假名 · ze"
+      ],
+      [
+        "ゾ",
+        "片假名 · zo"
+      ]
+    ],
+    "sounds": {
+      "ザ": {
+        "word": "ザッシ",
+        "gloss": "杂志",
+        "compare": "サ"
+      },
+      "ジ": {
+        "word": "ジカン",
+        "gloss": "时间",
+        "compare": "シ"
+      },
+      "ズ": {
+        "word": "ミズ",
+        "gloss": "水",
+        "compare": "ス"
+      },
+      "ゼ": {
+        "word": "カゼ",
+        "gloss": "风",
+        "compare": "セ"
+      },
+      "ゾ": {
+        "word": "ゾウ",
+        "gloss": "大象",
+        "compare": "ソ"
+      }
+    },
+    "example": "ザ za · ジ ji · ズ zu · ゼ ze · ゾ zo",
+    "exampleAudio": "ザ、ジ、ズ、ゼ、ゾ",
+    "tip": "先听清音，再比较右上角符号带来的变化。对照时留意声带振动。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ズ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ズ",
+          "ゼ",
+          "ゾ",
+          "ザ",
+          "ジ"
+        ],
+        "answer": "ズ"
+      },
+      "speak": {
+        "prompt": "依次读出 ズ、ゾ",
+        "model": "ズ、ゾ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ゼ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ji",
+          "zu",
+          "ze",
+          "zo",
+          "za"
+        ],
+        "answer": "ze"
+      },
+      "write": {
+        "prompt": "用片假名输入 zu 对应的字形。",
+        "answers": [
+          "ズ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ゼ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ゾ",
+          "ザ",
+          "ジ",
+          "ズ",
+          "ゼ"
+        ],
+        "answer": "ゼ"
+      },
+      "speak": {
+        "prompt": "依次读出 ゼ、ゾ",
+        "model": "ゼ、ゾ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ズ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "zu",
+          "ze",
+          "zo",
+          "za",
+          "ji"
+        ],
+        "answer": "zu"
+      },
+      "write": {
+        "prompt": "用片假名输入 zo 对应的字形。",
+        "answers": [
+          "ゾ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-03",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名浊音 · ダ ヂ ヅ デ ド",
+    "goal": "听辨浊音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ダ",
+        "片假名 · da"
+      ],
+      [
+        "ヂ",
+        "片假名 · di"
+      ],
+      [
+        "ヅ",
+        "片假名 · du"
+      ],
+      [
+        "デ",
+        "片假名 · de"
+      ],
+      [
+        "ド",
+        "片假名 · do"
+      ]
+    ],
+    "sounds": {
+      "ダ": {
+        "word": "ダレ",
+        "gloss": "谁",
+        "compare": "タ"
+      },
+      "ヂ": {
+        "word": "ハナヂ",
+        "gloss": "鼻血",
+        "compare": "チ"
+      },
+      "ヅ": {
+        "word": "ツヅク",
+        "gloss": "继续",
+        "compare": "ツ"
+      },
+      "デ": {
+        "word": "デンワ",
+        "gloss": "电话",
+        "compare": "テ"
+      },
+      "ド": {
+        "word": "マド",
+        "gloss": "窗户",
+        "compare": "ト"
+      }
+    },
+    "example": "ダ da · ヂ di · ヅ du · デ de · ド do",
+    "exampleAudio": "ダ、ヂ、ヅ、デ、ド",
+    "tip": "先听清音，再比较右上角符号带来的变化。ぢ、づ与じ、ず通常同音。输入ぢ用 di，づ用 du。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "デ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "デ",
+          "ド",
+          "ダ",
+          "ヂ",
+          "ヅ"
+        ],
+        "answer": "デ"
+      },
+      "speak": {
+        "prompt": "依次读出 デ、ダ",
+        "model": "デ、ダ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ド",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "di",
+          "du",
+          "de",
+          "do",
+          "da"
+        ],
+        "answer": "do"
+      },
+      "write": {
+        "prompt": "用片假名输入 de 对应的字形。",
+        "answers": [
+          "デ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ド",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ダ",
+          "ヂ",
+          "ヅ",
+          "デ",
+          "ド"
+        ],
+        "answer": "ド"
+      },
+      "speak": {
+        "prompt": "依次读出 ド、ダ",
+        "model": "ド、ダ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "デ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "du",
+          "de",
+          "do",
+          "da",
+          "di"
+        ],
+        "answer": "de"
+      },
+      "write": {
+        "prompt": "用片假名输入 da 对应的字形。",
+        "answers": [
+          "ダ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-04",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名浊音 · バ ビ ブ ベ ボ",
+    "goal": "听辨浊音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "バ",
+        "片假名 · ba"
+      ],
+      [
+        "ビ",
+        "片假名 · bi"
+      ],
+      [
+        "ブ",
+        "片假名 · bu"
+      ],
+      [
+        "ベ",
+        "片假名 · be"
+      ],
+      [
+        "ボ",
+        "片假名 · bo"
+      ]
+    ],
+    "sounds": {
+      "バ": {
+        "word": "バショ",
+        "gloss": "地点",
+        "compare": "ハ"
+      },
+      "ビ": {
+        "word": "エビ",
+        "gloss": "虾",
+        "compare": "ヒ"
+      },
+      "ブ": {
+        "word": "ブタ",
+        "gloss": "猪",
+        "compare": "フ"
+      },
+      "ベ": {
+        "word": "カベ",
+        "gloss": "墙壁",
+        "compare": "ヘ"
+      },
+      "ボ": {
+        "word": "ボク",
+        "gloss": "我",
+        "compare": "ホ"
+      }
+    },
+    "example": "バ ba · ビ bi · ブ bu · ベ be · ボ bo",
+    "exampleAudio": "バ、ビ、ブ、ベ、ボ",
+    "tip": "先听清音，再比较右上角符号带来的变化。对照时留意声带振动。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ボ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ボ",
+          "バ",
+          "ビ",
+          "ブ",
+          "ベ"
+        ],
+        "answer": "ボ"
+      },
+      "speak": {
+        "prompt": "依次读出 ボ、ビ",
+        "model": "ボ、ビ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "バ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "bi",
+          "bu",
+          "be",
+          "bo",
+          "ba"
+        ],
+        "answer": "ba"
+      },
+      "write": {
+        "prompt": "用片假名输入 bo 对应的字形。",
+        "answers": [
+          "ボ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "バ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ビ",
+          "ブ",
+          "ベ",
+          "ボ",
+          "バ"
+        ],
+        "answer": "バ"
+      },
+      "speak": {
+        "prompt": "依次读出 バ、ビ",
+        "model": "バ、ビ",
+        "criteria": "核对读音、顺序和拍数，留意浊音。"
+      },
+      "read": {
+        "source": "ボ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "bu",
+          "be",
+          "bo",
+          "ba",
+          "bi"
+        ],
+        "answer": "bo"
+      },
+      "write": {
+        "prompt": "用片假名输入 bi 对应的字形。",
+        "answers": [
+          "ビ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-05",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名半浊音 · パ ピ プ ペ ポ",
+    "goal": "听辨半浊音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "パ",
+        "片假名 · pa"
+      ],
+      [
+        "ピ",
+        "片假名 · pi"
+      ],
+      [
+        "プ",
+        "片假名 · pu"
+      ],
+      [
+        "ペ",
+        "片假名 · pe"
+      ],
+      [
+        "ポ",
+        "片假名 · po"
+      ]
+    ],
+    "sounds": {
+      "パ": {
+        "word": "パン",
+        "gloss": "面包",
+        "compare": "バ"
+      },
+      "ピ": {
+        "word": "エンピツ",
+        "gloss": "铅笔",
+        "compare": "ビ"
+      },
+      "プ": {
+        "word": "プリン",
+        "gloss": "布丁",
+        "compare": "ブ"
+      },
+      "ペ": {
+        "word": "ペン",
+        "gloss": "笔",
+        "compare": "ベ"
+      },
+      "ポ": {
+        "word": "サンポ",
+        "gloss": "散步",
+        "compare": "ボ"
+      }
+    },
+    "example": "パ pa · ピ pi · プ pu · ペ pe · ポ po",
+    "exampleAudio": "パ、ピ、プ、ペ、ポ",
+    "tip": "先听清音，再比较右上角符号带来的变化。半浊音带小圆圈，分别和同一行的浊音比较。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "パ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "パ",
+          "ピ",
+          "プ",
+          "ペ",
+          "ポ"
+        ],
+        "answer": "パ"
+      },
+      "speak": {
+        "prompt": "依次读出 パ、プ",
+        "model": "パ、プ",
+        "criteria": "核对读音、顺序和拍数，留意半浊音。"
+      },
+      "read": {
+        "source": "ピ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pi",
+          "pu",
+          "pe",
+          "po",
+          "pa"
+        ],
+        "answer": "pi"
+      },
+      "write": {
+        "prompt": "用片假名输入 pa 对应的字形。",
+        "answers": [
+          "パ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ピ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "プ",
+          "ペ",
+          "ポ",
+          "パ",
+          "ピ"
+        ],
+        "answer": "ピ"
+      },
+      "speak": {
+        "prompt": "依次读出 ピ、プ",
+        "model": "ピ、プ",
+        "criteria": "核对读音、顺序和拍数，留意半浊音。"
+      },
+      "read": {
+        "source": "パ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pu",
+          "pe",
+          "po",
+          "pa",
+          "pi"
+        ],
+        "answer": "pa"
+      },
+      "write": {
+        "prompt": "用片假名输入 pu 对应的字形。",
+        "answers": [
+          "プ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-06",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · キャ キュ キョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "キャ",
+        "片假名 · kya"
+      ],
+      [
+        "キュ",
+        "片假名 · kyu"
+      ],
+      [
+        "キョ",
+        "片假名 · kyo"
+      ]
+    ],
+    "sounds": {
+      "キャ": {
+        "word": "キャク",
+        "gloss": "客人",
+        "compare": "キヤ"
+      },
+      "キュ": {
+        "word": "キュウ",
+        "gloss": "九",
+        "compare": "キユ"
+      },
+      "キョ": {
+        "word": "キョネン",
+        "gloss": "去年",
+        "compare": "キヨ"
+      }
+    },
+    "example": "キャ kya · キュ kyu · キョ kyo",
+    "exampleAudio": "キャ、キュ、キョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "キャ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "キャ",
+          "キュ",
+          "キョ"
+        ],
+        "answer": "キャ"
+      },
+      "speak": {
+        "prompt": "依次读出 キャ、キョ",
+        "model": "キャ、キョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "キュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "kyu",
+          "kyo",
+          "kya"
+        ],
+        "answer": "kyu"
+      },
+      "write": {
+        "prompt": "用片假名输入 kya 对应的字形。",
+        "answers": [
+          "キャ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "キュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "キョ",
+          "キャ",
+          "キュ"
+        ],
+        "answer": "キュ"
+      },
+      "speak": {
+        "prompt": "依次读出 キュ、キョ",
+        "model": "キュ、キョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "キャ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "kyo",
+          "kya",
+          "kyu"
+        ],
+        "answer": "kya"
+      },
+      "write": {
+        "prompt": "用片假名输入 kyo 对应的字形。",
+        "answers": [
+          "キョ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-07",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · ギャ ギュ ギョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ギャ",
+        "片假名 · gya"
+      ],
+      [
+        "ギュ",
+        "片假名 · gyu"
+      ],
+      [
+        "ギョ",
+        "片假名 · gyo"
+      ]
+    ],
+    "sounds": {
+      "ギャ": {
+        "word": "ギャク",
+        "gloss": "相反",
+        "compare": "キャ"
+      },
+      "ギュ": {
+        "word": "ギュウニク",
+        "gloss": "牛肉",
+        "compare": "キュ"
+      },
+      "ギョ": {
+        "word": "キンギョ",
+        "gloss": "金鱼",
+        "compare": "キョ"
+      }
+    },
+    "example": "ギャ gya · ギュ gyu · ギョ gyo",
+    "exampleAudio": "ギャ、ギュ、ギョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ギュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ギュ",
+          "ギョ",
+          "ギャ"
+        ],
+        "answer": "ギュ"
+      },
+      "speak": {
+        "prompt": "依次读出 ギュ、ギャ",
+        "model": "ギュ、ギャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ギョ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gyu",
+          "gyo",
+          "gya"
+        ],
+        "answer": "gyo"
+      },
+      "write": {
+        "prompt": "用片假名输入 gyu 对应的字形。",
+        "answers": [
+          "ギュ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ギョ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ギャ",
+          "ギュ",
+          "ギョ"
+        ],
+        "answer": "ギョ"
+      },
+      "speak": {
+        "prompt": "依次读出 ギョ、ギャ",
+        "model": "ギョ、ギャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ギュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "gyo",
+          "gya",
+          "gyu"
+        ],
+        "answer": "gyu"
+      },
+      "write": {
+        "prompt": "用片假名输入 gya 对应的字形。",
+        "answers": [
+          "ギャ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-08",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · シャ シュ ショ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "シャ",
+        "片假名 · sha"
+      ],
+      [
+        "シュ",
+        "片假名 · shu"
+      ],
+      [
+        "ショ",
+        "片假名 · sho"
+      ]
+    ],
+    "sounds": {
+      "シャ": {
+        "word": "シャシン",
+        "gloss": "照片",
+        "compare": "シヤ"
+      },
+      "シュ": {
+        "word": "シュミ",
+        "gloss": "爱好",
+        "compare": "シユ"
+      },
+      "ショ": {
+        "word": "トショカン",
+        "gloss": "图书馆",
+        "compare": "シヨ"
+      }
+    },
+    "example": "シャ sha · シュ shu · ショ sho",
+    "exampleAudio": "シャ、シュ、ショ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ショ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ショ",
+          "シャ",
+          "シュ"
+        ],
+        "answer": "ショ"
+      },
+      "speak": {
+        "prompt": "依次读出 ショ、シュ",
+        "model": "ショ、シュ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "シャ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "shu",
+          "sho",
+          "sha"
+        ],
+        "answer": "sha"
+      },
+      "write": {
+        "prompt": "用片假名输入 sho 对应的字形。",
+        "answers": [
+          "ショ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "シャ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "シュ",
+          "ショ",
+          "シャ"
+        ],
+        "answer": "シャ"
+      },
+      "speak": {
+        "prompt": "依次读出 シャ、シュ",
+        "model": "シャ、シュ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ショ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "sho",
+          "sha",
+          "shu"
+        ],
+        "answer": "sho"
+      },
+      "write": {
+        "prompt": "用片假名输入 shu 对应的字形。",
+        "answers": [
+          "シュ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-09",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · ジャ ジュ ジョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ジャ",
+        "片假名 · ja"
+      ],
+      [
+        "ジュ",
+        "片假名 · ju"
+      ],
+      [
+        "ジョ",
+        "片假名 · jo"
+      ]
+    ],
+    "sounds": {
+      "ジャ": {
+        "word": "ジャマ",
+        "gloss": "妨碍",
+        "compare": "シャ"
+      },
+      "ジュ": {
+        "word": "ジュギョウ",
+        "gloss": "课",
+        "compare": "シュ"
+      },
+      "ジョ": {
+        "word": "ジョセイ",
+        "gloss": "女性",
+        "compare": "ショ"
+      }
+    },
+    "example": "ジャ ja · ジュ ju · ジョ jo",
+    "exampleAudio": "ジャ、ジュ、ジョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ジャ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ジャ",
+          "ジュ",
+          "ジョ"
+        ],
+        "answer": "ジャ"
+      },
+      "speak": {
+        "prompt": "依次读出 ジャ、ジョ",
+        "model": "ジャ、ジョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ジュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ju",
+          "jo",
+          "ja"
+        ],
+        "answer": "ju"
+      },
+      "write": {
+        "prompt": "用片假名输入 ja 对应的字形。",
+        "answers": [
+          "ジャ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ジュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ジョ",
+          "ジャ",
+          "ジュ"
+        ],
+        "answer": "ジュ"
+      },
+      "speak": {
+        "prompt": "依次读出 ジュ、ジョ",
+        "model": "ジュ、ジョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ジャ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "jo",
+          "ja",
+          "ju"
+        ],
+        "answer": "ja"
+      },
+      "write": {
+        "prompt": "用片假名输入 jo 对应的字形。",
+        "answers": [
+          "ジョ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-10",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · チャ チュ チョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "チャ",
+        "片假名 · cha"
+      ],
+      [
+        "チュ",
+        "片假名 · chu"
+      ],
+      [
+        "チョ",
+        "片假名 · cho"
+      ]
+    ],
+    "sounds": {
+      "チャ": {
+        "word": "オチャ",
+        "gloss": "茶",
+        "compare": "チヤ"
+      },
+      "チュ": {
+        "word": "チュウイ",
+        "gloss": "注意",
+        "compare": "チユ"
+      },
+      "チョ": {
+        "word": "チョキ",
+        "gloss": "剪刀手",
+        "compare": "チヨ"
+      }
+    },
+    "example": "チャ cha · チュ chu · チョ cho",
+    "exampleAudio": "チャ、チュ、チョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "チュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "チュ",
+          "チョ",
+          "チャ"
+        ],
+        "answer": "チュ"
+      },
+      "speak": {
+        "prompt": "依次读出 チュ、チャ",
+        "model": "チュ、チャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "チョ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "chu",
+          "cho",
+          "cha"
+        ],
+        "answer": "cho"
+      },
+      "write": {
+        "prompt": "用片假名输入 chu 对应的字形。",
+        "answers": [
+          "チュ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "チョ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "チャ",
+          "チュ",
+          "チョ"
+        ],
+        "answer": "チョ"
+      },
+      "speak": {
+        "prompt": "依次读出 チョ、チャ",
+        "model": "チョ、チャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "チュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "cho",
+          "cha",
+          "chu"
+        ],
+        "answer": "chu"
+      },
+      "write": {
+        "prompt": "用片假名输入 cha 对应的字形。",
+        "answers": [
+          "チャ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-11",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · ニャ ニュ ニョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ニャ",
+        "片假名 · nya"
+      ],
+      [
+        "ニュ",
+        "片假名 · nyu"
+      ],
+      [
+        "ニョ",
+        "片假名 · nyo"
+      ]
+    ],
+    "sounds": {
+      "ニャ": {
+        "word": "ニャン",
+        "gloss": "喵",
+        "compare": "ニヤ"
+      },
+      "ニュ": {
+        "word": "ニュウガク",
+        "gloss": "入学",
+        "compare": "ニユ"
+      },
+      "ニョ": {
+        "word": "ニョキニョキ",
+        "gloss": "接连冒出",
+        "compare": "ニヨ"
+      }
+    },
+    "example": "ニャ nya · ニュ nyu · ニョ nyo",
+    "exampleAudio": "ニャ、ニュ、ニョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ニョ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ニョ",
+          "ニャ",
+          "ニュ"
+        ],
+        "answer": "ニョ"
+      },
+      "speak": {
+        "prompt": "依次读出 ニョ、ニュ",
+        "model": "ニョ、ニュ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ニャ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "nyu",
+          "nyo",
+          "nya"
+        ],
+        "answer": "nya"
+      },
+      "write": {
+        "prompt": "用片假名输入 nyo 对应的字形。",
+        "answers": [
+          "ニョ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ニャ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ニュ",
+          "ニョ",
+          "ニャ"
+        ],
+        "answer": "ニャ"
+      },
+      "speak": {
+        "prompt": "依次读出 ニャ、ニュ",
+        "model": "ニャ、ニュ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ニョ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "nyo",
+          "nya",
+          "nyu"
+        ],
+        "answer": "nyo"
+      },
+      "write": {
+        "prompt": "用片假名输入 nyu 对应的字形。",
+        "answers": [
+          "ニュ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-12",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · ヒャ ヒュ ヒョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ヒャ",
+        "片假名 · hya"
+      ],
+      [
+        "ヒュ",
+        "片假名 · hyu"
+      ],
+      [
+        "ヒョ",
+        "片假名 · hyo"
+      ]
+    ],
+    "sounds": {
+      "ヒャ": {
+        "word": "ヒャク",
+        "gloss": "一百",
+        "compare": "ヒヤ"
+      },
+      "ヒュ": {
+        "word": "ヒュウヒュウ",
+        "gloss": "风呼呼吹",
+        "compare": "ヒユ"
+      },
+      "ヒョ": {
+        "word": "ヒョウ",
+        "gloss": "豹",
+        "compare": "ヒヨ"
+      }
+    },
+    "example": "ヒャ hya · ヒュ hyu · ヒョ hyo",
+    "exampleAudio": "ヒャ、ヒュ、ヒョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ヒャ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ヒャ",
+          "ヒュ",
+          "ヒョ"
+        ],
+        "answer": "ヒャ"
+      },
+      "speak": {
+        "prompt": "依次读出 ヒャ、ヒョ",
+        "model": "ヒャ、ヒョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ヒュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "hyu",
+          "hyo",
+          "hya"
+        ],
+        "answer": "hyu"
+      },
+      "write": {
+        "prompt": "用片假名输入 hya 对应的字形。",
+        "answers": [
+          "ヒャ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ヒュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ヒョ",
+          "ヒャ",
+          "ヒュ"
+        ],
+        "answer": "ヒュ"
+      },
+      "speak": {
+        "prompt": "依次读出 ヒュ、ヒョ",
+        "model": "ヒュ、ヒョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ヒャ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "hyo",
+          "hya",
+          "hyu"
+        ],
+        "answer": "hya"
+      },
+      "write": {
+        "prompt": "用片假名输入 hyo 对应的字形。",
+        "answers": [
+          "ヒョ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-13",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · ビャ ビュ ビョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ビャ",
+        "片假名 · bya"
+      ],
+      [
+        "ビュ",
+        "片假名 · byu"
+      ],
+      [
+        "ビョ",
+        "片假名 · byo"
+      ]
+    ],
+    "sounds": {
+      "ビャ": {
+        "word": "サンビャク",
+        "gloss": "三百",
+        "compare": "ヒャ"
+      },
+      "ビュ": {
+        "word": "ビュウビュウ",
+        "gloss": "大风呼啸",
+        "compare": "ヒュ"
+      },
+      "ビョ": {
+        "word": "ビョウイン",
+        "gloss": "医院",
+        "compare": "ヒョ"
+      }
+    },
+    "example": "ビャ bya · ビュ byu · ビョ byo",
+    "exampleAudio": "ビャ、ビュ、ビョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ビュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ビュ",
+          "ビョ",
+          "ビャ"
+        ],
+        "answer": "ビュ"
+      },
+      "speak": {
+        "prompt": "依次读出 ビュ、ビャ",
+        "model": "ビュ、ビャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ビョ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "byu",
+          "byo",
+          "bya"
+        ],
+        "answer": "byo"
+      },
+      "write": {
+        "prompt": "用片假名输入 byu 对应的字形。",
+        "answers": [
+          "ビュ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ビョ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ビャ",
+          "ビュ",
+          "ビョ"
+        ],
+        "answer": "ビョ"
+      },
+      "speak": {
+        "prompt": "依次读出 ビョ、ビャ",
+        "model": "ビョ、ビャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ビュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "byo",
+          "bya",
+          "byu"
+        ],
+        "answer": "byu"
+      },
+      "write": {
+        "prompt": "用片假名输入 bya 对应的字形。",
+        "answers": [
+          "ビャ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-14",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · ピャ ピュ ピョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ピャ",
+        "片假名 · pya"
+      ],
+      [
+        "ピュ",
+        "片假名 · pyu"
+      ],
+      [
+        "ピョ",
+        "片假名 · pyo"
+      ]
+    ],
+    "sounds": {
+      "ピャ": {
+        "word": "ロッピャク",
+        "gloss": "六百",
+        "compare": "ビャ"
+      },
+      "ピュ": {
+        "word": "ピュウ",
+        "gloss": "窜过的声音",
+        "compare": "ビュ"
+      },
+      "ピョ": {
+        "word": "ピョン",
+        "gloss": "轻快一跳",
+        "compare": "ビョ"
+      }
+    },
+    "example": "ピャ pya · ピュ pyu · ピョ pyo",
+    "exampleAudio": "ピャ、ピュ、ピョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ピョ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ピョ",
+          "ピャ",
+          "ピュ"
+        ],
+        "answer": "ピョ"
+      },
+      "speak": {
+        "prompt": "依次读出 ピョ、ピュ",
+        "model": "ピョ、ピュ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ピャ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pyu",
+          "pyo",
+          "pya"
+        ],
+        "answer": "pya"
+      },
+      "write": {
+        "prompt": "用片假名输入 pyo 对应的字形。",
+        "answers": [
+          "ピョ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ピャ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ピュ",
+          "ピョ",
+          "ピャ"
+        ],
+        "answer": "ピャ"
+      },
+      "speak": {
+        "prompt": "依次读出 ピャ、ピュ",
+        "model": "ピャ、ピュ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ピョ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "pyo",
+          "pya",
+          "pyu"
+        ],
+        "answer": "pyo"
+      },
+      "write": {
+        "prompt": "用片假名输入 pyu 对应的字形。",
+        "answers": [
+          "ピュ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-15",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · ミャ ミュ ミョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ミャ",
+        "片假名 · mya"
+      ],
+      [
+        "ミュ",
+        "片假名 · myu"
+      ],
+      [
+        "ミョ",
+        "片假名 · myo"
+      ]
+    ],
+    "sounds": {
+      "ミャ": {
+        "word": "ミャク",
+        "gloss": "脉搏",
+        "compare": "ミヤ"
+      },
+      "ミュ": {
+        "word": "ミュウジック",
+        "gloss": "音乐",
+        "compare": "ミユ"
+      },
+      "ミョ": {
+        "word": "ミョウジ",
+        "gloss": "姓氏",
+        "compare": "ミヨ"
+      }
+    },
+    "example": "ミャ mya · ミュ myu · ミョ myo",
+    "exampleAudio": "ミャ、ミュ、ミョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ミャ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ミャ",
+          "ミュ",
+          "ミョ"
+        ],
+        "answer": "ミャ"
+      },
+      "speak": {
+        "prompt": "依次读出 ミャ、ミョ",
+        "model": "ミャ、ミョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ミュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "myu",
+          "myo",
+          "mya"
+        ],
+        "answer": "myu"
+      },
+      "write": {
+        "prompt": "用片假名输入 mya 对应的字形。",
+        "answers": [
+          "ミャ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ミュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ミョ",
+          "ミャ",
+          "ミュ"
+        ],
+        "answer": "ミュ"
+      },
+      "speak": {
+        "prompt": "依次读出 ミュ、ミョ",
+        "model": "ミュ、ミョ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "ミャ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "myo",
+          "mya",
+          "myu"
+        ],
+        "answer": "mya"
+      },
+      "write": {
+        "prompt": "用片假名输入 myo 对应的字形。",
+        "answers": [
+          "ミョ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-16",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名拗音 · リャ リュ リョ",
+    "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "リャ",
+        "片假名 · rya"
+      ],
+      [
+        "リュ",
+        "片假名 · ryu"
+      ],
+      [
+        "リョ",
+        "片假名 · ryo"
+      ]
+    ],
+    "sounds": {
+      "リャ": {
+        "word": "リャク",
+        "gloss": "缩略",
+        "compare": "リヤ"
+      },
+      "リュ": {
+        "word": "リュウ",
+        "gloss": "龙",
+        "compare": "リユ"
+      },
+      "リョ": {
+        "word": "リョコウ",
+        "gloss": "旅行",
+        "compare": "リヨ"
+      }
+    },
+    "example": "リャ rya · リュ ryu · リョ ryo",
+    "exampleAudio": "リャ、リュ、リョ",
+    "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "リュ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "リュ",
+          "リョ",
+          "リャ"
+        ],
+        "answer": "リュ"
+      },
+      "speak": {
+        "prompt": "依次读出 リュ、リャ",
+        "model": "リュ、リャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "リョ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ryu",
+          "ryo",
+          "rya"
+        ],
+        "answer": "ryo"
+      },
+      "write": {
+        "prompt": "用片假名输入 ryu 对应的字形。",
+        "answers": [
+          "リュ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "リョ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "リャ",
+          "リュ",
+          "リョ"
+        ],
+        "answer": "リョ"
+      },
+      "speak": {
+        "prompt": "依次读出 リョ、リャ",
+        "model": "リョ、リャ",
+        "criteria": "核对读音、顺序和拍数，留意拗音。"
+      },
+      "read": {
+        "source": "リュ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ryo",
+          "rya",
+          "ryu"
+        ],
+        "answer": "ryu"
+      },
+      "write": {
+        "prompt": "用片假名输入 rya 对应的字形。",
+        "answers": [
+          "リャ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-17",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名促音 · キテ キッテ カッタ",
+    "goal": "听辨促音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "キテ",
+        "片假名 · kite"
+      ],
+      [
+        "キッテ",
+        "片假名 · kitte"
+      ],
+      [
+        "カッタ",
+        "片假名 · katta"
+      ]
+    ],
+    "sounds": {
+      "キテ": {
+        "word": "キテ",
+        "gloss": "来",
+        "compare": "キッテ"
+      },
+      "キッテ": {
+        "word": "キッテ",
+        "gloss": "邮票",
+        "compare": "キテ"
+      },
+      "カッタ": {
+        "word": "カッタ",
+        "gloss": "买了",
+        "compare": "カタ"
+      }
+    },
+    "example": "キテ kite · キッテ kitte · カッタ katta",
+    "exampleAudio": "キテ、キッテ、カッタ",
+    "tip": "小っ／ッ占一拍，停住后再发下一个辅音。输入时重复下一辅音。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "キテ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "カッタ",
+          "キテ",
+          "キッテ"
+        ],
+        "answer": "キテ"
+      },
+      "speak": {
+        "prompt": "依次读出 キテ、カッタ",
+        "model": "キテ、カッタ",
+        "criteria": "核对读音、顺序和拍数，留意促音。"
+      },
+      "read": {
+        "source": "キッテ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "kitte",
+          "katta",
+          "kite"
+        ],
+        "answer": "kitte"
+      },
+      "write": {
+        "prompt": "用片假名输入 kite 对应的字形。",
+        "answers": [
+          "キテ"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "キッテ",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "キッテ",
+          "カッタ",
+          "キテ"
+        ],
+        "answer": "キッテ"
+      },
+      "speak": {
+        "prompt": "依次读出 キッテ、カッタ",
+        "model": "キッテ、カッタ",
+        "criteria": "核对读音、顺序和拍数，留意促音。"
+      },
+      "read": {
+        "source": "キテ",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "katta",
+          "kite",
+          "kitte"
+        ],
+        "answer": "kite"
+      },
+      "write": {
+        "prompt": "用片假名输入 katta 对应的字形。",
+        "answers": [
+          "カッタ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-11-kata-18",
+    "lang": "ja",
+    "track": "kanaPlus",
+    "level": "零基础",
+    "license": "原创 · MIT",
+    "title": "片假名长音 · ビル ビール ケーキ",
+    "goal": "听辨长音，按拍朗读并独立输入片假名。",
+    "phrases": [
+      [
+        "ビル",
+        "片假名 · biru"
+      ],
+      [
+        "ビール",
+        "片假名 · bi-ru"
+      ],
+      [
+        "ケーキ",
+        "片假名 · ke-ki"
+      ]
+    ],
+    "sounds": {
+      "ビル": {
+        "word": "ビル",
+        "gloss": "大楼",
+        "compare": "ビール"
+      },
+      "ビール": {
+        "word": "ビール",
+        "gloss": "啤酒",
+        "compare": "ビル"
+      },
+      "ケーキ": {
+        "word": "ケーキ",
+        "gloss": "蛋糕",
+        "compare": "ケキ"
+      }
+    },
+    "example": "ビル biru · ビール bi-ru · ケーキ ke-ki",
+    "exampleAudio": "ビル、ビール、ケーキ",
+    "tip": "长音多占一拍。平假名留意元音，片假名用长音符号 ー，键入连字符。 例词按本组字形标音。",
+    "practice": {
+      "listen": {
+        "source": "ビル",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ビル",
+          "ビール",
+          "ケーキ"
+        ],
+        "answer": "ビル"
+      },
+      "speak": {
+        "prompt": "依次读出 ビル、ケーキ",
+        "model": "ビル、ケーキ",
+        "criteria": "核对读音、顺序和拍数，留意长音。"
+      },
+      "read": {
+        "source": "ビール",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "bi-ru",
+          "ke-ki",
+          "biru"
+        ],
+        "answer": "bi-ru"
+      },
+      "write": {
+        "prompt": "用片假名输入 biru 对应的字形。",
+        "answers": [
+          "ビル"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ビール",
+        "prompt": "听完后选出对应的片假名。",
+        "options": [
+          "ケーキ",
+          "ビル",
+          "ビール"
+        ],
+        "answer": "ビール"
+      },
+      "speak": {
+        "prompt": "依次读出 ビール、ケーキ",
+        "model": "ビール、ケーキ",
+        "criteria": "核对读音、顺序和拍数，留意长音。"
+      },
+      "read": {
+        "source": "ビル",
+        "prompt": "选择对应的日语键盘输入串。",
+        "options": [
+          "ke-ki",
+          "biru",
+          "bi-ru"
+        ],
+        "answer": "biru"
+      },
+      "write": {
+        "prompt": "用片假名输入 ke-ki 对应的字形。",
+        "answers": [
+          "ケーキ"
         ]
       }
     }
@@ -8608,6 +15815,2252 @@ const LESSONS = [
         "prompt": "「例外である」を示す本文の文末表現を書く。",
         "answers": [
           "この限りではない"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-31-weekend",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "聊周末去向",
+    "goal": "说清哪天去了哪里，追问朋友的经历。",
+    "phrases": [
+      [
+        "昨日",
+        "昨天 きのう"
+      ],
+      [
+        "公園",
+        "公园（こうえん）"
+      ]
+    ],
+    "example": "昨日、公園に行きました。 — 昨天我去了公园。",
+    "tip": "行きます 变成 行きました 表示去了。把地点换成图书馆，再加 か 提问。",
+    "practice": {
+      "listen": {
+        "source": "土曜日は海に、日曜日は公園に行きました。",
+        "prompt": "周六去了哪儿？",
+        "options": [
+          "海边",
+          "书店",
+          "公园"
+        ],
+        "answer": "海边"
+      },
+      "speak": {
+        "prompt": "向同学说你周日去了海边。",
+        "model": "日曜日に海に行きました。",
+        "criteria": "说出周日、海边和过去的动作。"
+      },
+      "read": {
+        "source": "土曜日は家にいました。日曜日は動物園に行きました。",
+        "prompt": "哪天去了动物园？",
+        "options": [
+          "两天都去",
+          "周六",
+          "周日"
+        ],
+        "answer": "周日"
+      },
+      "write": {
+        "prompt": "告诉朋友昨天去了图书馆。用 図書館 和礼貌过去式。",
+        "answers": [
+          "昨日図書館に行きました。",
+          "昨日、図書館に行きました。",
+          "昨日図書館へ行きました。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "動物園に行く予定でしたが、家にいました。",
+        "prompt": "最后在哪里？",
+        "options": [
+          "家里",
+          "学校",
+          "动物园"
+        ],
+        "answer": "家里"
+      },
+      "speak": {
+        "prompt": "问同伴昨天去没去动物园。",
+        "model": "昨日、動物園に行きましたか。",
+        "criteria": "问的是昨天是否去过，地点是动物园。"
+      },
+      "read": {
+        "source": "妹と市場に行きました。父は家にいました。",
+        "prompt": "谁一起去了市场？",
+        "options": [
+          "妹妹",
+          "爸爸",
+          "朋友"
+        ],
+        "answer": "妹妹"
+      },
+      "write": {
+        "prompt": "问朋友周六去了公园吗。用 公園 和礼貌疑问句。",
+        "answers": [
+          "土曜日に公園に行きましたか。",
+          "土曜日、公園に行きましたか。",
+          "土曜日は公園に行きましたか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-32-breakfast",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "聊早餐和习惯",
+    "goal": "分清平时吃什么和今天实际吃了什么。",
+    "phrases": [
+      [
+        "普段",
+        "平时（ふだん）"
+      ],
+      [
+        "パン",
+        "面包"
+      ]
+    ],
+    "example": "普段はパンを食べます。 — 我平时吃面包。",
+    "tip": "食べます 是习惯，食べました 是已吃，食べませんでした 是没吃。换食物各说一遍。",
+    "practice": {
+      "listen": {
+        "source": "普段は卵を食べますが、今朝はご飯を食べました。",
+        "prompt": "今天早上吃了什么？",
+        "options": [
+          "鸡蛋",
+          "面包",
+          "米饭"
+        ],
+        "answer": "米饭"
+      },
+      "speak": {
+        "prompt": "告诉室友今早吃了面包。",
+        "model": "今朝パンを食べました。",
+        "criteria": "有今早、面包和已完成的动作。"
+      },
+      "read": {
+        "source": "朝食の記録：月曜はご飯、火曜は卵、水曜はパン。",
+        "prompt": "周二早餐吃什么？",
+        "options": [
+          "鸡蛋",
+          "米饭",
+          "面包"
+        ],
+        "answer": "鸡蛋"
+      },
+      "write": {
+        "prompt": "给朋友写今早吃了鸡蛋。用 今朝 和 卵。",
+        "answers": [
+          "今朝卵を食べました。",
+          "今朝、卵を食べました。",
+          "今朝は卵を食べました。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "お茶を飲んで、果物を食べました。パンは食べませんでした。",
+        "prompt": "没吃什么？",
+        "options": [
+          "两样都没吃",
+          "面包",
+          "水果"
+        ],
+        "answer": "面包"
+      },
+      "speak": {
+        "prompt": "告诉朋友早上没吃鸡蛋。",
+        "model": "今朝は卵を食べませんでした。",
+        "criteria": "否定过去，说明食物和时间。"
+      },
+      "read": {
+        "source": "昨日は朝ご飯を食べませんでした。今日は八時にスープを飲みました。",
+        "prompt": "哪天没吃早餐？",
+        "options": [
+          "今天",
+          "昨天",
+          "两天"
+        ],
+        "answer": "昨天"
+      },
+      "write": {
+        "prompt": "给朋友写昨天没吃面包。用 昨日 和礼貌否定式。",
+        "answers": [
+          "昨日はパンを食べませんでした。",
+          "昨日パンを食べませんでした。",
+          "昨日、パンは食べませんでした。",
+          "昨日はパンは食べませんでした。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-33-photos",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "分享旅行照片",
+    "goal": "说出照片由谁拍、在哪里拍，征求分享许可。",
+    "phrases": [
+      [
+        "写真",
+        "照片（しゃしん）"
+      ],
+      [
+        "カメラ",
+        "相机"
+      ]
+    ],
+    "example": "京都でこの写真を撮りました。 — 这张照片是我在京都拍的。",
+    "tip": "撮る 的礼貌过去式是 撮りました。动作地点用 で，把京都换成东京再说。",
+    "practice": {
+      "listen": {
+        "source": "兄が写真を撮りました。私がカメラを貸しました。",
+        "prompt": "谁拍的照片？",
+        "options": [
+          "朋友",
+          "说话人",
+          "哥哥"
+        ],
+        "answer": "哥哥"
+      },
+      "speak": {
+        "prompt": "告诉朋友这张照片是昨天拍的，说清是你拍的。",
+        "model": "昨日、私がこの写真を撮りました。",
+        "criteria": "明确拍照人、这张照片和昨天。"
+      },
+      "read": {
+        "source": "湖のアルバム。五月は京都、六月は大阪、七月は東京。",
+        "prompt": "大阪照片是几月的？",
+        "options": [
+          "七月",
+          "六月",
+          "五月"
+        ],
+        "answer": "六月"
+      },
+      "write": {
+        "prompt": "告诉同伴你在大阪拍了这张照片。用 この 和 大阪。",
+        "answers": [
+          "大阪でこの写真を撮りました。",
+          "この写真を大阪で撮りました。",
+          "私は大阪でこの写真を撮りました。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "山の写真は送ってもいいですが、家族の写真は送らないでください。",
+        "prompt": "允许分享哪张？",
+        "options": [
+          "山景",
+          "全家福",
+          "两张都可以"
+        ],
+        "answer": "山景"
+      },
+      "speak": {
+        "prompt": "问朋友能否把这张照片发给姐姐。",
+        "model": "この写真を姉に送ってもいいですか。",
+        "criteria": "要征得同意，说明照片和接收人。"
+      },
+      "read": {
+        "source": "グループには海の写真だけ送ってください。他の写真は送らないでください。",
+        "prompt": "群里应发哪张？",
+        "options": [
+          "家庭照",
+          "山景",
+          "海边"
+        ],
+        "answer": "海边"
+      },
+      "write": {
+        "prompt": "问朋友能把这张照片发给妈妈吗。用 母 和许可句式。",
+        "answers": [
+          "母にこの写真を送ってもいいですか。",
+          "この写真を母に送ってもいいですか。",
+          "この写真を母に送っても良いですか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-34-film",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "聊观影感受",
+    "goal": "区别故事和音乐的评价，用过去式表达感受。",
+    "phrases": [
+      [
+        "映画",
+        "电影（えいが）"
+      ],
+      [
+        "面白い",
+        "有趣的（おもしろい）"
+      ]
+    ],
+    "example": "映画は面白かったです。 — 电影很有趣。",
+    "tip": "い 形容词去掉末尾 い 加 かったです 表过去。试把 長い 改成过去式。",
+    "practice": {
+      "listen": {
+        "source": "話は短かったですが、音楽はきれいでした。",
+        "prompt": "什么被称赞为优美？",
+        "options": [
+          "音乐",
+          "画面",
+          "故事"
+        ],
+        "answer": "音乐"
+      },
+      "speak": {
+        "prompt": "告诉朋友故事很有趣，但很长。",
+        "model": "話は面白かったですが、長かったです。",
+        "criteria": "同时表达有趣和长，指过去看的故事。"
+      },
+      "read": {
+        "source": "映画の会：一本目は面白かったです。二本目は怖かったです。",
+        "prompt": "哪部吓人？",
+        "options": [
+          "两部",
+          "第一部",
+          "第二部"
+        ],
+        "answer": "第二部"
+      },
+      "write": {
+        "prompt": "告诉同学电影很长，指刚看完的那部。用 映画 和 長い 的过去式。",
+        "answers": [
+          "映画は長かったです。",
+          "この映画は長かったです。",
+          "あの映画は長かったです。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "一本目はつまらなかったです。二本目のほうがずっとよかったです。",
+        "prompt": "更喜欢哪一部？",
+        "options": [
+          "一样喜欢",
+          "第一部",
+          "第二部"
+        ],
+        "answer": "第二部"
+      },
+      "speak": {
+        "prompt": "问朋友昨天看的电影有趣吗。",
+        "model": "昨日の映画は面白かったですか。",
+        "criteria": "口头提问，有昨天和有趣两个信息。"
+      },
+      "read": {
+        "source": "音楽は大好きでしたが、最後は悲しかったです。",
+        "prompt": "哪一部分让人难过？",
+        "options": [
+          "结尾",
+          "音乐",
+          "开头"
+        ],
+        "answer": "结尾"
+      },
+      "write": {
+        "prompt": "告诉朋友两部电影都很有趣。用 二本 和 面白い。",
+        "answers": [
+          "二本とも面白かったです。",
+          "映画は二本とも面白かったです。",
+          "二本の映画は両方とも面白かったです。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-35-class",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "复盘第一堂课",
+    "goal": "区分已经学过和还没学过的内容，描述上课体验。",
+    "phrases": [
+      [
+        "授業",
+        "课（じゅぎょう）"
+      ],
+      [
+        "難しい",
+        "难的（むずかしい）"
+      ]
+    ],
+    "example": "最初の授業は難しかったです。 — 第一堂课很难。",
+    "tip": "学びました 表示学了，まだ学んでいません 表示还没有学。试换成学新词和学语法。",
+    "practice": {
+      "listen": {
+        "source": "単語を五つ学んで、文を二つ書きました。",
+        "prompt": "写了几句话？",
+        "options": [
+          "两句",
+          "五句",
+          "七句"
+        ],
+        "answer": "两句"
+      },
+      "speak": {
+        "prompt": "告诉老师昨天学了三个新词。",
+        "model": "昨日、新しい単語を三つ学びました。",
+        "criteria": "提到昨天、三个和新词。"
+      },
+      "read": {
+        "source": "月曜は読む練習、火曜は書く練習、金曜は話す練習。",
+        "prompt": "哪天练写作？",
+        "options": [
+          "周一",
+          "周二",
+          "周五"
+        ],
+        "answer": "周二"
+      },
+      "write": {
+        "prompt": "给同学写昨天学了两个新词。用 単語 和 二つ。",
+        "answers": [
+          "昨日新しい単語を二つ学びました。",
+          "昨日、新しい単語を二つ学びました。",
+          "昨日は新しい単語を二つ学びました。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "読むのは簡単でした。書くのは難しかったので、もう一度練習しました。",
+        "prompt": "为什么又练了一遍？",
+        "options": [
+          "听不清",
+          "读很难",
+          "写很难"
+        ],
+        "answer": "写很难"
+      },
+      "speak": {
+        "prompt": "向同伴说明昨天的课并不难。",
+        "model": "昨日の授業は難しくなかったです。",
+        "criteria": "说明昨天的课，正确表达不难。"
+      },
+      "read": {
+        "source": "単語は学びましたが、文法はまだ学んでいません。",
+        "prompt": "哪项还没学？",
+        "options": [
+          "两项都没学",
+          "语法",
+          "单词"
+        ],
+        "answer": "语法"
+      },
+      "write": {
+        "prompt": "给朋友写今天的课很简单。用 今日 和 簡単，礼貌过去式。",
+        "answers": [
+          "今日の授業は簡単でした。",
+          "今日は授業が簡単でした。",
+          "今日の授業はかんたんでした。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-36-call",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "接电话时说明近况",
+    "goal": "听出对方在做什么，约定回电。",
+    "phrases": [
+      [
+        "折り返す",
+        "回电话（おりかえす）"
+      ],
+      [
+        "会議",
+        "会议（かいぎ）"
+      ]
+    ],
+    "example": "今、会議中です。 — 我正在开会。",
+    "tip": "名词加 中 表示正在进行，动作可用 ています。把开会换成吃饭。",
+    "practice": {
+      "listen": {
+        "source": "今は運転中です。昼ご飯の後で折り返します。",
+        "prompt": "何时回电？",
+        "options": [
+          "午饭后",
+          "午饭前",
+          "开车时"
+        ],
+        "answer": "午饭后"
+      },
+      "speak": {
+        "prompt": "告诉同事正在吃饭，稍后回电话。",
+        "model": "今、食事中です。後で折り返します。",
+        "criteria": "说出正在吃饭和稍后回电。"
+      },
+      "read": {
+        "source": "正午まで席にいます。二時から四時までは会議です。",
+        "prompt": "下午三点在做什么？",
+        "options": [
+          "开会",
+          "吃饭",
+          "在工位"
+        ],
+        "answer": "开会"
+      },
+      "write": {
+        "prompt": "告诉朋友你现在正在工作。用 今 和 仕事，礼貌体。",
+        "answers": [
+          "今仕事中です。",
+          "今、仕事中です。",
+          "今仕事をしています。",
+          "今、仕事をしています。",
+          "今は仕事中です。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "仕事は終わりましたが、今は電車の中です。メッセージをください。",
+        "prompt": "现在在哪里？",
+        "options": [
+          "家里",
+          "电车上",
+          "办公室"
+        ],
+        "answer": "电车上"
+      },
+      "speak": {
+        "prompt": "请同伴晚饭后给你回电话。",
+        "model": "晩ご飯の後で折り返してください。",
+        "criteria": "要求回电，约在晚饭后。"
+      },
+      "read": {
+        "source": "授業中は電話に出られません。授業の前に電話してください。正午なら大丈夫です。",
+        "prompt": "何时要求来电？",
+        "options": [
+          "课前",
+          "只限课后",
+          "上课时"
+        ],
+        "answer": "课前"
+      },
+      "write": {
+        "prompt": "给同事写你会在会议后回电。用 会議 和 折り返す。",
+        "answers": [
+          "会議の後で折り返します。",
+          "会議の後に折り返します。",
+          "会議が終わったら折り返します。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-37-cooking",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "厨房里分工",
+    "goal": "听懂正在做的步骤，告诉家人还要准备什么。",
+    "phrases": [
+      [
+        "切る",
+        "切（きる）"
+      ],
+      [
+        "洗う",
+        "洗 あらう"
+      ]
+    ],
+    "example": "お米を洗っています。 — 我在洗米。",
+    "tip": "洗う 变 洗っています，切る 变 切っています。换成切洋葱再开口。",
+    "practice": {
+      "listen": {
+        "source": "にんじんを切っています。トマトを洗ってくれますか。",
+        "prompt": "请你洗什么？",
+        "options": [
+          "米",
+          "胡萝卜",
+          "番茄"
+        ],
+        "answer": "番茄"
+      },
+      "speak": {
+        "prompt": "告诉家人正在切洋葱，请他们洗米。",
+        "model": "玉ねぎを切っています。お米を洗ってくれますか。",
+        "criteria": "自己的动作与对方的任务都清楚。"
+      },
+      "read": {
+        "source": "カイは米を洗う。エミは玉ねぎを切る。父はスープを作る。",
+        "prompt": "谁切洋葱？",
+        "options": [
+          "Emi（エミ）",
+          "凯（Kai）",
+          "爸爸"
+        ],
+        "answer": "Emi（エミ）"
+      },
+      "write": {
+        "prompt": "告诉室友自己正在切番茄。用 トマト 和进行表达。",
+        "answers": [
+          "トマトを切っています。",
+          "今トマトを切っています。",
+          "今、トマトを切っています。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "野菜は洗いました。今はスープを作っています。",
+        "prompt": "现在做什么？",
+        "options": [
+          "洗菜",
+          "切菜",
+          "做汤"
+        ],
+        "answer": "做汤"
+      },
+      "speak": {
+        "prompt": "告诉家人洗完米了，正在切菜。",
+        "model": "お米を洗いました。今は野菜を切っています。",
+        "criteria": "先完成和正在进行的动作有区别。"
+      },
+      "read": {
+        "source": "まずにんじんを洗います。切ってからスープを作ります。",
+        "prompt": "洗完胡萝卜后紧接着做什么？",
+        "options": [
+          "开始煮汤",
+          "切胡萝卜",
+          "洗米"
+        ],
+        "answer": "切胡萝卜"
+      },
+      "write": {
+        "prompt": "告诉室友已经洗了苹果。用 りんご 和礼貌过去式。",
+        "answers": [
+          "りんごを洗いました。",
+          "りんごは洗いました。",
+          "もうりんごを洗いました。",
+          "リンゴを洗いました。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-38-chores",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "合租家务",
+    "goal": "从轮值表读出谁负责哪一天，说明进度。",
+    "phrases": [
+      [
+        "掃除する",
+        "打扫（そうじする）"
+      ],
+      [
+        "台所",
+        "厨房 だいどころ"
+      ]
+    ],
+    "example": "台所を掃除しています。 — 我在打扫厨房。",
+    "tip": "掃除しています 与 掃除しました 分别表示正在做和做过了。换成自己的房间。",
+    "practice": {
+      "listen": {
+        "source": "お風呂場は掃除しました。今は廊下を掃除しています。",
+        "prompt": "现在打扫哪里？",
+        "options": [
+          "浴室",
+          "走廊",
+          "厨房"
+        ],
+        "answer": "走廊"
+      },
+      "speak": {
+        "prompt": "告诉室友你昨天打扫了厨房。",
+        "model": "昨日、台所を掃除しました。",
+        "criteria": "明确昨天、厨房和已完成。"
+      },
+      "read": {
+        "source": "台所当番は月曜がサム、火曜がキム、金曜がリーです。",
+        "prompt": "周二谁值日？",
+        "options": [
+          "Lee",
+          "Sam",
+          "Kim"
+        ],
+        "answer": "Kim"
+      },
+      "write": {
+        "prompt": "告诉室友你正在打扫自己的房间。用 自分の部屋 和礼貌体。",
+        "answers": [
+          "自分の部屋を掃除しています。",
+          "今自分の部屋を掃除しています。",
+          "今、自分の部屋を掃除しています。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "今日は私が掃除する番です。あなたは明日です。",
+        "prompt": "听话人哪天打扫？",
+        "options": [
+          "明天",
+          "今天",
+          "昨天"
+        ],
+        "answer": "明天"
+      },
+      "speak": {
+        "prompt": "向室友确认今天是否轮到你自己打扫。",
+        "model": "今日は私が掃除する番ですか。",
+        "criteria": "确认今天和自己是否轮值。"
+      },
+      "read": {
+        "source": "廊下は終わりました。台所はこれからです。お風呂場は明日にしましょう。",
+        "prompt": "哪里已打扫完？",
+        "options": [
+          "浴室",
+          "走廊",
+          "厨房"
+        ],
+        "answer": "走廊"
+      },
+      "write": {
+        "prompt": "告诉室友你们昨天打扫了走廊。用 私たち 和 廊下。",
+        "answers": [
+          "私たちは昨日廊下を掃除しました。",
+          "昨日私たちは廊下を掃除しました。",
+          "昨日、私たちは廊下を掃除しました。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-39-pickup",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "接人时辨认衣着",
+    "goal": "通过衣服特征找到人，并核实身份。",
+    "phrases": [
+      [
+        "着る",
+        "穿上衣（きる）"
+      ],
+      [
+        "ジャケット",
+        "夹克"
+      ]
+    ],
+    "example": "青いジャケットを着ています。 — 我穿着蓝夹克。",
+    "tip": "上衣用 着ています，鞋用 履いています。把蓝夹克换成黑鞋再描述。",
+    "practice": {
+      "listen": {
+        "source": "妹は赤いジャケットを着て、黒いかばんを持っています。",
+        "prompt": "夹克什么颜色？",
+        "options": [
+          "红色",
+          "蓝色",
+          "黑色"
+        ],
+        "answer": "红色"
+      },
+      "speak": {
+        "prompt": "告诉接站的人你穿白衬衫。",
+        "model": "白いシャツを着ています。",
+        "criteria": "明确自己、白色与衬衫。"
+      },
+      "read": {
+        "source": "ベンは緑のシャツです。弟は青いシャツです。",
+        "prompt": "Ben 穿什么颜色？",
+        "options": [
+          "蓝色",
+          "红色",
+          "绿色"
+        ],
+        "answer": "绿色"
+      },
+      "write": {
+        "prompt": "告诉朋友你穿着黑夹克。用 黒い 和 着る。",
+        "answers": [
+          "黒いジャケットを着ています。",
+          "私は黒いジャケットを着ています。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "青い靴を履いている人は父です。私は白い靴を履いています。",
+        "prompt": "谁穿蓝鞋？",
+        "options": [
+          "两人都穿",
+          "爸爸",
+          "说话人"
+        ],
+        "answer": "爸爸"
+      },
+      "speak": {
+        "prompt": "问同伴穿红夹克的人是不是他哥哥。",
+        "model": "赤いジャケットを着ている人はお兄さんですか。",
+        "criteria": "用颜色和衣物指人，询问关系。"
+      },
+      "read": {
+        "source": "ミアは赤い靴と白いかばん、エバは黒い靴と赤いかばんです。",
+        "prompt": "谁拿着红色的包？",
+        "options": [
+          "Mia",
+          "Eva",
+          "两人"
+        ],
+        "answer": "Eva"
+      },
+      "write": {
+        "prompt": "告诉朋友你妹妹穿着黑鞋。用 妹 和 履く。",
+        "answers": [
+          "妹は黒い靴を履いています。",
+          "妹が黒い靴を履いています。",
+          "妹は黒い靴をはいています。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-40-queue",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "排队和等位",
+    "goal": "问清还要等多久，转告同伴队伍进度。",
+    "phrases": [
+      [
+        "列",
+        "队伍（れつ）"
+      ],
+      [
+        "待つ",
+        "等待（まつ）"
+      ]
+    ],
+    "example": "列に並んでいます。 — 我们在排队。",
+    "tip": "あと何人 问还剩几人，あと何分 问还剩几分钟。试着用具体数字回答。",
+    "practice": {
+      "listen": {
+        "source": "前に三人います。待ち時間は十分です。",
+        "prompt": "还需等几分钟？",
+        "options": [
+          "三分钟",
+          "十分钟",
+          "十三分钟"
+        ],
+        "answer": "十分钟"
+      },
+      "speak": {
+        "prompt": "向店员询问还要等几分钟。",
+        "model": "あと何分待ちますか。",
+        "criteria": "明确要问剩余分钟数。"
+      },
+      "read": {
+        "source": "八番はご案内中、次は九番です。十番はお待ちください。",
+        "prompt": "下一个号码是几号？",
+        "options": [
+          "十号",
+          "八号",
+          "九号"
+        ],
+        "answer": "九号"
+      },
+      "write": {
+        "prompt": "告诉朋友我们还要等五分钟。用 あと 和 五分。",
+        "answers": [
+          "あと五分待ちます。",
+          "あと五分待つ必要があります。",
+          "あと五分待たないといけません。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "外の列は長いです。中で待っているのは二人だけです。",
+        "prompt": "里面有几人在等？",
+        "options": [
+          "两人",
+          "没有人",
+          "三人"
+        ],
+        "answer": "两人"
+      },
+      "speak": {
+        "prompt": "告诉同伴你在外面排队。",
+        "model": "外で列に並んでいます。",
+        "criteria": "正在排队且位置在室外。"
+      },
+      "read": {
+        "source": "Ａ列は六人、Ｂ列は四人、Ｃ列は受付終了です。",
+        "prompt": "开放队伍中哪队短？",
+        "options": [
+          "B",
+          "A",
+          "C"
+        ],
+        "answer": "B"
+      },
+      "write": {
+        "prompt": "问朋友前面还有几个人。用 前 和 何人，礼貌问句。",
+        "answers": [
+          "前に何人いますか。",
+          "前にあと何人いますか。",
+          "私たちの前に何人いますか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-41-routes",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "比较出行路线",
+    "goal": "比较时间与费用，说明选择依据。",
+    "phrases": [
+      [
+        "速い",
+        "快（はやい）"
+      ],
+      [
+        "安い",
+        "便宜 やすい"
+      ]
+    ],
+    "example": "電車はバスより速いです。 — 电车比公交车快。",
+    "tip": "「甲は乙より速い」表示甲更快。把 速い 换成 安い，注意参照对象。",
+    "practice": {
+      "listen": {
+        "source": "バスは安いですが、電車のほうが十分早く着きます。",
+        "prompt": "想省时间选什么？",
+        "options": [
+          "电车",
+          "用时一样",
+          "公交车"
+        ],
+        "answer": "电车"
+      },
+      "speak": {
+        "prompt": "告诉朋友公交车比电车便宜。",
+        "model": "バスは電車より安いです。",
+        "criteria": "比较两种车，便宜的一方是公交车。"
+      },
+      "read": {
+        "source": "町までバスで三十五分、電車で二十分、タクシーで二十五分。",
+        "prompt": "哪种最快？",
+        "options": [
+          "出租车",
+          "公交车",
+          "电车"
+        ],
+        "answer": "电车"
+      },
+      "write": {
+        "prompt": "告诉朋友出租车比公交车快。用 タクシー 和 より。",
+        "answers": [
+          "タクシーはバスより速いです。",
+          "バスよりタクシーのほうが速いです。",
+          "タクシーのほうがバスより速いです。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "歩くと二十分、自転車なら十分です。",
+        "prompt": "骑车要多久？",
+        "options": [
+          "二十分钟",
+          "三十分钟",
+          "十分钟"
+        ],
+        "answer": "十分钟"
+      },
+      "speak": {
+        "prompt": "向朋友确认骑车是否比走路快。",
+        "model": "歩くより自転車のほうが速いですか。",
+        "criteria": "问句比较骑车和步行的速度。"
+      },
+      "read": {
+        "source": "電車は五百円、バスは三百円、レンタサイクルは二百円です。",
+        "prompt": "哪种最省钱？",
+        "options": [
+          "公交车",
+          "租自行车",
+          "电车"
+        ],
+        "answer": "租自行车"
+      },
+      "write": {
+        "prompt": "告诉朋友电车比出租车便宜。用 電車 和 より。",
+        "answers": [
+          "電車はタクシーより安いです。",
+          "タクシーより電車のほうが安いです。",
+          "電車のほうがタクシーより安いです。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-42-rooms",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "挑选合租房间",
+    "goal": "比较房间大小、采光与安静程度。",
+    "phrases": [
+      [
+        "静か",
+        "安静（しずか）"
+      ],
+      [
+        "明るい",
+        "明亮（あかるい）"
+      ]
+    ],
+    "example": "この部屋のほうが明るいです。 — 这间更明亮。",
+    "tip": "明るい 是 い 形容词，静か 修饰名词时加 な。说出明亮的房间和安静的房间。",
+    "practice": {
+      "listen": {
+        "source": "手前の部屋は広いですが、奥の部屋のほうが静かです。",
+        "prompt": "想避开噪音选哪间？",
+        "options": [
+          "前面那间",
+          "里面那间",
+          "两间一样"
+        ],
+        "answer": "里面那间"
+      },
+      "speak": {
+        "prompt": "向房东提出想看一间安静的房间。",
+        "model": "静かな部屋を見たいです。",
+        "criteria": "提出看房请求，强调安静。"
+      },
+      "read": {
+        "source": "Ａ室は広くて暗いです。Ｂ室は狭くて日当たりがいいです。Ｃ室は狭くて暗いです。",
+        "prompt": "哪间日照好？",
+        "options": [
+          "B",
+          "C",
+          "A"
+        ],
+        "answer": "B"
+      },
+      "write": {
+        "prompt": "告诉室友这间房更安静。用 この部屋 和 ほう。",
+        "answers": [
+          "この部屋のほうが静かです。",
+          "この部屋の方が静かです。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "上の部屋は明るいですが、押し入れがありません。",
+        "prompt": "楼上的房间缺什么？",
+        "options": [
+          "壁橱",
+          "采光",
+          "窗户"
+        ],
+        "answer": "壁橱"
+      },
+      "speak": {
+        "prompt": "问房东有没有更大的房间。",
+        "model": "もっと広い部屋はありますか。",
+        "criteria": "询问可用房间，要求更大。"
+      },
+      "read": {
+        "source": "東の部屋は机付き、西の部屋はベッドのみ、北の部屋は家具なし。",
+        "prompt": "哪间有书桌？",
+        "options": [
+          "北边",
+          "西边",
+          "东边"
+        ],
+        "answer": "东边"
+      },
+      "write": {
+        "prompt": "给房东留言，想看明亮的房间。用 明るい 和 見たい。",
+        "answers": [
+          "明るい部屋を見たいです。",
+          "明るい部屋が見たいです。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-43-size",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "试穿后换尺码",
+    "goal": "表达太紧、太长并要求换另一件。",
+    "phrases": [
+      [
+        "小さすぎる",
+        "太小（ちいさすぎる）"
+      ],
+      [
+        "試着する",
+        "试穿（しちゃくする）"
+      ]
+    ],
+    "example": "このシャツは小さすぎます。 — 这件衬衫太小。",
+    "tip": "小さい 去掉 い 接 すぎます 表示太小。把它换成 大きい，再提出试穿请求。",
+    "practice": {
+      "listen": {
+        "source": "ジャケットはちょうどいいですが、シャツは大きすぎます。",
+        "prompt": "什么太大了？",
+        "options": [
+          "夹克",
+          "衬衫",
+          "两件都大"
+        ],
+        "answer": "衬衫"
+      },
+      "speak": {
+        "prompt": "问能否试穿小一点的衬衫。",
+        "model": "もっと小さいシャツを試着してもいいですか。",
+        "criteria": "请求试穿，指定小一点的衬衫。"
+      },
+      "read": {
+        "source": "青いコートは袖が短すぎます。黒は重すぎます。灰色はぴったりです。",
+        "prompt": "哪个颜色合适？",
+        "options": [
+          "蓝色",
+          "灰色",
+          "黑色"
+        ],
+        "answer": "灰色"
+      },
+      "write": {
+        "prompt": "告诉店员这件夹克太大。用 この 和 すぎます。",
+        "answers": [
+          "このジャケットは大きすぎます。",
+          "このジャケットが大きすぎます。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "靴がきつすぎます。もっと大きいサイズはありますか。",
+        "prompt": "顾客想怎么换？",
+        "options": [
+          "换小",
+          "换大",
+          "只换颜色"
+        ],
+        "answer": "换大"
+      },
+      "speak": {
+        "prompt": "告诉店员裤子太长，想看短一点的。",
+        "model": "このズボンは長すぎます。もっと短いのはありますか。",
+        "criteria": "先说明裤长问题，再要短一点的。"
+      },
+      "read": {
+        "source": "Ｓは売り切れです。ＭとＬは在庫があります。",
+        "prompt": "哪个尺码没有了？",
+        "options": [
+          "M",
+          "S",
+          "L"
+        ],
+        "answer": "S"
+      },
+      "write": {
+        "prompt": "问店员可以试穿这件外套吗。用 この 和 試着。",
+        "answers": [
+          "このコートを試着してもいいですか。",
+          "このコートは試着してもいいですか。",
+          "このコートを試着しても良いですか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-44-menu",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "比较午餐套餐",
+    "goal": "看懂套餐内容和另付费用，向朋友推荐。",
+    "phrases": [
+      [
+        "定食",
+        "套餐（ていしょく）"
+      ],
+      [
+        "サラダ",
+        "沙拉"
+      ]
+    ],
+    "example": "この定食にはスープが付きます。 — 这个套餐含汤。",
+    "tip": "付きます 表示附带，別料金です 表示另收费。问套餐是否附沙拉时在句尾加 か。",
+    "practice": {
+      "listen": {
+        "source": "ランチにはお茶が付きます。コーヒーは別料金です。",
+        "prompt": "哪种饮料要另付钱？",
+        "options": [
+          "两种都要",
+          "咖啡",
+          "茶"
+        ],
+        "answer": "咖啡"
+      },
+      "speak": {
+        "prompt": "向服务员问午餐是否包含汤。",
+        "model": "ランチにスープは付きますか。",
+        "criteria": "问的是午餐价格是否包括汤。"
+      },
+      "read": {
+        "source": "Ａはご飯とスープ、Ｂはご飯とサラダ、Ｃは麺とお茶です。",
+        "prompt": "想吃米饭和沙拉选哪份？",
+        "options": [
+          "A",
+          "C",
+          "B"
+        ],
+        "answer": "B"
+      },
+      "write": {
+        "prompt": "问店员这个套餐包含沙拉吗。用 この定食 和 付きます。",
+        "answers": [
+          "この定食にサラダは付きますか。",
+          "この定食にはサラダが付きますか。",
+          "この定食にサラダが付きますか。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "魚の定食のほうが安いです。鶏肉の定食にはデザートが付きます。",
+        "prompt": "哪份带甜点？",
+        "options": [
+          "两份都有",
+          "鸡肉套餐",
+          "鱼套餐"
+        ],
+        "answer": "鸡肉套餐"
+      },
+      "speak": {
+        "prompt": "告诉朋友鱼套餐更便宜，但不带甜点。",
+        "model": "魚の定食のほうが安いですが、デザートは付きません。",
+        "criteria": "比较价格并说明没有甜点。"
+      },
+      "read": {
+        "source": "お子様ランチにはジュースが付きます。大人のランチは飲み物が別料金です。",
+        "prompt": "哪份饮料需另付？",
+        "options": [
+          "成人餐",
+          "都要付",
+          "儿童餐"
+        ],
+        "answer": "成人餐"
+      },
+      "write": {
+        "prompt": "告诉朋友午餐含咖啡。用 ランチ 和「附带」的礼貌说法。",
+        "answers": [
+          "ランチにはコーヒーが付きます。",
+          "ランチにコーヒーが付きます。",
+          "ランチにはコーヒーがつきます。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-45-studyspot",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "挑自习地点",
+    "goal": "对比拥挤程度和设施，说明偏好。",
+    "phrases": [
+      [
+        "混んでいる",
+        "拥挤（こんでいる）"
+      ],
+      [
+        "図書館",
+        "图书馆（としょかん）"
+      ]
+    ],
+    "example": "図書館のほうが空いています。 — 图书馆人比较少。",
+    "tip": "空いています 在这里表示人少，混んでいます 表示拥挤。把地点换成车站并说明现在的情况。",
+    "practice": {
+      "listen": {
+        "source": "カフェは満席です。図書館には空いている席があります。",
+        "prompt": "哪里还有座位？",
+        "options": [
+          "两处都没有",
+          "图书馆",
+          "咖啡馆"
+        ],
+        "answer": "图书馆"
+      },
+      "speak": {
+        "prompt": "问朋友图书馆现在挤不挤。",
+        "model": "図書館は今混んでいますか。",
+        "criteria": "问当前状态，地点清楚。"
+      },
+      "read": {
+        "source": "自習室Ａにはコンセントがあります。Ｂにはプリンターがあります。Ｃは閉まっています。",
+        "prompt": "要给电脑充电去哪间？",
+        "options": [
+          "C",
+          "A",
+          "B"
+        ],
+        "answer": "A"
+      },
+      "write": {
+        "prompt": "告诉同伴咖啡馆更挤。用 カフェ 和 ほう。",
+        "answers": [
+          "カフェのほうが混んでいます。",
+          "カフェの方が混んでいます。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "一階はうるさいです。三階で勉強しましょう。",
+        "prompt": "建议去哪层学习？",
+        "options": [
+          "一楼",
+          "三楼",
+          "二楼"
+        ],
+        "answer": "三楼"
+      },
+      "speak": {
+        "prompt": "说自己更喜欢安静的图书馆。",
+        "model": "静かなので図書館のほうが好きです。",
+        "criteria": "表达偏好和理由。"
+      },
+      "read": {
+        "source": "二階は私語禁止です。グループ学習は一階でお願いします。",
+        "prompt": "小组讨论去哪层？",
+        "options": [
+          "二楼",
+          "两层都行",
+          "一楼"
+        ],
+        "answer": "一楼"
+      },
+      "write": {
+        "prompt": "问同伴车站现在挤不挤。用 駅 和 今。",
+        "answers": [
+          "駅は今混んでいますか。",
+          "今駅は混んでいますか。",
+          "今、駅は混んでいますか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-46-hobby",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "交流兴趣和频率",
+    "goal": "说出一周做几次，分清习惯和临时计划。",
+    "phrases": [
+      [
+        "週に二回",
+        "每周两次（しゅうににかい）"
+      ],
+      [
+        "泳ぐ",
+        "游泳（およぐ）"
+      ]
+    ],
+    "example": "週に二回泳ぎます。 — 我每周游两次泳。",
+    "tip": "週に 后加次数。三回 读 さんかい，何回 读 なんかい。用自己的爱好回答。",
+    "practice": {
+      "listen": {
+        "source": "月曜日と金曜日に泳ぎます。日曜日は走ります。",
+        "prompt": "哪天跑步？",
+        "options": [
+          "周五",
+          "周日",
+          "周一"
+        ],
+        "answer": "周日"
+      },
+      "speak": {
+        "prompt": "告诉同伴你每周游泳三次。",
+        "model": "週に三回泳ぎます。",
+        "criteria": "说出游泳、每周和三次。"
+      },
+      "read": {
+        "source": "音楽部の練習は毎週火曜と木曜。週末は休みです。",
+        "prompt": "每周练几次？",
+        "options": [
+          "三次",
+          "两次",
+          "一次"
+        ],
+        "answer": "两次"
+      },
+      "write": {
+        "prompt": "给同学写你每周跑两次。用 週 和 走る，数字用汉字。",
+        "answers": [
+          "週に二回走ります。",
+          "一週間に二回走ります。",
+          "私は週に二回走ります。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "前は毎日やっていました。今は土曜日だけです。",
+        "prompt": "现在每周几次？",
+        "options": [
+          "一次",
+          "两次",
+          "每天"
+        ],
+        "answer": "一次"
+      },
+      "speak": {
+        "prompt": "问同伴每周跑几次。",
+        "model": "週に何回走りますか。",
+        "criteria": "询问频率，限定每周和跑步。"
+      },
+      "read": {
+        "source": "プールの夜の部は月曜と水曜。金曜は午前のみです。",
+        "prompt": "哪天只有上午场？",
+        "options": [
+          "周三",
+          "周一",
+          "周五"
+        ],
+        "answer": "周五"
+      },
+      "write": {
+        "prompt": "问朋友每周游几次泳。用 何回 和礼貌问句。",
+        "answers": [
+          "週に何回泳ぎますか。",
+          "一週間に何回泳ぎますか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-47-club",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "加入社团",
+    "goal": "说出想参加的活动，询问能否先体验。",
+    "phrases": [
+      [
+        "参加する",
+        "参加（さんかする）"
+      ],
+      [
+        "試す",
+        "尝试（ためす）"
+      ]
+    ],
+    "example": "クラブに参加したいです。 — 我想参加这个社团。",
+    "tip": "ます 形去掉 ます 接 たいです 表达愿望。参加します 和 見学します 分别变一次。",
+    "practice": {
+      "listen": {
+        "source": "美術部の活動は火曜日です。見学は金曜日にできます。",
+        "prompt": "新人哪天能参观？",
+        "options": [
+          "周五",
+          "周二",
+          "周日"
+        ],
+        "answer": "周五"
+      },
+      "speak": {
+        "prompt": "告诉学长你想参观美术社。",
+        "model": "美術部を見学したいです。",
+        "criteria": "明确想先参观，对象为美术社。"
+      },
+      "read": {
+        "source": "ダンス部は二番教室、美術部は五番教室、音楽部はホールです。",
+        "prompt": "音乐社在哪儿？",
+        "options": [
+          "大厅",
+          "二号教室",
+          "五号教室"
+        ],
+        "answer": "大厅"
+      },
+      "write": {
+        "prompt": "给负责人发消息，你想加入音乐社。用 音楽部 和 入りたい。",
+        "answers": [
+          "音楽部に入りたいです。",
+          "私は音楽部に入りたいです。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "初回は無料です。タオルを持ってきてください。マットは要りません。",
+        "prompt": "必须自带什么？",
+        "options": [
+          "毛巾",
+          "垫子",
+          "两样都要"
+        ],
+        "answer": "毛巾"
+      },
+      "speak": {
+        "prompt": "问工作人员可以上一次体验课吗。",
+        "model": "体験レッスンを受けてもいいですか。",
+        "criteria": "询问许可，表达先体验。"
+      },
+      "read": {
+        "source": "体験の申し込みは木曜までに電話で。メールの受付は終了しました。",
+        "prompt": "怎么预约体验课？",
+        "options": [
+          "发邮件",
+          "两者都行",
+          "打电话"
+        ],
+        "answer": "打电话"
+      },
+      "write": {
+        "prompt": "给负责人发消息问能否参观舞蹈社。用 ダンス部 和 見学，询问许可。",
+        "answers": [
+          "ダンス部を見学してもいいですか。",
+          "ダンス部の見学をしてもいいですか。",
+          "ダンス部を見学しても良いですか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-48-picnic",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "一起准备野餐",
+    "goal": "分清谁带什么，提出分工和邀请。",
+    "phrases": [
+      [
+        "持っていく",
+        "带去（もっていく）"
+      ],
+      [
+        "飲み物",
+        "饮料（のみもの）"
+      ]
+    ],
+    "example": "飲み物を持っていきます。 — 我来带饮料。",
+    "tip": "持っていく 是带去，持ってくる 是带来。站在出发地说自己带去，再以主办人的身份请对方带来。",
+    "practice": {
+      "listen": {
+        "source": "パンは私が持っていきます。果物をお願いできますか。飲み物はミアが持っています。",
+        "prompt": "你被请托带什么？",
+        "options": [
+          "水果",
+          "面包",
+          "饮料"
+        ],
+        "answer": "水果"
+      },
+      "speak": {
+        "prompt": "主动告诉朋友你会带水果和水。",
+        "model": "果物と水を持っていきます。",
+        "criteria": "由自己负责，两样东西齐全。"
+      },
+      "read": {
+        "source": "レオはコップ、アナはお皿、キムは紙ナプキン。",
+        "prompt": "谁带盘子？",
+        "options": [
+          "Leo",
+          "Kim",
+          "Ana"
+        ],
+        "answer": "Ana"
+      },
+      "write": {
+        "prompt": "发消息告诉大家你会带面包和水。用 パン 和 持っていく，面包在前。",
+        "answers": [
+          "パンと水を持っていきます。",
+          "パンと水を持って行きます。",
+          "私がパンと水を持っていきます。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "コップは足りていますが、お皿がもっと必要です。",
+        "prompt": "还缺什么？",
+        "options": [
+          "盘子",
+          "杯子",
+          "都有富余"
+        ],
+        "answer": "盘子"
+      },
+      "speak": {
+        "prompt": "问同伴能否带几个盘子来。",
+        "model": "お皿を持ってきてもらえますか。",
+        "criteria": "向同伴提出带盘子来的请求。"
+      },
+      "read": {
+        "source": "変更です。氷は不要です。果物を二袋と水を三本お願いします。",
+        "prompt": "水需要几瓶？",
+        "options": [
+          "三瓶",
+          "两瓶",
+          "零瓶"
+        ],
+        "answer": "三瓶"
+      },
+      "write": {
+        "prompt": "请同伴带些杯子来。用 コップ 和 持ってきて，请求句。",
+        "answers": [
+          "コップを持ってきてください。",
+          "コップを持ってきてもらえますか。",
+          "コップを持って来てください。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-49-trip",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "安排短途出游",
+    "goal": "说明打算去哪里、什么时候返回。",
+    "phrases": [
+      [
+        "来週",
+        "下周（らいしゅう）"
+      ],
+      [
+        "予定",
+        "安排（よてい）"
+      ]
+    ],
+    "example": "来週京都に行く予定です。 — 我打算下周去京都。",
+    "tip": "动词原形接 予定です 表示计划，去用 行く，返回用 帰る。试换一个日期。",
+    "practice": {
+      "listen": {
+        "source": "金曜日の朝に出発して、日曜日の夜に帰ります。",
+        "prompt": "什么时候回来？",
+        "options": [
+          "周五早上",
+          "周日晚上",
+          "周日早上"
+        ],
+        "answer": "周日晚上"
+      },
+      "speak": {
+        "prompt": "告诉朋友你打算周六去大阪。",
+        "model": "土曜日に大阪に行く予定です。",
+        "criteria": "计划去大阪，日期为周六。"
+      },
+      "read": {
+        "source": "一日目は湖、二日目はお城、三日目は出発前に市場へ。",
+        "prompt": "哪天去城堡？",
+        "options": [
+          "第二天",
+          "第一天",
+          "第三天"
+        ],
+        "answer": "第二天"
+      },
+      "write": {
+        "prompt": "告诉朋友你打算下周去东京。用 東京 和 予定。",
+        "answers": [
+          "来週東京に行く予定です。",
+          "来週、東京に行く予定です。",
+          "来週東京へ行く予定です。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "八時に出発する予定でしたが、バスは九時発に変わりました。",
+        "prompt": "新的出发时间？",
+        "options": [
+          "九点",
+          "十点",
+          "八点"
+        ],
+        "answer": "九点"
+      },
+      "speak": {
+        "prompt": "问同伴打算什么时候回来。",
+        "model": "いつ帰る予定ですか。",
+        "criteria": "询问返回时间，语气表明是计划。"
+      },
+      "read": {
+        "source": "日曜は十時にチェックアウト、正午に昼食、帰りの電車は二時発です。",
+        "prompt": "回程电车几点开？",
+        "options": [
+          "十点",
+          "十二点",
+          "两点"
+        ],
+        "answer": "两点"
+      },
+      "write": {
+        "prompt": "告诉朋友你打算周一回家。用 月曜日 和 帰る予定。",
+        "answers": [
+          "月曜日に家に帰る予定です。",
+          "月曜日は家に帰る予定です。",
+          "月曜日に帰る予定です。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-50-gift",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "合选生日礼物",
+    "goal": "弄清收礼人的喜好和预算，提出建议。",
+    "phrases": [
+      [
+        "プレゼント",
+        "礼物"
+      ],
+      [
+        "誕生日",
+        "生日（たんじょうび）"
+      ]
+    ],
+    "example": "ミアにプレゼントを買いましょう。 — 我们给米娅买礼物吧。",
+    "tip": "给谁买用 人に，买什么用 物を。把人换成母亲，物品换成花。",
+    "practice": {
+      "listen": {
+        "source": "サムは音楽が好きですが、このヘッドホンはもう持っています。本にしましょう。",
+        "prompt": "最后建议送什么？",
+        "options": [
+          "书",
+          "唱片",
+          "耳机"
+        ],
+        "answer": "书"
+      },
+      "speak": {
+        "prompt": "提议为爸爸买一本书。",
+        "model": "父に本を買いましょう。",
+        "criteria": "建议采购，收礼人和礼物明确。"
+      },
+      "read": {
+        "source": "予算は二千円。マフラーは千八百円、かばんは二千五百円、時計は三千円です。",
+        "prompt": "预算内能买哪样？",
+        "options": [
+          "围巾",
+          "包",
+          "手表"
+        ],
+        "answer": "围巾"
+      },
+      "write": {
+        "prompt": "提议给妈妈买花。用 母 和 買いましょう。",
+        "answers": [
+          "母に花を買いましょう。",
+          "母にお花を買いましょう。",
+          "お母さんに花を買いましょう。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "誕生日は月曜日ですが、パーティーは土曜日です。",
+        "prompt": "聚会是哪天？",
+        "options": [
+          "周日",
+          "周一",
+          "周六"
+        ],
+        "answer": "周六"
+      },
+      "speak": {
+        "prompt": "问朋友想要什么生日礼物。",
+        "model": "誕生日に何が欲しいですか。",
+        "criteria": "询问愿望，点明生日。"
+      },
+      "read": {
+        "source": "金曜までにカードに名前を書いてください。プレゼントは木曜に買います。",
+        "prompt": "最迟何时签卡片？",
+        "options": [
+          "周四",
+          "周六",
+          "周五"
+        ],
+        "answer": "周五"
+      },
+      "write": {
+        "prompt": "告诉朋友昨天给妹妹买了包。用 昨日、妹 和 かばん。",
+        "answers": [
+          "昨日妹にかばんを買いました。",
+          "昨日、妹にかばんを買いました。",
+          "昨日は妹にかばんを買いました。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-51-shift",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "协商换班",
+    "goal": "核对原排班和换班后的时间，确认谁接手。",
+    "phrases": [
+      [
+        "シフト",
+        "排班 shifuto"
+      ],
+      [
+        "交代する",
+        "交换、轮换（こうたいする）"
+      ]
+    ],
+    "example": "シフトを交代できますか。 — 我们能换班吗？",
+    "tip": "代わりに 表示代替某人，働けます 表示可以工作。先说能上的班，再说不能上的班。",
+    "practice": {
+      "listen": {
+        "source": "朝のシフトでしたが、今夜働くことになりました。",
+        "prompt": "改完后何时上班？",
+        "options": [
+          "今早",
+          "今晚",
+          "明早"
+        ],
+        "answer": "今晚"
+      },
+      "speak": {
+        "prompt": "向同事提出把周六的班换到周日。",
+        "model": "土曜日の代わりに日曜日に働けますか。",
+        "criteria": "指出原来周六，希望改成周日。"
+      },
+      "read": {
+        "source": "朝はジョー、昼はリン、夜はケンです。",
+        "prompt": "谁上夜班？",
+        "options": [
+          "Lin",
+          "Ken",
+          "Jo"
+        ],
+        "answer": "Ken"
+      },
+      "write": {
+        "prompt": "告诉同事你周五能上班。用 働く 的可能形式，礼貌体。",
+        "answers": [
+          "金曜日は働けます。",
+          "金曜日に働けます。",
+          "金曜日なら働けます。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "月曜日は代わりに働けますが、火曜日は無理です。",
+        "prompt": "哪天可以代班？",
+        "options": [
+          "两天",
+          "周二",
+          "周一"
+        ],
+        "answer": "周一"
+      },
+      "speak": {
+        "prompt": "说明你明天早上不能上班，晚上可以。",
+        "model": "明日の朝は働けませんが、夜は働けます。",
+        "criteria": "明确明天的两个时段和各自可行性。"
+      },
+      "read": {
+        "source": "変更です。金曜はトムの代わりにエバが入ります。トムは日曜に働きます。",
+        "prompt": "周五最终谁上班？",
+        "options": [
+          "Tom",
+          "两人",
+          "Eva"
+        ],
+        "answer": "Eva"
+      },
+      "write": {
+        "prompt": "问同事周二能上班吗。用 火曜日 和礼貌能力问句。",
+        "answers": [
+          "火曜日は働けますか。",
+          "火曜日に働けますか。",
+          "火曜日なら働けますか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-52-deadline",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "商量延期",
+    "goal": "辨认截止时间和新的提交安排，礼貌请求延期。",
+    "phrases": [
+      [
+        "締め切り",
+        "截止时间（しめきり）"
+      ],
+      [
+        "提出する",
+        "提交（ていしゅつする）"
+      ]
+    ],
+    "example": "明日提出してもいいですか。 — 可以明天交吗？",
+    "tip": "までに 表示最迟完成时间，まで 表示动作持续到某时。对比五点前提交和工作到五点。",
+    "practice": {
+      "listen": {
+        "source": "締め切りは金曜日から月曜日の正午に変わりました。",
+        "prompt": "新的期限是？",
+        "options": [
+          "周一晚上",
+          "周五中午",
+          "周一中午"
+        ],
+        "answer": "周一中午"
+      },
+      "speak": {
+        "prompt": "问老师能否周五提交报告。",
+        "model": "金曜日にレポートを提出してもいいですか。",
+        "criteria": "征得同意，说明周五和报告。"
+      },
+      "read": {
+        "source": "題名は火曜までに、レポート全体は木曜までに送ってください。",
+        "prompt": "完整报告最晚哪天交？",
+        "options": [
+          "周二",
+          "周四",
+          "周三"
+        ],
+        "answer": "周四"
+      },
+      "write": {
+        "prompt": "告诉老师你会在周五前交报告，含周五当天。用 レポート 和 までに。",
+        "answers": [
+          "金曜日までにレポートを提出します。",
+          "レポートを金曜日までに提出します。",
+          "金曜日までにレポートを出します。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "下書きは今夜送ってください。完成版は来週で大丈夫です。",
+        "prompt": "今晚要交哪份？",
+        "options": [
+          "草稿",
+          "终稿",
+          "两份"
+        ],
+        "answer": "草稿"
+      },
+      "speak": {
+        "prompt": "说明今晚不能提交，请求改到明天早上。",
+        "model": "今夜は提出できません。明日の朝でもいいですか。",
+        "criteria": "说明今晚不行并征询明早是否可行。"
+      },
+      "read": {
+        "source": "窓口は五時までです。オンラインの受付は今夜八時までです。",
+        "prompt": "线上最晚几点提交？",
+        "options": [
+          "六点",
+          "五点",
+          "八点"
+        ],
+        "answer": "八点"
+      },
+      "write": {
+        "prompt": "问老师可否周一交草稿。用 下書き 和许可句式。",
+        "answers": [
+          "月曜日に下書きを提出してもいいですか。",
+          "下書きを月曜日に提出してもいいですか。",
+          "月曜日に下書きを出してもいいですか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-53-address",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "纠正送货地址",
+    "goal": "区分旧地址和新地址，确认楼层及房号。",
+    "phrases": [
+      [
+        "住所",
+        "地址（じゅうしょ）"
+      ],
+      [
+        "階",
+        "楼层（かい）"
+      ]
+    ],
+    "example": "住所が変わりました。 — 地址变了。",
+    "tip": "楼层用 階，房间用 号室。三階 读 さんがい，三号室 读 さんごうしつ。换一个数字再说。",
+    "practice": {
+      "listen": {
+        "source": "五十号室ではなく、十五号室です。建物は銀行の隣です。",
+        "prompt": "正确房号是多少？",
+        "options": [
+          "15",
+          "5",
+          "50"
+        ],
+        "answer": "15"
+      },
+      "speak": {
+        "prompt": "向快递员说明你在二楼，不在一楼。",
+        "model": "一階ではなく、二階にいます。",
+        "criteria": "给出正确楼层并排除错误楼层。"
+      },
+      "read": {
+        "source": "旧住所は公園通り十四番地、新住所は公園通り四十番地。通用口をご利用ください。",
+        "prompt": "新地址门牌号是？",
+        "options": [
+          "14",
+          "4",
+          "40"
+        ],
+        "answer": "40"
+      },
+      "write": {
+        "prompt": "告诉快递员你在三楼。用 三階 和 います。",
+        "answers": [
+          "三階にいます。",
+          "私は三階にいます。",
+          "今三階にいます。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "部屋番号は合っていますが、建物はＤ棟ではなくＢ棟です。",
+        "prompt": "要送到哪栋？",
+        "options": [
+          "两栋都送",
+          "B",
+          "D"
+        ],
+        "answer": "B"
+      },
+      "speak": {
+        "prompt": "请对方再确认一次地址。",
+        "model": "住所をもう一度確認してください。",
+        "criteria": "礼貌请对方重新核实地址。"
+      },
+      "read": {
+        "source": "箱は六号室へ、手紙は九号室へ届けてください。",
+        "prompt": "信送到几号房？",
+        "options": [
+          "两个房间",
+          "9",
+          "6"
+        ],
+        "answer": "9"
+      },
+      "write": {
+        "prompt": "告诉快递员你在八号房。房号用汉字，句尾用礼貌体。",
+        "answers": [
+          "八号室にいます。",
+          "私は八号室にいます。",
+          "今八号室にいます。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-54-orderfix",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "纠正错单",
+    "goal": "对照订单和实物，指出差错并要求更换。",
+    "phrases": [
+      [
+        "注文する",
+        "点餐、下单（ちゅうもんする）"
+      ],
+      [
+        "の代わりに",
+        "代替（のかわりに）"
+      ]
+    ],
+    "example": "注文したのはコーヒーではなく、お茶です。 — 我点的是茶，不是咖啡。",
+    "tip": "注文したのは 后面说明原来点的东西。ではなく 先排除错误项，再报正确项。换成两种果汁。",
+    "practice": {
+      "listen": {
+        "source": "サンドイッチを二つ注文しましたが、一つしか来ていません。",
+        "prompt": "还缺几份？",
+        "options": [
+          "三份",
+          "两份",
+          "一份"
+        ],
+        "answer": "一份"
+      },
+      "speak": {
+        "prompt": "向服务员说明点了汤却收到沙拉。",
+        "model": "スープを注文しましたが、サラダが来ました。",
+        "criteria": "说清原订单和实收，方向不能颠倒。"
+      },
+      "read": {
+        "source": "レシートはお茶一杯とコーヒー二杯。トレーにはお茶とコーヒーが一杯ずつ。",
+        "prompt": "缺哪种饮料？",
+        "options": [
+          "都不缺",
+          "茶",
+          "咖啡"
+        ],
+        "answer": "咖啡"
+      },
+      "write": {
+        "prompt": "给店员留言，你点了两杯茶。用 お茶 和 二杯。",
+        "answers": [
+          "お茶を二杯注文しました。",
+          "お茶を二杯頼みました。",
+          "二杯のお茶を注文しました。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "冷たい牛乳を頼みましたが、これは温かいです。交換できますか。",
+        "prompt": "原来想要什么？",
+        "options": [
+          "热牛奶",
+          "冷牛奶",
+          "热茶"
+        ],
+        "answer": "冷牛奶"
+      },
+      "speak": {
+        "prompt": "向店员说明想要冷饮，请换掉热饮。",
+        "model": "冷たい飲み物を頼みました。この温かい飲み物を交換してください。",
+        "criteria": "冷热差别明确，并提出更换。"
+      },
+      "read": {
+        "source": "スープはすぐ交換できます。サンドイッチは十分かかります。",
+        "prompt": "什么能马上换？",
+        "options": [
+          "三明治",
+          "两样",
+          "汤"
+        ],
+        "answer": "汤"
+      },
+      "write": {
+        "prompt": "请店员把咖啡换成茶。用 コーヒー、お茶 和礼貌请求句。",
+        "answers": [
+          "コーヒーをお茶に替えてください。",
+          "コーヒーをお茶に替えて下さい。",
+          "コーヒーをお茶に変えてください。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-55-recap",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "向缺席的朋友转述安排",
+    "goal": "整合多次更改，向第三人转述最终约定。",
+    "phrases": [
+      [
+        "最終的に",
+        "最终（さいしゅうてきに）"
+      ],
+      [
+        "決める",
+        "决定（きめる）"
+      ]
+    ],
+    "example": "正午に会うことにしました。 — 我们决定中午见。",
+    "tip": "动词原形接 ことにしました 表示作了决定。把见面换成步行前往。",
+    "practice": {
+      "listen": {
+        "source": "最初は公園にしましたが、雨が降ってきたので駅で会うことにしました。",
+        "prompt": "最后在哪儿见？",
+        "options": [
+          "公园",
+          "家里",
+          "车站"
+        ],
+        "answer": "车站"
+      },
+      "speak": {
+        "prompt": "告诉没来开会的朋友，你们决定明天在图书馆见。",
+        "model": "明日図書館で会うことにしました。",
+        "criteria": "转述已定安排，时间和地点都清楚。"
+      },
+      "read": {
+        "source": "ジョー：十時はどう？ リー：早すぎるよ。ジョー：じゃあ十一時は？ リー：うん、またね。",
+        "prompt": "双方最后同意几点？",
+        "options": [
+          "十点",
+          "还没定",
+          "十一点"
+        ],
+        "answer": "十一点"
+      },
+      "write": {
+        "prompt": "告诉朋友你们决定坐公交车去。用 バス 和 ことにしました。",
+        "answers": [
+          "バスで行くことにしました。",
+          "私たちはバスで行くことにしました。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "旅行は中止していません。天気のため、土曜日から月曜日に変更しました。",
+        "prompt": "旅行最终怎样安排？",
+        "options": [
+          "仍周六",
+          "改周一",
+          "取消"
+        ],
+        "answer": "改周一"
+      },
+      "speak": {
+        "prompt": "告诉同伴活动没有取消，只是改到室内。",
+        "model": "イベントは中止していません。室内に変更しました。",
+        "criteria": "明确仍举办，改到室内。"
+      },
+      "read": {
+        "source": "最終決定：アナは昼食、ベンは切符、キムは地図の送信を担当します。昨日のリストは使いません。",
+        "prompt": "谁负责地图？",
+        "options": [
+          "Kim",
+          "Ben",
+          "Ana"
+        ],
+        "answer": "Kim"
+      },
+      "write": {
+        "prompt": "告诉朋友你们决定步行去。用 歩いて 和 ことにしました。",
+        "answers": [
+          "歩いて行くことにしました。",
+          "私たちは歩いて行くことにしました。",
+          "歩いていくことにしました。"
         ]
       }
     }

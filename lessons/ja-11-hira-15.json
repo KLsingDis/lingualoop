@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-15",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名拗音 · みゃ みゅ みょ",
+  "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "みゃ",
+      "平假名 · mya"
+    ],
+    [
+      "みゅ",
+      "平假名 · myu"
+    ],
+    [
+      "みょ",
+      "平假名 · myo"
+    ]
+  ],
+  "sounds": {
+    "みゃ": {
+      "word": "みゃく",
+      "gloss": "脉搏",
+      "compare": "みや"
+    },
+    "みゅ": {
+      "word": "みゅうじっく",
+      "gloss": "音乐",
+      "compare": "みゆ"
+    },
+    "みょ": {
+      "word": "みょうじ",
+      "gloss": "姓氏",
+      "compare": "みよ"
+    }
+  },
+  "example": "みゃ mya · みゅ myu · みょ myo",
+  "exampleAudio": "みゃ、みゅ、みょ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "みょ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "みゃ",
+        "みゅ",
+        "みょ"
+      ],
+      "answer": "みょ"
+    },
+    "speak": {
+      "prompt": "依次读出 みょ、みゅ",
+      "model": "みょ、みゅ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "みゃ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "myu",
+        "myo",
+        "mya"
+      ],
+      "answer": "mya"
+    },
+    "write": {
+      "prompt": "用平假名输入 myo 对应的字形。",
+      "answers": [
+        "みょ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "みゃ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "みょ",
+        "みゃ",
+        "みゅ"
+      ],
+      "answer": "みゃ"
+    },
+    "speak": {
+      "prompt": "依次读出 みゃ、みゅ",
+      "model": "みゃ、みゅ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "みょ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "myo",
+        "mya",
+        "myu"
+      ],
+      "answer": "myo"
+    },
+    "write": {
+      "prompt": "用平假名输入 myu 对应的字形。",
+      "answers": [
+        "みゅ"
+      ]
+    }
+  }
+}

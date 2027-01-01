@@ -1,0 +1,88 @@
+{
+  "id": "en-55-recap",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "向缺席的朋友转述安排",
+  "goal": "整合多次更改，向第三人转述最终约定。",
+  "phrases": [
+    [
+      "finally",
+      "最终"
+    ],
+    [
+      "decide",
+      "决定"
+    ]
+  ],
+  "example": "We decided to meet at noon. — 我们决定中午见。",
+  "tip": "decided to 接动词原形，说明已经作出的决定。换成决定坐公交车再说。",
+  "practice": {
+    "listen": {
+      "source": "We first chose the park. Then it started raining, so we decided to meet at the station.",
+      "prompt": "最后在哪儿见？",
+      "options": [
+        "公园",
+        "家里",
+        "车站"
+      ],
+      "answer": "车站"
+    },
+    "speak": {
+      "prompt": "告诉没来开会的朋友，你们决定明天在图书馆见。",
+      "model": "We decided to meet at the library tomorrow.",
+      "criteria": "转述已定安排，时间和地点都清楚。"
+    },
+    "read": {
+      "source": "Jo: How about ten? Lee: Too early. Jo: Eleven then? Lee: Yes, see you then.",
+      "prompt": "双方最后同意几点？",
+      "options": [
+        "十一点",
+        "还没定",
+        "十点"
+      ],
+      "answer": "十一点"
+    },
+    "write": {
+      "prompt": "告诉朋友你们决定坐公交车去。用 we 和 decided，交通方式用 by。",
+      "answers": [
+        "We decided to go by bus.",
+        "We decided to travel by bus."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "We didn't cancel the trip. We moved it from Saturday to Monday because of the weather.",
+      "prompt": "旅行最终怎样安排？",
+      "options": [
+        "取消",
+        "仍周六",
+        "改周一"
+      ],
+      "answer": "改周一"
+    },
+    "speak": {
+      "prompt": "告诉同伴活动没有取消，只是改到室内。",
+      "model": "We didn't cancel the event. We moved it indoors.",
+      "criteria": "明确仍举办，改到室内。"
+    },
+    "read": {
+      "source": "Final plan: Ana brings lunch. Ben buys tickets. Kim sends the map. Ignore yesterday's list.",
+      "prompt": "谁负责地图？",
+      "options": [
+        "Ben",
+        "Kim",
+        "Ana"
+      ],
+      "answer": "Kim"
+    },
+    "write": {
+      "prompt": "告诉朋友你们决定步行去。用 we 和 decided，交通方式用 on。",
+      "answers": [
+        "We decided to go on foot.",
+        "We decided to travel on foot."
+      ]
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "en-35-class",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "复盘第一堂课",
+  "goal": "区分已经学过和还没学过的内容，描述上课体验。",
+  "phrases": [
+    [
+      "lesson",
+      "课"
+    ],
+    [
+      "difficult",
+      "难的"
+    ]
+  ],
+  "example": "The first lesson was difficult. — 第一堂课很难。",
+  "tip": "学了用 learned，没学用 didn't learn。用这两种形式说说昨天的课。",
+  "practice": {
+    "listen": {
+      "source": "We learned five words and wrote two sentences.",
+      "prompt": "写了几句话？",
+      "options": [
+        "五句",
+        "两句",
+        "七句"
+      ],
+      "answer": "两句"
+    },
+    "speak": {
+      "prompt": "告诉老师昨天学了三个新词。",
+      "model": "I learned three new words yesterday.",
+      "criteria": "提到昨天、三个和新词。"
+    },
+    "read": {
+      "source": "Monday: reading. Tuesday: writing. Friday: speaking.",
+      "prompt": "哪天练写作？",
+      "options": [
+        "周一",
+        "周五",
+        "周二"
+      ],
+      "answer": "周二"
+    },
+    "write": {
+      "prompt": "给同学写昨天学了两个新词。用 learned 或 learnt，数字拼写。",
+      "answers": [
+        "I learned two new words yesterday.",
+        "I learnt two new words yesterday.",
+        "Yesterday I learned two new words."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Reading was easy. Writing was hard, so I practiced again.",
+      "prompt": "为什么又练了一遍？",
+      "options": [
+        "听不清",
+        "写很难",
+        "读很难"
+      ],
+      "answer": "写很难"
+    },
+    "speak": {
+      "prompt": "向同伴说明昨天的课并不难。",
+      "model": "Yesterday's lesson wasn't difficult.",
+      "criteria": "说明昨天的课，正确表达不难。"
+    },
+    "read": {
+      "source": "I learned the words, but I haven't learned the grammar yet.",
+      "prompt": "哪项还没学？",
+      "options": [
+        "单词",
+        "两项都没学",
+        "语法"
+      ],
+      "answer": "语法"
+    },
+    "write": {
+      "prompt": "给朋友写今天的课很简单。用 lesson 和 easy 的过去表达。",
+      "answers": [
+        "Today's lesson was easy.",
+        "The lesson was easy today.",
+        "Today’s lesson was easy."
+      ]
+    }
+  }
+}

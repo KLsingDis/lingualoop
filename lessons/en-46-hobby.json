@@ -1,0 +1,90 @@
+{
+  "id": "en-46-hobby",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "交流兴趣和频率",
+  "goal": "说出一周做几次，分清习惯和临时计划。",
+  "phrases": [
+    [
+      "twice a week",
+      "每周两次"
+    ],
+    [
+      "swim",
+      "游泳"
+    ]
+  ],
+  "example": "I swim twice a week. — 我每周游两次泳。",
+  "tip": "一次用 once，两次用 twice，三次用 three times。把游泳换成跑步并改变次数。",
+  "practice": {
+    "listen": {
+      "source": "I swim on Mondays and Fridays. I run on Sundays.",
+      "prompt": "哪天跑步？",
+      "options": [
+        "周日",
+        "周一",
+        "周五"
+      ],
+      "answer": "周日"
+    },
+    "speak": {
+      "prompt": "告诉同伴你每周游泳三次。",
+      "model": "I swim three times a week.",
+      "criteria": "说出游泳、每周和三次。"
+    },
+    "read": {
+      "source": "Music club: practice every Tuesday and Thursday. No weekend practice.",
+      "prompt": "每周练几次？",
+      "options": [
+        "三次",
+        "一次",
+        "两次"
+      ],
+      "answer": "两次"
+    },
+    "write": {
+      "prompt": "给同学写你每周跑两次。用 run 和 twice。",
+      "answers": [
+        "I run twice a week.",
+        "I run twice per week.",
+        "I run two times a week."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I used to play every day. Now I only play on Saturdays.",
+      "prompt": "现在每周几次？",
+      "options": [
+        "每天",
+        "一次",
+        "两次"
+      ],
+      "answer": "一次"
+    },
+    "speak": {
+      "prompt": "问同伴每周跑几次。",
+      "model": "How often do you run each week?",
+      "criteria": "询问频率，限定每周和跑步。"
+    },
+    "read": {
+      "source": "Pool timetable: evening sessions on Monday and Wednesday. Friday mornings only.",
+      "prompt": "哪天只有上午场？",
+      "options": [
+        "周三",
+        "周一",
+        "周五"
+      ],
+      "answer": "周五"
+    },
+    "write": {
+      "prompt": "问朋友每周游几次泳。用 How many times 和 swim。",
+      "answers": [
+        "How many times a week do you swim?",
+        "How many times do you swim a week?",
+        "How many times do you swim each week?"
+      ]
+    }
+  }
+}

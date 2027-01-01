@@ -30,7 +30,7 @@
   ],
   "example": "ア a · イ i · ウ u · エ e · オ o",
   "exampleAudio": "ア、イ、ウ、エ、オ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "ア",
@@ -103,6 +103,33 @@
       "answers": [
         "ウ"
       ]
+    }
+  },
+  "sounds": {
+    "ア": {
+      "word": "アサ",
+      "gloss": "早晨",
+      "compare": "イ"
+    },
+    "イ": {
+      "word": "イヌ",
+      "gloss": "狗",
+      "compare": "エ"
+    },
+    "ウ": {
+      "word": "ウミ",
+      "gloss": "海",
+      "compare": "オ"
+    },
+    "エ": {
+      "word": "エキ",
+      "gloss": "车站",
+      "compare": "イ"
+    },
+    "オ": {
+      "word": "オト",
+      "gloss": "声音",
+      "compare": "ウ"
     }
   }
 }

@@ -1,0 +1,90 @@
+{
+  "id": "en-51-shift",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "协商换班",
+  "goal": "核对原排班和换班后的时间，确认谁接手。",
+  "phrases": [
+    [
+      "shift",
+      "班次"
+    ],
+    [
+      "switch",
+      "交换、轮换"
+    ]
+  ],
+  "example": "Can we switch shifts? — 我们能换班吗？",
+  "tip": "Can you work 问对方能否上班，I can work 表示自己可以。替换日期和时段。",
+  "practice": {
+    "listen": {
+      "source": "I was on the morning shift. Now I'm working tonight.",
+      "prompt": "改完后何时上班？",
+      "options": [
+        "今早",
+        "今晚",
+        "明早"
+      ],
+      "answer": "今晚"
+    },
+    "speak": {
+      "prompt": "向同事提出把周六的班换到周日。",
+      "model": "Can I work on Sunday instead of Saturday?",
+      "criteria": "指出原来周六，希望改成周日。"
+    },
+    "read": {
+      "source": "Morning: Jo. Afternoon: Lin. Night: Ken.",
+      "prompt": "谁上夜班？",
+      "options": [
+        "Ken",
+        "Lin",
+        "Jo"
+      ],
+      "answer": "Ken"
+    },
+    "write": {
+      "prompt": "告诉同事你周五能上班。用 can 和 work。",
+      "answers": [
+        "I can work on Friday.",
+        "I can work Friday.",
+        "On Friday I can work."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I can cover for you on Monday, but not on Tuesday.",
+      "prompt": "哪天可以代班？",
+      "options": [
+        "周一",
+        "周二",
+        "两天"
+      ],
+      "answer": "周一"
+    },
+    "speak": {
+      "prompt": "说明你明天早上不能上班，晚上可以。",
+      "model": "I can't work tomorrow morning, but I can work tomorrow night.",
+      "criteria": "明确明天的两个时段和各自可行性。"
+    },
+    "read": {
+      "source": "Update: Eva has taken Tom's Friday shift. Tom will work on Sunday.",
+      "prompt": "周五最终谁上班？",
+      "options": [
+        "两人",
+        "Tom",
+        "Eva"
+      ],
+      "answer": "Eva"
+    },
+    "write": {
+      "prompt": "问同事周二能上班吗。用 Can you 和 work。",
+      "answers": [
+        "Can you work on Tuesday?",
+        "Can you work Tuesday?",
+        "Can you work on Tuesday, please?"
+      ]
+    }
+  }
+}

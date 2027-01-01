@@ -30,7 +30,7 @@
   ],
   "example": "タ ta · チ chi · ツ tsu · テ te · ト to",
   "exampleAudio": "タ、チ、ツ、テ、ト",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "タ",
@@ -103,6 +103,33 @@
       "answers": [
         "ツ"
       ]
+    }
+  },
+  "sounds": {
+    "タ": {
+      "word": "タコ",
+      "gloss": "章鱼",
+      "compare": "ダ"
+    },
+    "チ": {
+      "word": "チズ",
+      "gloss": "地图",
+      "compare": "ヂ"
+    },
+    "ツ": {
+      "word": "ツキ",
+      "gloss": "月亮",
+      "compare": "ヅ"
+    },
+    "テ": {
+      "word": "テガミ",
+      "gloss": "信",
+      "compare": "デ"
+    },
+    "ト": {
+      "word": "トリ",
+      "gloss": "鸟",
+      "compare": "ド"
     }
   }
 }

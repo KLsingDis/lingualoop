@@ -30,7 +30,7 @@
   ],
   "example": "ハ ha · ヒ hi · フ fu · ヘ he · ホ ho",
   "exampleAudio": "ハ、ヒ、フ、ヘ、ホ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "ハ",
@@ -103,6 +103,33 @@
       "answers": [
         "フ"
       ]
+    }
+  },
+  "sounds": {
+    "ハ": {
+      "word": "ハナ",
+      "gloss": "花",
+      "compare": "バ"
+    },
+    "ヒ": {
+      "word": "ヒル",
+      "gloss": "中午",
+      "compare": "ビ"
+    },
+    "フ": {
+      "word": "フネ",
+      "gloss": "船",
+      "compare": "ブ"
+    },
+    "ヘ": {
+      "word": "ヘヤ",
+      "gloss": "房间",
+      "compare": "ベ"
+    },
+    "ホ": {
+      "word": "ホシ",
+      "gloss": "星星",
+      "compare": "ボ"
     }
   }
 }

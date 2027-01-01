@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-11",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · ニャ ニュ ニョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ニャ",
+      "片假名 · nya"
+    ],
+    [
+      "ニュ",
+      "片假名 · nyu"
+    ],
+    [
+      "ニョ",
+      "片假名 · nyo"
+    ]
+  ],
+  "sounds": {
+    "ニャ": {
+      "word": "ニャン",
+      "gloss": "喵",
+      "compare": "ニヤ"
+    },
+    "ニュ": {
+      "word": "ニュウガク",
+      "gloss": "入学",
+      "compare": "ニユ"
+    },
+    "ニョ": {
+      "word": "ニョキニョキ",
+      "gloss": "接连冒出",
+      "compare": "ニヨ"
+    }
+  },
+  "example": "ニャ nya · ニュ nyu · ニョ nyo",
+  "exampleAudio": "ニャ、ニュ、ニョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ニョ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ニョ",
+        "ニャ",
+        "ニュ"
+      ],
+      "answer": "ニョ"
+    },
+    "speak": {
+      "prompt": "依次读出 ニョ、ニュ",
+      "model": "ニョ、ニュ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ニャ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "nyu",
+        "nyo",
+        "nya"
+      ],
+      "answer": "nya"
+    },
+    "write": {
+      "prompt": "用片假名输入 nyo 对应的字形。",
+      "answers": [
+        "ニョ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ニャ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ニュ",
+        "ニョ",
+        "ニャ"
+      ],
+      "answer": "ニャ"
+    },
+    "speak": {
+      "prompt": "依次读出 ニャ、ニュ",
+      "model": "ニャ、ニュ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ニョ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "nyo",
+        "nya",
+        "nyu"
+      ],
+      "answer": "nyo"
+    },
+    "write": {
+      "prompt": "用片假名输入 nyu 对应的字形。",
+      "answers": [
+        "ニュ"
+      ]
+    }
+  }
+}

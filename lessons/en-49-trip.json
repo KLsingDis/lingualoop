@@ -1,0 +1,99 @@
+{
+  "id": "en-49-trip",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "安排短途出游",
+  "goal": "说明打算去哪里、什么时候返回。",
+  "phrases": [
+    [
+      "next week",
+      "下周"
+    ],
+    [
+      "plan",
+      "计划"
+    ]
+  ],
+  "example": "I'm going to visit Kyoto next week. — 我打算下周去京都。",
+  "tip": "be going to 加动词原形表示计划。将 visit 换成 leave，补上出发时间。",
+  "practice": {
+    "listen": {
+      "source": "We're leaving on Friday morning and coming back on Sunday night.",
+      "prompt": "什么时候回来？",
+      "options": [
+        "周日早上",
+        "周五早上",
+        "周日晚上"
+      ],
+      "answer": "周日晚上"
+    },
+    "speak": {
+      "prompt": "告诉朋友你打算周六去大阪。",
+      "model": "I'm going to visit Osaka on Saturday.",
+      "criteria": "计划去大阪，日期为周六。"
+    },
+    "read": {
+      "source": "Day one: lake. Day two: castle. Day three: market before departure.",
+      "prompt": "哪天去城堡？",
+      "options": [
+        "第三天",
+        "第一天",
+        "第二天"
+      ],
+      "answer": "第二天"
+    },
+    "write": {
+      "prompt": "告诉朋友你打算下周去东京。用 going to visit。",
+      "answers": [
+        "I'm going to visit Tokyo next week.",
+        "I am going to visit Tokyo next week.",
+        "I’m going to visit Tokyo next week.",
+        "Next week I'm going to visit Tokyo.",
+        "Next week I’m going to visit Tokyo."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "We planned to leave at eight, but the bus now leaves at nine.",
+      "prompt": "新的出发时间？",
+      "options": [
+        "九点",
+        "八点",
+        "十点"
+      ],
+      "answer": "九点"
+    },
+    "speak": {
+      "prompt": "问同伴打算什么时候回来。",
+      "model": "When are you planning to come back?",
+      "criteria": "询问返回时间，语气表明是计划。"
+    },
+    "read": {
+      "source": "Sunday: check out at ten. Lunch at noon. Return train at two.",
+      "prompt": "回程电车几点开？",
+      "options": [
+        "十点",
+        "十二点",
+        "两点"
+      ],
+      "answer": "两点"
+    },
+    "write": {
+      "prompt": "告诉朋友你打算周一回家。用 going to 和 home。",
+      "answers": [
+        "I'm going to go home on Monday.",
+        "I am going to go home on Monday.",
+        "I'm going to return home on Monday.",
+        "I'm going to come home on Monday.",
+        "I am going to return home on Monday.",
+        "I'm going to head home on Monday.",
+        "I’m going to go home on Monday.",
+        "I’m going to return home on Monday.",
+        "I’m going to come home on Monday.",
+        "I’m going to head home on Monday."
+      ]
+    }
+  }
+}

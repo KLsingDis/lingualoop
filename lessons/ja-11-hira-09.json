@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-hira-09",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名拗音 · じゃ じゅ じょ",
+  "goal": "听辨拗音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "じゃ",
+      "平假名 · ja"
+    ],
+    [
+      "じゅ",
+      "平假名 · ju"
+    ],
+    [
+      "じょ",
+      "平假名 · jo"
+    ]
+  ],
+  "sounds": {
+    "じゃ": {
+      "word": "じゃま",
+      "gloss": "妨碍",
+      "compare": "しゃ"
+    },
+    "じゅ": {
+      "word": "じゅぎょう",
+      "gloss": "课",
+      "compare": "しゅ"
+    },
+    "じょ": {
+      "word": "じょせい",
+      "gloss": "女性",
+      "compare": "しょ"
+    }
+  },
+  "example": "じゃ ja · じゅ ju · じょ jo",
+  "exampleAudio": "じゃ、じゅ、じょ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "じょ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "じゃ",
+        "じゅ",
+        "じょ"
+      ],
+      "answer": "じょ"
+    },
+    "speak": {
+      "prompt": "依次读出 じょ、じゅ",
+      "model": "じょ、じゅ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "じゃ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "ju",
+        "jo",
+        "ja"
+      ],
+      "answer": "ja"
+    },
+    "write": {
+      "prompt": "用平假名输入 jo 对应的字形。",
+      "answers": [
+        "じょ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "じゃ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "じょ",
+        "じゃ",
+        "じゅ"
+      ],
+      "answer": "じゃ"
+    },
+    "speak": {
+      "prompt": "依次读出 じゃ、じゅ",
+      "model": "じゃ、じゅ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "じょ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "jo",
+        "ja",
+        "ju"
+      ],
+      "answer": "jo"
+    },
+    "write": {
+      "prompt": "用平假名输入 ju 对应的字形。",
+      "answers": [
+        "じゅ"
+      ]
+    }
+  }
+}

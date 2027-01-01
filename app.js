@@ -28,7 +28,20 @@ function save(key, value) {
   }
 }
 
-const voice = Voice.create(window, window.VOICES ?? {}, warn);
+const library = { ...window.VOICES };
+for (const [locale, clips] of Object.entries(window.SOUNDS ?? {})) {
+  library[locale] = { ...clips, ...library[locale] };
+}
+const voice = Voice.create(window, library, warn);
+// 复习和错题本可能没有当前课程，用完整条目编号匹配，避免把普通单词当音标。
+const soundCards = new Map();
+for (const unit of LESSONS.filter(u => u.level === '零基础')) {
+  for (const item of Study.itemsFor(unit.lang, unit.phrases)) {
+    const symbol = unit.lang === 'ja' ? item.answer :
+      '/' + (unit.track === 'ipa' ? item.answer : item.meaning.match(/\/(.+?)\//)?.[1]) + '/';
+    soundCards.set(item.id, { symbol, unit });
+  }
+}
 const custom = read('lt-custom', {});
 const records = read('lt-study-v1', {});
 const courses = read('lt-courses-v1', {});
@@ -175,9 +188,14 @@ function render() {
   Handwriting.reset(lesson?.level === '零基础' && card && stage !== 'review',
     stage === 'copy' ? card?.answer : '');
   $('#speak').hidden = !card;
+  const sound = soundCards.get(card?.id);
+  const panel = $('#soundPractice');
+  panel.replaceChildren();
+  panel.hidden = !sound;
+  if (sound) LessonUI.soundPractice(panel, sound.unit, sound.symbol, stage === 'copy');
   if (card) {
     const { locale, text } = pronunciation(card);
-    const local = Object.hasOwn(window.VOICES?.[locale] ?? {}, text);
+    const local = Object.hasOwn(library[locale] ?? {}, text);
     $('#speak').title = local ? '播放本地 AI 合成发音' : '播放系统合成发音';
     $('#speak').setAttribute('aria-label', $('#speak').title);
   }
@@ -206,6 +224,11 @@ function render() {
   const listening = !copy && mode === 'listen';
   if (plan.reviews && daily) $('#note').textContent = '先复习到期词，还剩 ' + plan.reviews + ' 词。';
   $('#prompt').textContent = copy ? card.answer : listening ? '听发音，写出单词' : card.prompt;
+  if (listening && sound) {
+    const kind = sound.unit.lang === 'en' ? (sound.unit.track === 'ipa' ? '音标' : '字母') :
+      (/[ァ-ヿ]/.test(card.answer) ? '片假名' : '平假名');
+    $('#prompt').textContent = '听发音，写' + kind;
+  }
   $('#prompt').lang = copy ? lang : 'zh-CN';
   $('#hint').textContent = copy ? card.meaning :
     (stage === 'review' ? '到期复习 · ' : '') + [...card.answer].length + ' 个字符';
@@ -218,6 +241,8 @@ function render() {
 }
 
 function pronunciation(item) {
+  const sound = soundCards.get(item.id);
+  if (sound) return { locale: item.lang === 'ja' ? 'ja-JP' : 'en-GB', text: sound.symbol };
   const exemplar = item.meaning.startsWith('英式教学音标 · ');
   return {
     locale: item.lang === 'ja' ? 'ja-JP' : exemplar ? 'en-GB' : 'en-US',
@@ -228,11 +253,16 @@ function pronunciation(item) {
 function speak() {
   if (!card) return;
   const { locale, text } = pronunciation(card);
-  voice.play(locale, text);
+  // 同音假名加读例词，避免仅凭相同的声音猜写法。
+  const info = soundCards.get(card.id)?.unit.sounds?.[card.answer];
+  const cue = info && /^[おをじぢずづオヲジヂズヅ]$/.test(text) ? [text, info.word] : text;
+  voice.play(locale, cue);
 }
 
 function playText(text, done) {
-  voice.play(lang === 'ja' ? 'ja-JP' : lesson?.track === 'ipa' ? 'en-GB' : 'en-US', text, done);
+  const basic = lesson?.level === '零基础';
+  const parts = basic ? text.split(/、|, /) : text;
+  voice.play(lang === 'ja' ? 'ja-JP' : basic ? 'en-GB' : 'en-US', parts, done);
 }
 
 function submit(reveal = false) {

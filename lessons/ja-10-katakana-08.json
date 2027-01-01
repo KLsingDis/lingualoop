@@ -22,7 +22,7 @@
   ],
   "example": "ヤ ya · ユ yu · ヨ yo",
   "exampleAudio": "ヤ、ユ、ヨ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "ヤ",
@@ -87,6 +87,23 @@
       "answers": [
         "ヨ"
       ]
+    }
+  },
+  "sounds": {
+    "ヤ": {
+      "word": "ヤマ",
+      "gloss": "山",
+      "compare": "ア"
+    },
+    "ユ": {
+      "word": "ユキ",
+      "gloss": "雪",
+      "compare": "ウ"
+    },
+    "ヨ": {
+      "word": "ヨル",
+      "gloss": "夜晚",
+      "compare": "オ"
     }
   }
 }

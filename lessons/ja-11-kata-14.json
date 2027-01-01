@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-14",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · ピャ ピュ ピョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "ピャ",
+      "片假名 · pya"
+    ],
+    [
+      "ピュ",
+      "片假名 · pyu"
+    ],
+    [
+      "ピョ",
+      "片假名 · pyo"
+    ]
+  ],
+  "sounds": {
+    "ピャ": {
+      "word": "ロッピャク",
+      "gloss": "六百",
+      "compare": "ビャ"
+    },
+    "ピュ": {
+      "word": "ピュウ",
+      "gloss": "窜过的声音",
+      "compare": "ビュ"
+    },
+    "ピョ": {
+      "word": "ピョン",
+      "gloss": "轻快一跳",
+      "compare": "ビョ"
+    }
+  },
+  "example": "ピャ pya · ピュ pyu · ピョ pyo",
+  "exampleAudio": "ピャ、ピュ、ピョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ピョ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ピョ",
+        "ピャ",
+        "ピュ"
+      ],
+      "answer": "ピョ"
+    },
+    "speak": {
+      "prompt": "依次读出 ピョ、ピュ",
+      "model": "ピョ、ピュ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ピャ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "pyu",
+        "pyo",
+        "pya"
+      ],
+      "answer": "pya"
+    },
+    "write": {
+      "prompt": "用片假名输入 pyo 对应的字形。",
+      "answers": [
+        "ピョ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ピャ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "ピュ",
+        "ピョ",
+        "ピャ"
+      ],
+      "answer": "ピャ"
+    },
+    "speak": {
+      "prompt": "依次读出 ピャ、ピュ",
+      "model": "ピャ、ピュ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "ピョ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "pyo",
+        "pya",
+        "pyu"
+      ],
+      "answer": "pyo"
+    },
+    "write": {
+      "prompt": "用片假名输入 pyu 对应的字形。",
+      "answers": [
+        "ピュ"
+      ]
+    }
+  }
+}

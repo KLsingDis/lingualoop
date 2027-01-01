@@ -1,0 +1,91 @@
+{
+  "id": "en-39-pickup",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "接人时辨认衣着",
+  "goal": "通过衣服特征找到人，并核实身份。",
+  "phrases": [
+    [
+      "wear",
+      "穿上衣"
+    ],
+    [
+      "jacket",
+      "夹克"
+    ]
+  ],
+  "example": "I'm wearing a blue jacket. — 我穿着蓝夹克。",
+  "tip": "穿着用 be wearing，单数夹克前加 a。把自己换成妹妹时注意 be 的变化。",
+  "practice": {
+    "listen": {
+      "source": "My sister is wearing a red jacket and carrying a black bag.",
+      "prompt": "夹克什么颜色？",
+      "options": [
+        "红色",
+        "蓝色",
+        "黑色"
+      ],
+      "answer": "红色"
+    },
+    "speak": {
+      "prompt": "告诉接站的人你穿白衬衫。",
+      "model": "I'm wearing a white shirt.",
+      "criteria": "明确自己、白色与衬衫。"
+    },
+    "read": {
+      "source": "Find Ben in a green shirt. His brother has a blue shirt.",
+      "prompt": "Ben 穿什么颜色？",
+      "options": [
+        "蓝色",
+        "红色",
+        "绿色"
+      ],
+      "answer": "绿色"
+    },
+    "write": {
+      "prompt": "告诉朋友你穿着黑夹克。用 wear 的进行时。",
+      "answers": [
+        "I'm wearing a black jacket.",
+        "I am wearing a black jacket.",
+        "I’m wearing a black jacket."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The man in blue shoes is my dad. I'm wearing white shoes.",
+      "prompt": "谁穿蓝鞋？",
+      "options": [
+        "说话人",
+        "两人都穿",
+        "爸爸"
+      ],
+      "answer": "爸爸"
+    },
+    "speak": {
+      "prompt": "问同伴穿红夹克的人是不是他哥哥。",
+      "model": "Is the person in the red jacket your brother?",
+      "criteria": "用颜色和衣物指人，询问关系。"
+    },
+    "read": {
+      "source": "Mia has red shoes and a white bag. Eva has a red bag and black shoes.",
+      "prompt": "谁拿着红色的包？",
+      "options": [
+        "Eva",
+        "Mia",
+        "两人"
+      ],
+      "answer": "Eva"
+    },
+    "write": {
+      "prompt": "告诉朋友你妹妹穿着黑鞋。用 my sister 和 wearing。",
+      "answers": [
+        "My sister is wearing black shoes.",
+        "My younger sister is wearing black shoes.",
+        "My sister's wearing black shoes.",
+        "My sister’s wearing black shoes."
+      ]
+    }
+  }
+}

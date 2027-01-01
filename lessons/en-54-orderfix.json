@@ -1,0 +1,89 @@
+{
+  "id": "en-54-orderfix",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "纠正错单",
+  "goal": "对照订单和实物，指出差错并要求更换。",
+  "phrases": [
+    [
+      "order",
+      "点餐、下单"
+    ],
+    [
+      "instead of",
+      "代替"
+    ]
+  ],
+  "example": "I ordered tea, not coffee. — 我点的是茶，不是咖啡。",
+  "tip": "I ordered 说明原订单，I got 表示实际拿到的。交换两种饮料，看看意思怎样变。",
+  "practice": {
+    "listen": {
+      "source": "I ordered two sandwiches, but I only got one.",
+      "prompt": "还缺几份？",
+      "options": [
+        "两份",
+        "一份",
+        "三份"
+      ],
+      "answer": "一份"
+    },
+    "speak": {
+      "prompt": "向服务员说明点了汤却收到沙拉。",
+      "model": "I ordered soup, but I got a salad.",
+      "criteria": "说清原订单和实收，方向不能颠倒。"
+    },
+    "read": {
+      "source": "Receipt: one tea, two coffees. Tray: one tea, one coffee.",
+      "prompt": "缺哪种饮料？",
+      "options": [
+        "都不缺",
+        "茶",
+        "咖啡"
+      ],
+      "answer": "咖啡"
+    },
+    "write": {
+      "prompt": "给店员留言，你点了两杯茶。用 ordered 和 cups，数字用 two 或 2。",
+      "answers": [
+        "I ordered two cups of tea.",
+        "I ordered 2 cups of tea."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I asked for cold milk. This milk is hot. Could you change it?",
+      "prompt": "原来想要什么？",
+      "options": [
+        "热茶",
+        "热牛奶",
+        "冷牛奶"
+      ],
+      "answer": "冷牛奶"
+    },
+    "speak": {
+      "prompt": "向店员说明想要冷饮，请换掉热饮。",
+      "model": "I wanted a cold drink. Could you replace this hot one?",
+      "criteria": "冷热差别明确，并提出更换。"
+    },
+    "read": {
+      "source": "We can replace the soup now. A new sandwich will take ten minutes.",
+      "prompt": "什么能马上换？",
+      "options": [
+        "汤",
+        "三明治",
+        "两样"
+      ],
+      "answer": "汤"
+    },
+    "write": {
+      "prompt": "请店员把咖啡换成茶。用 Could you 和 replace。",
+      "answers": [
+        "Could you replace the coffee with tea?",
+        "Could you please replace the coffee with tea?",
+        "Could you replace my coffee with tea?"
+      ]
+    }
+  }
+}

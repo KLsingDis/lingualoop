@@ -30,7 +30,7 @@
   ],
   "example": "ナ na · ニ ni · ヌ nu · ネ ne · ノ no",
   "exampleAudio": "ナ、ニ、ヌ、ネ、ノ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "ナ",
@@ -103,6 +103,33 @@
       "answers": [
         "ヌ"
       ]
+    }
+  },
+  "sounds": {
+    "ナ": {
+      "word": "ナツ",
+      "gloss": "夏天",
+      "compare": "マ"
+    },
+    "ニ": {
+      "word": "ニク",
+      "gloss": "肉",
+      "compare": "ミ"
+    },
+    "ヌ": {
+      "word": "ヌノ",
+      "gloss": "布",
+      "compare": "ム"
+    },
+    "ネ": {
+      "word": "ネコ",
+      "gloss": "猫",
+      "compare": "メ"
+    },
+    "ノ": {
+      "word": "ノリ",
+      "gloss": "海苔",
+      "compare": "モ"
     }
   }
 }

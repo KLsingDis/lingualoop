@@ -30,7 +30,7 @@
   ],
   "example": "た ta · ち chi · つ tsu · て te · と to",
   "exampleAudio": "た、ち、つ、て、と",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "た",
@@ -103,6 +103,33 @@
       "answers": [
         "つ"
       ]
+    }
+  },
+  "sounds": {
+    "た": {
+      "word": "たこ",
+      "gloss": "章鱼",
+      "compare": "だ"
+    },
+    "ち": {
+      "word": "ちず",
+      "gloss": "地图",
+      "compare": "ぢ"
+    },
+    "つ": {
+      "word": "つき",
+      "gloss": "月亮",
+      "compare": "づ"
+    },
+    "て": {
+      "word": "てがみ",
+      "gloss": "信",
+      "compare": "で"
+    },
+    "と": {
+      "word": "とり",
+      "gloss": "鸟",
+      "compare": "ど"
     }
   }
 }

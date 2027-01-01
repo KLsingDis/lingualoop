@@ -1,0 +1,135 @@
+{
+  "id": "ja-11-hira-03",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名浊音 · だ ぢ づ で ど",
+  "goal": "听辨浊音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "だ",
+      "平假名 · da"
+    ],
+    [
+      "ぢ",
+      "平假名 · di"
+    ],
+    [
+      "づ",
+      "平假名 · du"
+    ],
+    [
+      "で",
+      "平假名 · de"
+    ],
+    [
+      "ど",
+      "平假名 · do"
+    ]
+  ],
+  "sounds": {
+    "だ": {
+      "word": "だれ",
+      "gloss": "谁",
+      "compare": "た"
+    },
+    "ぢ": {
+      "word": "はなぢ",
+      "gloss": "鼻血",
+      "compare": "ち"
+    },
+    "づ": {
+      "word": "つづく",
+      "gloss": "继续",
+      "compare": "つ"
+    },
+    "で": {
+      "word": "でんわ",
+      "gloss": "电话",
+      "compare": "て"
+    },
+    "ど": {
+      "word": "まど",
+      "gloss": "窗户",
+      "compare": "と"
+    }
+  },
+  "example": "だ da · ぢ di · づ du · で de · ど do",
+  "exampleAudio": "だ、ぢ、づ、で、ど",
+  "tip": "先听清音，再比较右上角符号带来的变化。ぢ、づ与じ、ず通常同音。输入ぢ用 di，づ用 du。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "づ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "で",
+        "ど",
+        "だ",
+        "ぢ",
+        "づ"
+      ],
+      "answer": "づ"
+    },
+    "speak": {
+      "prompt": "依次读出 づ、ど",
+      "model": "づ、ど",
+      "criteria": "核对读音、顺序和拍数，留意浊音。"
+    },
+    "read": {
+      "source": "で",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "di",
+        "du",
+        "de",
+        "do",
+        "da"
+      ],
+      "answer": "de"
+    },
+    "write": {
+      "prompt": "用平假名输入 du 对应的字形。",
+      "answers": [
+        "づ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "で",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "だ",
+        "ぢ",
+        "づ",
+        "で",
+        "ど"
+      ],
+      "answer": "で"
+    },
+    "speak": {
+      "prompt": "依次读出 で、ど",
+      "model": "で、ど",
+      "criteria": "核对读音、顺序和拍数，留意浊音。"
+    },
+    "read": {
+      "source": "づ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "du",
+        "de",
+        "do",
+        "da",
+        "di"
+      ],
+      "answer": "du"
+    },
+    "write": {
+      "prompt": "用平假名输入 do 对应的字形。",
+      "answers": [
+        "ど"
+      ]
+    }
+  }
+}

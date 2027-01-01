@@ -1,0 +1,91 @@
+{
+  "id": "en-40-queue",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "排队和等位",
+  "goal": "问清还要等多久，转告同伴队伍进度。",
+  "phrases": [
+    [
+      "line",
+      "队伍"
+    ],
+    [
+      "wait",
+      "等待"
+    ]
+  ],
+  "example": "We're waiting in line. — 我们在排队。",
+  "tip": "How long 问时长，How many 问人数。把还有多少人改成还要等多久。",
+  "practice": {
+    "listen": {
+      "source": "There are three people ahead of us. The wait is ten minutes.",
+      "prompt": "还需等几分钟？",
+      "options": [
+        "三分钟",
+        "十分钟",
+        "十三分钟"
+      ],
+      "answer": "十分钟"
+    },
+    "speak": {
+      "prompt": "向店员询问还要等几分钟。",
+      "model": "How many more minutes do we need to wait?",
+      "criteria": "明确要问剩余分钟数。"
+    },
+    "read": {
+      "source": "Ticket 8: ready. Ticket 9: next. Ticket 10: please wait.",
+      "prompt": "下一个号码是几号？",
+      "options": [
+        "八号",
+        "十号",
+        "九号"
+      ],
+      "answer": "九号"
+    },
+    "write": {
+      "prompt": "告诉朋友我们还要等五分钟。用 wait 和 five more minutes。",
+      "answers": [
+        "We need to wait five more minutes.",
+        "We have to wait five more minutes.",
+        "We'll wait five more minutes.",
+        "We must wait five more minutes.",
+        "We’ll wait five more minutes."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The line outside is long. Only two people are waiting inside.",
+      "prompt": "里面有几人在等？",
+      "options": [
+        "两人",
+        "三人",
+        "没有人"
+      ],
+      "answer": "两人"
+    },
+    "speak": {
+      "prompt": "告诉同伴你在外面排队。",
+      "model": "I'm waiting in line outside.",
+      "criteria": "正在排队且位置在室外。"
+    },
+    "read": {
+      "source": "Queue A: six people. Queue B: four people. Queue C: closed.",
+      "prompt": "开放队伍中哪队短？",
+      "options": [
+        "A",
+        "C",
+        "B"
+      ],
+      "answer": "B"
+    },
+    "write": {
+      "prompt": "问朋友前面还有几个人。用 How many 和 ahead of us。",
+      "answers": [
+        "How many people are ahead of us?",
+        "How many people are there ahead of us?"
+      ]
+    }
+  }
+}

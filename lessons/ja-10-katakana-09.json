@@ -30,7 +30,7 @@
   ],
   "example": "ラ ra · リ ri · ル ru · レ re · ロ ro",
   "exampleAudio": "ラ、リ、ル、レ、ロ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "ラ",
@@ -103,6 +103,33 @@
       "answers": [
         "ル"
       ]
+    }
+  },
+  "sounds": {
+    "ラ": {
+      "word": "ラク",
+      "gloss": "轻松",
+      "compare": "ダ"
+    },
+    "リ": {
+      "word": "リンゴ",
+      "gloss": "苹果",
+      "compare": "ニ"
+    },
+    "ル": {
+      "word": "クルマ",
+      "gloss": "汽车",
+      "compare": "ヌ"
+    },
+    "レ": {
+      "word": "レキシ",
+      "gloss": "历史",
+      "compare": "デ"
+    },
+    "ロ": {
+      "word": "ロク",
+      "gloss": "六",
+      "compare": "ド"
     }
   }
 }

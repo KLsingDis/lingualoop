@@ -30,7 +30,7 @@
   ],
   "example": "マ ma · ミ mi · ム mu · メ me · モ mo",
   "exampleAudio": "マ、ミ、ム、メ、モ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "マ",
@@ -103,6 +103,33 @@
       "answers": [
         "ム"
       ]
+    }
+  },
+  "sounds": {
+    "マ": {
+      "word": "マド",
+      "gloss": "窗户",
+      "compare": "ナ"
+    },
+    "ミ": {
+      "word": "ミズ",
+      "gloss": "水",
+      "compare": "ニ"
+    },
+    "ム": {
+      "word": "ムシ",
+      "gloss": "虫子",
+      "compare": "ヌ"
+    },
+    "メ": {
+      "word": "メガネ",
+      "gloss": "眼镜",
+      "compare": "ネ"
+    },
+    "モ": {
+      "word": "モモ",
+      "gloss": "桃子",
+      "compare": "ノ"
     }
   }
 }

@@ -1,0 +1,109 @@
+{
+  "id": "ja-11-kata-06",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "片假名拗音 · キャ キュ キョ",
+  "goal": "听辨拗音，按拍朗读并独立输入片假名。",
+  "phrases": [
+    [
+      "キャ",
+      "片假名 · kya"
+    ],
+    [
+      "キュ",
+      "片假名 · kyu"
+    ],
+    [
+      "キョ",
+      "片假名 · kyo"
+    ]
+  ],
+  "sounds": {
+    "キャ": {
+      "word": "キャク",
+      "gloss": "客人",
+      "compare": "キヤ"
+    },
+    "キュ": {
+      "word": "キュウ",
+      "gloss": "九",
+      "compare": "キユ"
+    },
+    "キョ": {
+      "word": "キョネン",
+      "gloss": "去年",
+      "compare": "キヨ"
+    }
+  },
+  "example": "キャ kya · キュ kyu · キョ kyo",
+  "exampleAudio": "キャ、キュ、キョ",
+  "tip": "小写ゃ、ゅ、ょ与前一字合成一拍。大写的や、ゆ、よ各占一拍。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "キャ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "キャ",
+        "キュ",
+        "キョ"
+      ],
+      "answer": "キャ"
+    },
+    "speak": {
+      "prompt": "依次读出 キャ、キョ",
+      "model": "キャ、キョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "キュ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "kyu",
+        "kyo",
+        "kya"
+      ],
+      "answer": "kyu"
+    },
+    "write": {
+      "prompt": "用片假名输入 kya 对应的字形。",
+      "answers": [
+        "キャ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "キュ",
+      "prompt": "听完后选出对应的片假名。",
+      "options": [
+        "キョ",
+        "キャ",
+        "キュ"
+      ],
+      "answer": "キュ"
+    },
+    "speak": {
+      "prompt": "依次读出 キュ、キョ",
+      "model": "キュ、キョ",
+      "criteria": "核对读音、顺序和拍数，留意拗音。"
+    },
+    "read": {
+      "source": "キャ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "kyo",
+        "kya",
+        "kyu"
+      ],
+      "answer": "kya"
+    },
+    "write": {
+      "prompt": "用片假名输入 kyo 对应的字形。",
+      "answers": [
+        "キョ"
+      ]
+    }
+  }
+}

@@ -22,7 +22,7 @@
   ],
   "example": "や ya · ゆ yu · よ yo",
   "exampleAudio": "や、ゆ、よ",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "や",
@@ -87,6 +87,23 @@
       "answers": [
         "よ"
       ]
+    }
+  },
+  "sounds": {
+    "や": {
+      "word": "やま",
+      "gloss": "山",
+      "compare": "あ"
+    },
+    "ゆ": {
+      "word": "ゆき",
+      "gloss": "雪",
+      "compare": "う"
+    },
+    "よ": {
+      "word": "よる",
+      "gloss": "夜晚",
+      "compare": "お"
     }
   }
 }

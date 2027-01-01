@@ -1,0 +1,89 @@
+{
+  "id": "en-31-weekend",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "聊周末去向",
+  "goal": "说清哪天去了哪里，追问朋友的经历。",
+  "phrases": [
+    [
+      "yesterday",
+      "昨天"
+    ],
+    [
+      "park",
+      "公园"
+    ]
+  ],
+  "example": "I went to the park yesterday. — 昨天我去了公园。",
+  "tip": "go 的过去式是 went。问过去的事用 Did 加动词原形，试问对方有没有去公园。",
+  "practice": {
+    "listen": {
+      "source": "I went to the beach on Saturday and the park on Sunday.",
+      "prompt": "周六去了哪儿？",
+      "options": [
+        "海边",
+        "公园",
+        "书店"
+      ],
+      "answer": "海边"
+    },
+    "speak": {
+      "prompt": "向同学说你周日去了海边。",
+      "model": "I went to the beach on Sunday.",
+      "criteria": "说出周日、海边和过去的动作。"
+    },
+    "read": {
+      "source": "Saturday: I stayed home. Sunday: I visited the zoo.",
+      "prompt": "哪天去了动物园？",
+      "options": [
+        "周日",
+        "两天都去",
+        "周六"
+      ],
+      "answer": "周日"
+    },
+    "write": {
+      "prompt": "告诉朋友昨天去了图书馆。用 went 和 library。",
+      "answers": [
+        "I went to the library yesterday.",
+        "Yesterday I went to the library.",
+        "Yesterday, I went to the library."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I planned to go to the zoo, but I stayed home.",
+      "prompt": "最后在哪里？",
+      "options": [
+        "学校",
+        "动物园",
+        "家里"
+      ],
+      "answer": "家里"
+    },
+    "speak": {
+      "prompt": "问同伴昨天去没去动物园。",
+      "model": "Did you go to the zoo yesterday?",
+      "criteria": "问的是昨天是否去过，地点是动物园。"
+    },
+    "read": {
+      "source": "I went to the market with my sister. Dad stayed home.",
+      "prompt": "谁一起去了市场？",
+      "options": [
+        "爸爸",
+        "朋友",
+        "姐姐或妹妹"
+      ],
+      "answer": "姐姐或妹妹"
+    },
+    "write": {
+      "prompt": "问朋友周六去了公园吗。用 Did 开头。",
+      "answers": [
+        "Did you go to the park on Saturday?",
+        "Did you go to the park Saturday?"
+      ]
+    }
+  }
+}

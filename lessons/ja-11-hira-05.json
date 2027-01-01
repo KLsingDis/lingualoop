@@ -1,0 +1,135 @@
+{
+  "id": "ja-11-hira-05",
+  "lang": "ja",
+  "track": "kanaPlus",
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "title": "平假名半浊音 · ぱ ぴ ぷ ぺ ぽ",
+  "goal": "听辨半浊音，按拍朗读并独立输入平假名。",
+  "phrases": [
+    [
+      "ぱ",
+      "平假名 · pa"
+    ],
+    [
+      "ぴ",
+      "平假名 · pi"
+    ],
+    [
+      "ぷ",
+      "平假名 · pu"
+    ],
+    [
+      "ぺ",
+      "平假名 · pe"
+    ],
+    [
+      "ぽ",
+      "平假名 · po"
+    ]
+  ],
+  "sounds": {
+    "ぱ": {
+      "word": "ぱん",
+      "gloss": "面包",
+      "compare": "ば"
+    },
+    "ぴ": {
+      "word": "えんぴつ",
+      "gloss": "铅笔",
+      "compare": "び"
+    },
+    "ぷ": {
+      "word": "ぷりん",
+      "gloss": "布丁",
+      "compare": "ぶ"
+    },
+    "ぺ": {
+      "word": "ぺん",
+      "gloss": "笔",
+      "compare": "べ"
+    },
+    "ぽ": {
+      "word": "さんぽ",
+      "gloss": "散步",
+      "compare": "ぼ"
+    }
+  },
+  "example": "ぱ pa · ぴ pi · ぷ pu · ぺ pe · ぽ po",
+  "exampleAudio": "ぱ、ぴ、ぷ、ぺ、ぽ",
+  "tip": "先听清音，再比较右上角符号带来的变化。半浊音带小圆圈，分别和同一行的浊音比较。 例词按本组字形标音。",
+  "practice": {
+    "listen": {
+      "source": "ぽ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "ぱ",
+        "ぴ",
+        "ぷ",
+        "ぺ",
+        "ぽ"
+      ],
+      "answer": "ぽ"
+    },
+    "speak": {
+      "prompt": "依次读出 ぽ、ぴ",
+      "model": "ぽ、ぴ",
+      "criteria": "核对读音、顺序和拍数，留意半浊音。"
+    },
+    "read": {
+      "source": "ぱ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "pi",
+        "pu",
+        "pe",
+        "po",
+        "pa"
+      ],
+      "answer": "pa"
+    },
+    "write": {
+      "prompt": "用平假名输入 po 对应的字形。",
+      "answers": [
+        "ぽ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ぱ",
+      "prompt": "听完后选出对应的平假名。",
+      "options": [
+        "ぷ",
+        "ぺ",
+        "ぽ",
+        "ぱ",
+        "ぴ"
+      ],
+      "answer": "ぱ"
+    },
+    "speak": {
+      "prompt": "依次读出 ぱ、ぴ",
+      "model": "ぱ、ぴ",
+      "criteria": "核对读音、顺序和拍数，留意半浊音。"
+    },
+    "read": {
+      "source": "ぽ",
+      "prompt": "选择对应的日语键盘输入串。",
+      "options": [
+        "pu",
+        "pe",
+        "po",
+        "pa",
+        "pi"
+      ],
+      "answer": "po"
+    },
+    "write": {
+      "prompt": "用平假名输入 pi 对应的字形。",
+      "answers": [
+        "ぴ"
+      ]
+    }
+  }
+}

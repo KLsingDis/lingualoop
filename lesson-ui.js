@@ -20,10 +20,51 @@ const LessonUI = (() => {
     return control;
   }
 
-  const tracks = { starter: '启蒙首课', ipa: '英语音标', hiragana: '平假名', katakana: '片假名', scene: '生活场景', n1: 'JLPT N1', ielts: '雅思 Academic', toefl: '托福 iBT' };
+  const tracks = { starter: '启蒙首课', ipa: '英语音标', hiragana: '平假名', katakana: '片假名', kanaPlus: '假名进阶', scene: '生活场景', n1: 'JLPT N1', ielts: '雅思 Academic', toefl: '托福 iBT' };
   let selectedTrack;
 
+  function playSound(unit, text, options) {
+    voice.play(unit.lang === 'ja' ? 'ja-JP' : 'en-GB', text, null, options);
+  }
+
+  function soundPractice(parent, unit, symbol, reveal) {
+    const info = unit.sounds?.[unit.lang === 'ja' ? symbol : symbol.slice(1, -1)];
+    const controls = add(parent, 'div', '', 'options sound-controls');
+    button(controls, '慢放 0.75×', () => playSound(unit, symbol, {rate: 0.75}));
+    button(controls, '连听 3 次', () => playSound(unit, symbol, {repeat: 3}));
+    button(controls, '停止', () => voice.stop(), 'link');
+    if (reveal && info) {
+      button(controls, '例词 · ' + info.word + '　' + info.gloss, () => playSound(unit, info.word));
+      button(controls, symbol + ' → ' + info.compare, () => playSound(unit, [symbol, info.compare]));
+    }
+  }
+
+  // 目录里的试听不提交答案，已完成的课也可以重新听。
+  function soundGuide(panel, unit) {
+    const guide = add(panel, 'details', '', 'sound-guide');
+    add(guide, 'summary', unit.lang === 'ja' ? '试听单拍、例词与对照' : '试听单音、例词与对照');
+    guide.ontoggle = () => {
+      if (!guide.open) { voice.stop(); return; }
+      if (guide.childElementCount > 1) return;
+      add(guide, 'p', unit.tip);
+      const controls = add(guide, 'div', '', 'options sound-controls');
+      const symbols = unit.phrases.map(([s]) => unit.lang === 'ja' ? s : '/' + s + '/');
+      const detail = add(guide, 'div', '', 'sound-practice');
+      function select(i) {
+        detail.replaceChildren();
+        [...controls.children].forEach((b, k) => b.setAttribute('aria-pressed', String(i === k)));
+        playSound(unit, symbols[i]);
+        soundPractice(detail, unit, symbols[i], true);
+      }
+      symbols.forEach((symbol, i) => button(controls, symbol, () => select(i)));
+      button(controls, '整组连读', () => playSound(unit, symbols));
+      button(controls, '例词连读', () => playSound(unit, unit.phrases.map(([s]) => unit.sounds[s].word)));
+      add(guide, 'p', '点选上方读音可慢放、重复或听例词。试听不计分。');
+    };
+  }
+
   function catalog(units, courses, records, select) {
+    voice.stop();
     root.replaceChildren();
     const group = unit => unit.track ?? (unit.level === '零基础' ? 'starter' : 'scene');
     const available = [...new Set(units.map(group))];
@@ -38,6 +79,11 @@ const LessonUI = (() => {
       });
       control.setAttribute('aria-pressed', String(key === selectedTrack));
     }
+    if (['ipa', 'hiragana', 'katakana', 'kanaPlus'].includes(selectedTrack)) {
+      add(root, 'p', selectedTrack === 'ipa'
+        ? '英式 AI 合成示范 · 短促辅音请结合例词听，口音可能有差异。'
+        : 'VOICEVOX:四国めたん · 平片假名共用读音。对照项可包含练习音节。', 'sound-note');
+    }
     const day = Study.dayKey();
     units.filter(unit => group(unit) === selectedTrack).forEach(unit => {
       const state = courses[unit.id] ?? {};
@@ -50,6 +96,7 @@ const LessonUI = (() => {
       const label = plan.item ? (plan.reviews ? '复习表达' : '背诵表达') :
         phase === 'waiting' ? state.due + ' 复测' : titles[phase];
       button(panel, label + ' →', () => select(unit), 'primary');
+      if (unit.sounds) soundGuide(panel, unit);
     });
   }
 
@@ -76,6 +123,7 @@ const LessonUI = (() => {
       if (unit.level === '零基础' && plan.stage === 'copy') {
         const guide = add(root, 'article', '', 'card task');
         add(guide, 'p', unit.tip);
+        if (unit.lang === 'ja') add(guide, 'p', 'VOICEVOX:四国めたん', 'eyebrow');
         button(guide, '听示例 · ' + unit.example, () => playText(unit.exampleAudio));
       }
       return;
@@ -199,5 +247,5 @@ const LessonUI = (() => {
     }
   }
 
-  return { catalog, open, phoneticKeys };
+  return { catalog, open, phoneticKeys, soundPractice };
 })();

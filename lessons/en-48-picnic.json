@@ -1,0 +1,92 @@
+{
+  "id": "en-48-picnic",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "一起准备野餐",
+  "goal": "分清谁带什么，提出分工和邀请。",
+  "phrases": [
+    [
+      "bring",
+      "带去"
+    ],
+    [
+      "drinks",
+      "饮料"
+    ]
+  ],
+  "example": "I'll bring the drinks. — 我来带饮料。",
+  "tip": "I'll 表示主动承担，Can you 请对方做事。把饮料换成水果再说。",
+  "practice": {
+    "listen": {
+      "source": "I'll bring bread. Can you bring some fruit? Mia has the drinks.",
+      "prompt": "你被请托带什么？",
+      "options": [
+        "面包",
+        "饮料",
+        "水果"
+      ],
+      "answer": "水果"
+    },
+    "speak": {
+      "prompt": "主动告诉朋友你会带水果和水。",
+      "model": "I'll bring fruit and water.",
+      "criteria": "由自己负责，两样东西齐全。"
+    },
+    "read": {
+      "source": "Leo: cups. Ana: plates. Kim: napkins.",
+      "prompt": "谁带盘子？",
+      "options": [
+        "Leo",
+        "Kim",
+        "Ana"
+      ],
+      "answer": "Ana"
+    },
+    "write": {
+      "prompt": "发消息告诉大家你会带面包和水。用 will 或缩写，面包在前。",
+      "answers": [
+        "I'll bring bread and water.",
+        "I will bring bread and water.",
+        "I’ll bring bread and water.",
+        "I'll bring the bread and water.",
+        "I’ll bring the bread and water."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "We have enough cups, but we need more plates.",
+      "prompt": "还缺什么？",
+      "options": [
+        "杯子",
+        "盘子",
+        "都有富余"
+      ],
+      "answer": "盘子"
+    },
+    "speak": {
+      "prompt": "问同伴能否带几个盘子来。",
+      "model": "Can you bring some plates?",
+      "criteria": "向同伴提出带盘子来的请求。"
+    },
+    "read": {
+      "source": "Update: don't bring ice. We need two bags of fruit and three bottles of water.",
+      "prompt": "水需要几瓶？",
+      "options": [
+        "零瓶",
+        "两瓶",
+        "三瓶"
+      ],
+      "answer": "三瓶"
+    },
+    "write": {
+      "prompt": "请同伴带些杯子来。用 Can you 和 some。",
+      "answers": [
+        "Can you bring some cups?",
+        "Can you please bring some cups?",
+        "Can you bring some cups, please?"
+      ]
+    }
+  }
+}

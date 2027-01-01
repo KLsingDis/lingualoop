@@ -30,7 +30,7 @@
   ],
   "example": "な na · に ni · ぬ nu · ね ne · の no",
   "exampleAudio": "な、に、ぬ、ね、の",
-  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。 例词按本组字形标音，用于听辨。",
   "practice": {
     "listen": {
       "source": "な",
@@ -103,6 +103,33 @@
       "answers": [
         "ぬ"
       ]
+    }
+  },
+  "sounds": {
+    "な": {
+      "word": "なつ",
+      "gloss": "夏天",
+      "compare": "ま"
+    },
+    "に": {
+      "word": "にく",
+      "gloss": "肉",
+      "compare": "み"
+    },
+    "ぬ": {
+      "word": "ぬの",
+      "gloss": "布",
+      "compare": "む"
+    },
+    "ね": {
+      "word": "ねこ",
+      "gloss": "猫",
+      "compare": "め"
+    },
+    "の": {
+      "word": "のり",
+      "gloss": "海苔",
+      "compare": "も"
     }
   }
 }

@@ -163,3 +163,14 @@ footer { margin: 18px 4px; flex-wrap: wrap; font-size: 13px }
   #habit summary { gap: 4px 8px; font-size: 13px }
   #habit { padding: 8px 10px }
 }
+
+.sound-note, .sound-guide p { color: var(--dim); font-size: 14px }
+.sound-guide { grid-column: 1 / -1; min-width: 0; border-top: 1px solid var(--line); margin-top: 8px }
+.sound-guide summary { cursor: pointer; color: var(--brand); padding-top: 12px; font-weight: 600 }
+.sound-guide[open] summary { margin-bottom: 10px }
+.sound-controls { gap: 8px; margin: 12px 0 }
+.sound-controls button { padding: 6px 12px; min-width: 44px; margin: 0; overflow-wrap: anywhere }
+.sound-controls [aria-pressed=true] { color: var(--paper); background: var(--brand) }
+.sound-practice:not(:empty) { background: var(--soft); padding: 1px 12px; border-radius: var(--round); margin-bottom: 15px }
+#soundPractice .sound-controls { justify-content: center }
+#writingGuide { white-space: nowrap }
