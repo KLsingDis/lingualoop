@@ -101,22 +101,26 @@
     "θ": {
       "word": "thin",
       "gloss": "瘦的",
-      "compare": "/ð/"
+      "compare": "/ð/",
+      "tip": "舌尖轻放在上下齿之间，缓缓送气，喉咙不振动。"
     },
     "ð": {
       "word": "this",
       "gloss": "这个",
-      "compare": "/θ/"
+      "compare": "/θ/",
+      "tip": "舌尖轻放在上下齿之间，送气时让喉咙振动。"
     },
     "s": {
       "word": "see",
       "gloss": "看见",
-      "compare": "/z/"
+      "compare": "/z/",
+      "tip": "舌尖靠近上齿背后的凸起，气流从中间窄缝吹出。"
     },
     "z": {
       "word": "zoo",
       "gloss": "动物园",
-      "compare": "/s/"
+      "compare": "/s/",
+      "tip": "保持 /s/ 的舌位，同时让喉咙振动。"
     }
   }
 }

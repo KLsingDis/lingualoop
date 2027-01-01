@@ -1083,22 +1083,26 @@ const LESSONS = [
       "iː": {
         "word": "sheep",
         "gloss": "绵羊",
-        "compare": "/ɪ/"
+        "compare": "/ɪ/",
+        "tip": "嘴角微展，舌前部抬高，保持平稳发声。"
       },
       "ɪ": {
         "word": "ship",
         "gloss": "船",
-        "compare": "/iː/"
+        "compare": "/iː/",
+        "tip": "嘴角放松，舌位比 /iː/ 略低，短促收音。"
       },
       "e": {
         "word": "bed",
         "gloss": "床",
-        "compare": "/æ/"
+        "compare": "/æ/",
+        "tip": "下巴略放低，舌前部抬起，唇形自然。"
       },
       "æ": {
         "word": "cat",
         "gloss": "猫",
-        "compare": "/e/"
+        "compare": "/e/",
+        "tip": "舌头靠前，嘴比 /e/ 张得更大，听 cat 中间的音。"
       }
     }
   },
@@ -1213,27 +1217,32 @@ const LESSONS = [
       "ɑː": {
         "word": "father",
         "gloss": "父亲",
-        "compare": "/ʌ/"
+        "compare": "/ʌ/",
+        "tip": "下巴放低，舌头往后放，嘴唇不收圆。"
       },
       "ɒ": {
         "word": "hot",
         "gloss": "热的",
-        "compare": "/ɔː/"
+        "compare": "/ɔː/",
+        "tip": "下巴放低，嘴唇稍圆，听 hot 中间的短音。"
       },
       "ɔː": {
         "word": "law",
         "gloss": "法律",
-        "compare": "/ɒ/"
+        "compare": "/ɒ/",
+        "tip": "双唇收圆，舌后部比 /ɒ/ 稍高，保持发声。"
       },
       "ʊ": {
         "word": "foot",
         "gloss": "脚",
-        "compare": "/uː/"
+        "compare": "/uː/",
+        "tip": "嘴唇稍圆但放松，舌位比 /uː/ 略低。"
       },
       "uː": {
         "word": "food",
         "gloss": "食物",
-        "compare": "/ʊ/"
+        "compare": "/ʊ/",
+        "tip": "双唇收圆，舌面抬高，平稳延长。"
       }
     }
   },
@@ -1332,17 +1341,20 @@ const LESSONS = [
       "ʌ": {
         "word": "cup",
         "gloss": "杯子",
-        "compare": "/ɑː/"
+        "compare": "/ɑː/",
+        "tip": "嘴唇放松，下巴稍放低，听 cup 中间的音。"
       },
       "ɜː": {
         "word": "bird",
         "gloss": "鸟",
-        "compare": "/ə/"
+        "compare": "/ə/",
+        "tip": "舌头放在口腔中央，嘴唇放松，保持发声。"
       },
       "ə": {
         "word": "about",
         "gloss": "关于",
-        "compare": "/ɜː/"
+        "compare": "/ɜː/",
+        "tip": "舌头和嘴唇都放松，轻轻带过，听 about 开头的弱音。"
       }
     }
   },
@@ -1449,22 +1461,26 @@ const LESSONS = [
       "eɪ": {
         "word": "day",
         "gloss": "白天",
-        "compare": "/aɪ/"
+        "compare": "/aɪ/",
+        "tip": "从 /e/ 滑向 /ɪ/，下巴稍抬起，一口气读完。"
       },
       "aɪ": {
         "word": "time",
         "gloss": "时间",
-        "compare": "/eɪ/"
+        "compare": "/eɪ/",
+        "tip": "先张大嘴，再滑向 /ɪ/，嘴角微展。"
       },
       "ɔɪ": {
         "word": "boy",
         "gloss": "男孩",
-        "compare": "/ɔː/"
+        "compare": "/ɔː/",
+        "tip": "先收圆嘴唇，再滑向 /ɪ/，嘴角逐渐展开。"
       },
       "əʊ": {
         "word": "go",
         "gloss": "去",
-        "compare": "/aʊ/"
+        "compare": "/aʊ/",
+        "tip": "嘴唇从放松到收圆，连贯滑向 /ʊ/。"
       }
     }
   },
@@ -1571,22 +1587,26 @@ const LESSONS = [
       "aʊ": {
         "word": "now",
         "gloss": "现在",
-        "compare": "/əʊ/"
+        "compare": "/əʊ/",
+        "tip": "先张大嘴，再逐渐收圆双唇，滑向 /ʊ/。"
       },
       "ɪə": {
         "word": "near",
         "gloss": "近的",
-        "compare": "/eə/"
+        "compare": "/eə/",
+        "tip": "从 /ɪ/ 起音，舌头放松滑向口腔中央。"
       },
       "eə": {
         "word": "hair",
         "gloss": "头发",
-        "compare": "/ɪə/"
+        "compare": "/ɪə/",
+        "tip": "从 /e/ 起音，舌头向中间放松，连成一拍。"
       },
       "ʊə": {
         "word": "tour",
         "gloss": "旅行",
-        "compare": "/ʊ/"
+        "compare": "/ʊ/",
+        "tip": "先轻轻收圆嘴唇，再放松滑向 /ə/。"
       }
     }
   },
@@ -1693,22 +1713,26 @@ const LESSONS = [
       "p": {
         "word": "pen",
         "gloss": "笔",
-        "compare": "/b/"
+        "compare": "/b/",
+        "tip": "双唇闭紧再突然放开，感受 pen 开头的气流，别加元音。"
       },
       "b": {
         "word": "bag",
         "gloss": "包",
-        "compare": "/p/"
+        "compare": "/p/",
+        "tip": "双唇合拢再放开，听 bag 开头，送气比 /p/ 弱。"
       },
       "t": {
         "word": "tea",
         "gloss": "茶",
-        "compare": "/d/"
+        "compare": "/d/",
+        "tip": "舌尖抵住上齿背后的凸起再弹开，感受 tea 开头的气流。"
       },
       "d": {
         "word": "dog",
         "gloss": "狗",
-        "compare": "/t/"
+        "compare": "/t/",
+        "tip": "舌尖轻抵上齿背后的凸起再放开，送气比 /t/ 弱。"
       }
     }
   },
@@ -1815,22 +1839,26 @@ const LESSONS = [
       "k": {
         "word": "key",
         "gloss": "钥匙",
-        "compare": "/ɡ/"
+        "compare": "/ɡ/",
+        "tip": "舌后部顶住软腭再放开，听 key 开头的气流。"
       },
       "ɡ": {
         "word": "go",
         "gloss": "去",
-        "compare": "/k/"
+        "compare": "/k/",
+        "tip": "舌后部顶住软腭再放开，送气比 /k/ 弱。"
       },
       "f": {
         "word": "fan",
         "gloss": "风扇",
-        "compare": "/v/"
+        "compare": "/v/",
+        "tip": "上齿轻碰下唇，让气流从缝隙吹出，喉咙不振动。"
       },
       "v": {
         "word": "van",
         "gloss": "厢式车",
-        "compare": "/f/"
+        "compare": "/f/",
+        "tip": "上齿轻碰下唇，保持气流，轻摸喉咙感受振动。"
       }
     }
   },
@@ -1937,22 +1965,26 @@ const LESSONS = [
       "θ": {
         "word": "thin",
         "gloss": "瘦的",
-        "compare": "/ð/"
+        "compare": "/ð/",
+        "tip": "舌尖轻放在上下齿之间，缓缓送气，喉咙不振动。"
       },
       "ð": {
         "word": "this",
         "gloss": "这个",
-        "compare": "/θ/"
+        "compare": "/θ/",
+        "tip": "舌尖轻放在上下齿之间，送气时让喉咙振动。"
       },
       "s": {
         "word": "see",
         "gloss": "看见",
-        "compare": "/z/"
+        "compare": "/z/",
+        "tip": "舌尖靠近上齿背后的凸起，气流从中间窄缝吹出。"
       },
       "z": {
         "word": "zoo",
         "gloss": "动物园",
-        "compare": "/s/"
+        "compare": "/s/",
+        "tip": "保持 /s/ 的舌位，同时让喉咙振动。"
       }
     }
   },
@@ -2051,17 +2083,20 @@ const LESSONS = [
       "ʃ": {
         "word": "shoe",
         "gloss": "鞋",
-        "compare": "/ʒ/"
+        "compare": "/ʒ/",
+        "tip": "双唇略向前，舌头比 /s/ 稍靠后，持续送气。"
       },
       "ʒ": {
         "word": "vision",
         "gloss": "视力",
-        "compare": "/ʃ/"
+        "compare": "/ʃ/",
+        "tip": "保持 /ʃ/ 的口型，让喉咙振动，听 vision 中间的音。"
       },
       "h": {
         "word": "hat",
         "gloss": "帽子",
-        "compare": "/f/"
+        "compare": "/f/",
+        "tip": "嘴巴放松，像呵气一样轻轻呼气，接上 hat 的元音。"
       }
     }
   },
@@ -2176,27 +2211,32 @@ const LESSONS = [
       "tʃ": {
         "word": "chair",
         "gloss": "椅子",
-        "compare": "/dʒ/"
+        "compare": "/dʒ/",
+        "tip": "舌头先抵住上齿后方，再放开送出 /ʃ/，连成一个音。"
       },
       "dʒ": {
         "word": "jam",
         "gloss": "果酱",
-        "compare": "/tʃ/"
+        "compare": "/tʃ/",
+        "tip": "保持 /tʃ/ 的动作，减弱送气，听 jam 开头的浊音。"
       },
       "m": {
         "word": "man",
         "gloss": "男人",
-        "compare": "/n/"
+        "compare": "/n/",
+        "tip": "双唇闭合，气流从鼻腔出来，感受鼻子的振动。"
       },
       "n": {
         "word": "net",
         "gloss": "网",
-        "compare": "/ŋ/"
+        "compare": "/ŋ/",
+        "tip": "舌尖抵住上齿背后的凸起，双唇分开，用鼻腔发声。"
       },
       "ŋ": {
         "word": "sing",
         "gloss": "唱歌",
-        "compare": "/n/"
+        "compare": "/n/",
+        "tip": "舌尖放松，舌后部抬起堵住口腔，听 sing 末尾，别再加 /ɡ/。"
       }
     }
   },
@@ -2303,22 +2343,26 @@ const LESSONS = [
       "l": {
         "word": "leaf",
         "gloss": "叶子",
-        "compare": "/r/"
+        "compare": "/r/",
+        "tip": "舌尖抵住上齿背后的凸起，让气流从舌头两侧通过。"
       },
       "r": {
         "word": "red",
         "gloss": "红色",
-        "compare": "/l/"
+        "compare": "/l/",
+        "tip": "舌尖抬起但不碰上腭，嘴唇略向前，听 red 开头。"
       },
       "j": {
         "word": "yes",
         "gloss": "是",
-        "compare": "/w/"
+        "compare": "/w/",
+        "tip": "舌前部靠近硬腭，迅速滑向后面的元音，听 yes 开头。"
       },
       "w": {
         "word": "wet",
         "gloss": "湿的",
-        "compare": "/j/"
+        "compare": "/j/",
+        "tip": "先收圆嘴唇，再迅速打开接后面的元音，听 wet 开头。"
       }
     }
   },

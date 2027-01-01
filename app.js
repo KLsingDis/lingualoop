@@ -196,7 +196,7 @@ function render() {
   if (card) {
     const { locale, text } = pronunciation(card);
     const local = Object.hasOwn(library[locale] ?? {}, text);
-    $('#speak').title = local ? '播放本地 AI 合成发音' : '播放系统合成发音';
+    $('#speak').title = local ? '播放本地合成发音' : '播放系统合成发音';
     $('#speak').setAttribute('aria-label', $('#speak').title);
   }
   $('#show').hidden = !card || stage === 'copy';
@@ -256,7 +256,8 @@ function speak() {
   // 同音假名加读例词，避免仅凭相同的声音猜写法。
   const info = soundCards.get(card.id)?.unit.sounds?.[card.answer];
   const cue = info && /^[おをじぢずづオヲジヂズヅ]$/.test(text) ? [text, info.word] : text;
-  voice.play(locale, cue);
+  voice.play(locale, soundCards.get(card.id)?.unit.track === 'ipa'
+    ? Voice.demo(text, info?.word, stage === 'copy') : cue);
 }
 
 function playText(text, done) {

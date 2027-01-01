@@ -101,22 +101,26 @@
     "k": {
       "word": "key",
       "gloss": "钥匙",
-      "compare": "/ɡ/"
+      "compare": "/ɡ/",
+      "tip": "舌后部顶住软腭再放开，听 key 开头的气流。"
     },
     "ɡ": {
       "word": "go",
       "gloss": "去",
-      "compare": "/k/"
+      "compare": "/k/",
+      "tip": "舌后部顶住软腭再放开，送气比 /k/ 弱。"
     },
     "f": {
       "word": "fan",
       "gloss": "风扇",
-      "compare": "/v/"
+      "compare": "/v/",
+      "tip": "上齿轻碰下唇，让气流从缝隙吹出，喉咙不振动。"
     },
     "v": {
       "word": "van",
       "gloss": "厢式车",
-      "compare": "/f/"
+      "compare": "/f/",
+      "tip": "上齿轻碰下唇，保持气流，轻摸喉咙感受振动。"
     }
   }
 }

@@ -101,22 +101,26 @@
     "eɪ": {
       "word": "day",
       "gloss": "白天",
-      "compare": "/aɪ/"
+      "compare": "/aɪ/",
+      "tip": "从 /e/ 滑向 /ɪ/，下巴稍抬起，一口气读完。"
     },
     "aɪ": {
       "word": "time",
       "gloss": "时间",
-      "compare": "/eɪ/"
+      "compare": "/eɪ/",
+      "tip": "先张大嘴，再滑向 /ɪ/，嘴角微展。"
     },
     "ɔɪ": {
       "word": "boy",
       "gloss": "男孩",
-      "compare": "/ɔː/"
+      "compare": "/ɔː/",
+      "tip": "先收圆嘴唇，再滑向 /ɪ/，嘴角逐渐展开。"
     },
     "əʊ": {
       "word": "go",
       "gloss": "去",
-      "compare": "/aʊ/"
+      "compare": "/aʊ/",
+      "tip": "嘴唇从放松到收圆，连贯滑向 /ʊ/。"
     }
   }
 }

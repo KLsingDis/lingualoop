@@ -68,9 +68,9 @@
 
 ## 零基础发音素材
 
-课程的 sounds 字段按必背符号列出例词、中文义和对照音。修改 lessons/*.json 后运行课程生成器。英语发音表 tools/english-sounds.json 按顺序分配文件编号，每项依次为模型音素、最短帧数、左右裁切偏移。调整顺序后要重建英语音频和索引。
+课程的 sounds 字段按必背符号列出例词、中文义和对照音。修改 lessons/*.json 后运行课程生成器。英语发音表 tools/english-sounds.json 按顺序分配文件编号，单音字符串是 eSpeak NG 音素，例词数组依次为模型音素、最短帧数、左右裁切偏移。调整顺序后要重建英语音频和索引。
 
-本地重建需 Python、NumPy、FFmpeg，英语另需 onnx 和 onnxruntime，日语需 voicevox_core 0.17.3。准备 Kokoro-82M 量化 ONNX（须包含 /encoder/Gather_output_0 时长节点）、对应词表和 bf_emma 权重，以及 VOICEVOX 运行库、Open JTalk 词典与四国めたん模型（风格 2）。在项目根目录将下列参数替换为本机路径，缓存使用空目录。
+本地重建需 Python、NumPy、FFmpeg，英语另需 espeakng-loader 0.2.4、onnx 和 onnxruntime，日语需 voicevox_core 0.17.3。准备 Kokoro-82M 量化 ONNX（须包含 /encoder/Gather_output_0 时长节点）、对应词表和 bf_emma 权重，以及 VOICEVOX 运行库、Open JTalk 词典与四国めたん模型（风格 2）。在项目根目录将下列参数替换为本机路径，缓存使用空目录。
 
 ```sh
 python tools/build-english-sounds.py model_quantized.onnx config.json bf_emma.pt cache

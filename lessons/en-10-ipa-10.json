@@ -109,27 +109,32 @@
     "tʃ": {
       "word": "chair",
       "gloss": "椅子",
-      "compare": "/dʒ/"
+      "compare": "/dʒ/",
+      "tip": "舌头先抵住上齿后方，再放开送出 /ʃ/，连成一个音。"
     },
     "dʒ": {
       "word": "jam",
       "gloss": "果酱",
-      "compare": "/tʃ/"
+      "compare": "/tʃ/",
+      "tip": "保持 /tʃ/ 的动作，减弱送气，听 jam 开头的浊音。"
     },
     "m": {
       "word": "man",
       "gloss": "男人",
-      "compare": "/n/"
+      "compare": "/n/",
+      "tip": "双唇闭合，气流从鼻腔出来，感受鼻子的振动。"
     },
     "n": {
       "word": "net",
       "gloss": "网",
-      "compare": "/ŋ/"
+      "compare": "/ŋ/",
+      "tip": "舌尖抵住上齿背后的凸起，双唇分开，用鼻腔发声。"
     },
     "ŋ": {
       "word": "sing",
       "gloss": "唱歌",
-      "compare": "/n/"
+      "compare": "/n/",
+      "tip": "舌尖放松，舌后部抬起堵住口腔，听 sing 末尾，别再加 /ɡ/。"
     }
   }
 }

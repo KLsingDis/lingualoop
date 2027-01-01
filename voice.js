@@ -1,6 +1,10 @@
 'use strict';
 
 const Voice = {
+  demo(symbol, word, reveal) {
+    if (!/^\/.+\/$/.test(symbol)) return symbol;
+    return reveal && word ? [symbol, word, symbol] : [symbol, symbol];
+  },
   create(env, library, warn) {
     let current;
     function stop() {

@@ -109,27 +109,32 @@
     "ɑː": {
       "word": "father",
       "gloss": "父亲",
-      "compare": "/ʌ/"
+      "compare": "/ʌ/",
+      "tip": "下巴放低，舌头往后放，嘴唇不收圆。"
     },
     "ɒ": {
       "word": "hot",
       "gloss": "热的",
-      "compare": "/ɔː/"
+      "compare": "/ɔː/",
+      "tip": "下巴放低，嘴唇稍圆，听 hot 中间的短音。"
     },
     "ɔː": {
       "word": "law",
       "gloss": "法律",
-      "compare": "/ɒ/"
+      "compare": "/ɒ/",
+      "tip": "双唇收圆，舌后部比 /ɒ/ 稍高，保持发声。"
     },
     "ʊ": {
       "word": "foot",
       "gloss": "脚",
-      "compare": "/uː/"
+      "compare": "/uː/",
+      "tip": "嘴唇稍圆但放松，舌位比 /uː/ 略低。"
     },
     "uː": {
       "word": "food",
       "gloss": "食物",
-      "compare": "/ʊ/"
+      "compare": "/ʊ/",
+      "tip": "双唇收圆，舌面抬高，平稳延长。"
     }
   }
 }

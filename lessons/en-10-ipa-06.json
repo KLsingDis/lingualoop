@@ -101,22 +101,26 @@
     "p": {
       "word": "pen",
       "gloss": "笔",
-      "compare": "/b/"
+      "compare": "/b/",
+      "tip": "双唇闭紧再突然放开，感受 pen 开头的气流，别加元音。"
     },
     "b": {
       "word": "bag",
       "gloss": "包",
-      "compare": "/p/"
+      "compare": "/p/",
+      "tip": "双唇合拢再放开，听 bag 开头，送气比 /p/ 弱。"
     },
     "t": {
       "word": "tea",
       "gloss": "茶",
-      "compare": "/d/"
+      "compare": "/d/",
+      "tip": "舌尖抵住上齿背后的凸起再弹开，感受 tea 开头的气流。"
     },
     "d": {
       "word": "dog",
       "gloss": "狗",
-      "compare": "/t/"
+      "compare": "/t/",
+      "tip": "舌尖轻抵上齿背后的凸起再放开，送气比 /t/ 弱。"
     }
   }
 }

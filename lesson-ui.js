@@ -29,9 +29,14 @@ const LessonUI = (() => {
 
   function soundPractice(parent, unit, symbol, reveal) {
     const info = unit.sounds?.[unit.lang === 'ja' ? symbol : symbol.slice(1, -1)];
+    if (reveal && info?.tip) add(parent, 'p', symbol + '　' + info.tip);
     const controls = add(parent, 'div', '', 'options sound-controls');
+    if (unit.track === 'ipa' && reveal && info) {
+      button(controls, '跟读示范', () => playSound(unit, Voice.demo(symbol, info.word, true)));
+      button(controls, '只听单音', () => playSound(unit, symbol));
+    }
     button(controls, '慢放 0.75×', () => playSound(unit, symbol, {rate: 0.75}));
-    button(controls, '连听 3 次', () => playSound(unit, symbol, {repeat: 3}));
+    button(controls, unit.track === 'ipa' ? '连听 3 组' : '连听 3 次', () => playSound(unit, symbol, {repeat: 3}));
     button(controls, '停止', () => voice.stop(), 'link');
     if (reveal && info) {
       button(controls, '例词 · ' + info.word + '　' + info.gloss, () => playSound(unit, info.word));
@@ -53,7 +58,8 @@ const LessonUI = (() => {
       function select(i) {
         detail.replaceChildren();
         [...controls.children].forEach((b, k) => b.setAttribute('aria-pressed', String(i === k)));
-        playSound(unit, symbols[i]);
+        const symbol = symbols[i];
+        playSound(unit, Voice.demo(symbol, unit.sounds[unit.phrases[i][0]].word, true));
         soundPractice(detail, unit, symbols[i], true);
       }
       symbols.forEach((symbol, i) => button(controls, symbol, () => select(i)));
@@ -81,7 +87,7 @@ const LessonUI = (() => {
     }
     if (['ipa', 'hiragana', 'katakana', 'kanaPlus'].includes(selectedTrack)) {
       add(root, 'p', selectedTrack === 'ipa'
-        ? '英式 AI 合成示范 · 短促辅音请结合例词听，口音可能有差异。'
+        ? '点音标，听「单音 → 例词 → 单音」，在停顿时跟读。爆破音和破擦音每组示范三遍。单音由 eSpeak NG 合成，例词使用英式 AI 语音。'
         : 'VOICEVOX:四国めたん · 平片假名共用读音。对照项可包含练习音节。', 'sound-note');
     }
     const day = Study.dayKey();

@@ -93,17 +93,20 @@
     "ʃ": {
       "word": "shoe",
       "gloss": "鞋",
-      "compare": "/ʒ/"
+      "compare": "/ʒ/",
+      "tip": "双唇略向前，舌头比 /s/ 稍靠后，持续送气。"
     },
     "ʒ": {
       "word": "vision",
       "gloss": "视力",
-      "compare": "/ʃ/"
+      "compare": "/ʃ/",
+      "tip": "保持 /ʃ/ 的口型，让喉咙振动，听 vision 中间的音。"
     },
     "h": {
       "word": "hat",
       "gloss": "帽子",
-      "compare": "/f/"
+      "compare": "/f/",
+      "tip": "嘴巴放松，像呵气一样轻轻呼气，接上 hat 的元音。"
     }
   }
 }

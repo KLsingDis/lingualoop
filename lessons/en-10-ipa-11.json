@@ -101,22 +101,26 @@
     "l": {
       "word": "leaf",
       "gloss": "叶子",
-      "compare": "/r/"
+      "compare": "/r/",
+      "tip": "舌尖抵住上齿背后的凸起，让气流从舌头两侧通过。"
     },
     "r": {
       "word": "red",
       "gloss": "红色",
-      "compare": "/l/"
+      "compare": "/l/",
+      "tip": "舌尖抬起但不碰上腭，嘴唇略向前，听 red 开头。"
     },
     "j": {
       "word": "yes",
       "gloss": "是",
-      "compare": "/w/"
+      "compare": "/w/",
+      "tip": "舌前部靠近硬腭，迅速滑向后面的元音，听 yes 开头。"
     },
     "w": {
       "word": "wet",
       "gloss": "湿的",
-      "compare": "/j/"
+      "compare": "/j/",
+      "tip": "先收圆嘴唇，再迅速打开接后面的元音，听 wet 开头。"
     }
   }
 }

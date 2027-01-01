@@ -1,4 +1,5 @@
 """为英式音素和例词生成本地发音。只在内存中读取模型的逐音素时长。"""
+import ctypes as ct
 import json
 import subprocess
 import sys
@@ -41,10 +42,65 @@ session = ort.InferenceSession(model.SerializeToString(), options)
 table = json.loads((ROOT / 'tools/english-sounds.json').read_text(encoding='utf8'))
 
 
+# 单音使用显式音素输入，避免短文本模型补出多余的音节。
+if len(sys.argv) > 5:
+    sys.path.append(sys.argv[5])
+import espeakng_loader as loader
+
+engine = ct.CDLL(loader.get_library_path())
+rate = engine.espeak_Initialize(2, 0, bytes(Path(loader.get_data_path()).parent), 0)
+if rate <= 0 or engine.espeak_SetVoiceByName(b'en') != 0:
+    raise RuntimeError('英式音素引擎初始化失败')
+engine.espeak_SetParameter(1, 86, 0)
+chunks = []
+
+
+@ct.CFUNCTYPE(ct.c_int, ct.POINTER(ct.c_short), ct.c_int, ct.c_void_p)
+def capture(samples, count, events):
+    if samples and count:
+        chunks.append(ct.string_at(samples, count * 2))
+    return 0
+
+
+engine.espeak_SetSynthCallback(capture)
+
+
+def phoneme(key, phones):
+    chunks.clear()
+    text = ('[[_: ' + phones + ']]').encode('ascii')
+    if engine.espeak_Synth(text, len(text) + 1, 0, 1, 0, 0x101, None, None):
+        raise RuntimeError(key)
+    raw = np.frombuffer(b''.join(chunks), '<i2').astype(float)
+    active = np.flatnonzero(np.abs(raw) > 100)
+    sound = raw[max(0, active[0] - 100):active[-1] + 100]
+    # 浊塞音需要后接音才能触发释放，仅留起音。
+    if phones in ('b@', 'd@', 'g@', 'dZ@'):
+        sound = sound[:int(rate * (.14 if phones == 'dZ@' else .085))]
+    return sound
+
+
+def encode(index, key, sample, hz):
+    if len(sample) < 480 or not np.isfinite(sample).all() or max(abs(sample)) < .001:
+        raise ValueError(key)
+    sample[:48] *= np.linspace(0, 1, 48)
+    sample[-220:] *= np.linspace(1, 0, 220)
+    # 按发声段均方根校准音量，软限幅保留峰值余量。
+    level = np.sqrt(np.mean(sample**2))
+    gain = .25 if key in ('/s/', '/ʃ/', '/f/', '/θ/', '/h/') else .31
+    sample = .89 * np.tanh(sample * (gain / level))
+    if key in ('/p/', '/b/', '/t/', '/d/', '/k/', '/ɡ/', '/tʃ/', '/dʒ/'):
+        # 塞音与塞擦音间隔示范三遍，避免人为拖长爆破声。
+        gap = np.zeros(int(hz * .39))
+        sample = np.concatenate([sample, gap, sample, gap, sample])
+    out = np.pad(sample, (int(hz * .18), int(hz * .52)))
+    target = OUT / f'en-{index:03}.mp3'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(hz), '-i', '-',
+                    '-ar', '24000', '-b:a', '96k', str(target)], input=out.astype('<f4').tobytes(), check=True)
+
+
 def synthesize(job):
     index, (key, (phones, length, left, right)) = job
     cache = CACHE / f'en-{index}.npz'
-    target = OUT / f'en-{index:03}.mp3'
     prefix = 'wˈɜːd. '
     ids = [vocab[c] for c in prefix + phones + '. wˈɜːd.']
     a = 1 + len(prefix)
@@ -72,15 +128,15 @@ def synthesize(job):
     start = int((dur[:a].sum() + left) * 600)
     end = int((dur[:b].sum() + right) * 600)
     sample = wave.flatten()[start:end]
-    if len(sample) < 480 or not np.isfinite(sample).all() or max(abs(sample)) < .001:
-        raise ValueError(key)
-    sample[:96] *= np.linspace(0, 1, 96)
-    sample[-180:] *= np.linspace(1, 0, 180)
-    out = np.pad(sample * (.79 / max(abs(sample))), (1440, 3600))
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-i', '-',
-                    '-b:a', '96k', str(target)], input=out.astype('<f4').tobytes(), check=True)
-    print(index, key, len(sample) / 24000, flush=True)
+    encode(index, key, sample, 24000)
 
 
+# eSpeak NG 使用共享回调，必须依序生成单音。
 with ThreadPoolExecutor(4) as pool:
-    list(pool.map(synthesize, enumerate(table.items())))
+    words = []
+    for index, (key, entry) in enumerate(table.items()):
+        if key.startswith('/'):
+            encode(index, key, phoneme(key, entry), rate)
+        else:
+            words.append((index, (key, entry)))
+    list(pool.map(synthesize, words))

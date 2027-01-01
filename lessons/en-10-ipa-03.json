@@ -93,17 +93,20 @@
     "ʌ": {
       "word": "cup",
       "gloss": "杯子",
-      "compare": "/ɑː/"
+      "compare": "/ɑː/",
+      "tip": "嘴唇放松，下巴稍放低，听 cup 中间的音。"
     },
     "ɜː": {
       "word": "bird",
       "gloss": "鸟",
-      "compare": "/ə/"
+      "compare": "/ə/",
+      "tip": "舌头放在口腔中央，嘴唇放松，保持发声。"
     },
     "ə": {
       "word": "about",
       "gloss": "关于",
-      "compare": "/ɜː/"
+      "compare": "/ɜː/",
+      "tip": "舌头和嘴唇都放松，轻轻带过，听 about 开头的弱音。"
     }
   }
 }

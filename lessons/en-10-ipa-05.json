@@ -101,22 +101,26 @@
     "aʊ": {
       "word": "now",
       "gloss": "现在",
-      "compare": "/əʊ/"
+      "compare": "/əʊ/",
+      "tip": "先张大嘴，再逐渐收圆双唇，滑向 /ʊ/。"
     },
     "ɪə": {
       "word": "near",
       "gloss": "近的",
-      "compare": "/eə/"
+      "compare": "/eə/",
+      "tip": "从 /ɪ/ 起音，舌头放松滑向口腔中央。"
     },
     "eə": {
       "word": "hair",
       "gloss": "头发",
-      "compare": "/ɪə/"
+      "compare": "/ɪə/",
+      "tip": "从 /e/ 起音，舌头向中间放松，连成一拍。"
     },
     "ʊə": {
       "word": "tour",
       "gloss": "旅行",
-      "compare": "/ʊ/"
+      "compare": "/ʊ/",
+      "tip": "先轻轻收圆嘴唇，再放松滑向 /ə/。"
     }
   }
 }

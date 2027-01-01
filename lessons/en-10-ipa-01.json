@@ -101,22 +101,26 @@
     "iː": {
       "word": "sheep",
       "gloss": "绵羊",
-      "compare": "/ɪ/"
+      "compare": "/ɪ/",
+      "tip": "嘴角微展，舌前部抬高，保持平稳发声。"
     },
     "ɪ": {
       "word": "ship",
       "gloss": "船",
-      "compare": "/iː/"
+      "compare": "/iː/",
+      "tip": "嘴角放松，舌位比 /iː/ 略低，短促收音。"
     },
     "e": {
       "word": "bed",
       "gloss": "床",
-      "compare": "/æ/"
+      "compare": "/æ/",
+      "tip": "下巴略放低，舌前部抬起，唇形自然。"
     },
     "æ": {
       "word": "cat",
       "gloss": "猫",
-      "compare": "/e/"
+      "compare": "/e/",
+      "tip": "舌头靠前，嘴比 /e/ 张得更大，听 cat 中间的音。"
     }
   }
 }
