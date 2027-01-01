@@ -1,0 +1,100 @@
+{
+  "license": "原创 · MIT",
+  "id": "en-10-ipa-07",
+  "lang": "en",
+  "track": "ipa",
+  "level": "零基础",
+  "title": "英式教学音标 · k ɡ f v",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "k",
+      "英式教学音标 · key"
+    ],
+    [
+      "ɡ",
+      "英式教学音标 · go"
+    ],
+    [
+      "f",
+      "英式教学音标 · fan"
+    ],
+    [
+      "v",
+      "英式教学音标 · van"
+    ]
+  ],
+  "example": "k key · ɡ go · f fan · v van",
+  "exampleAudio": "key, go, fan, van",
+  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+  "practice": {
+    "listen": {
+      "source": "key",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "k",
+        "ɡ",
+        "f",
+        "v"
+      ],
+      "answer": "k"
+    },
+    "read": {
+      "source": "go",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "k",
+        "ɡ",
+        "f",
+        "v"
+      ],
+      "answer": "ɡ"
+    },
+    "speak": {
+      "prompt": "读出 key、go",
+      "model": "key、go",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 go 配对的英式教学音标。",
+      "answers": [
+        "ɡ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "go",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "k",
+        "ɡ",
+        "f",
+        "v"
+      ],
+      "answer": "ɡ"
+    },
+    "read": {
+      "source": "fan",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "k",
+        "ɡ",
+        "f",
+        "v"
+      ],
+      "answer": "f"
+    },
+    "speak": {
+      "prompt": "读出 go、fan",
+      "model": "go、fan",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 fan 配对的英式教学音标。",
+      "answers": [
+        "f"
+      ]
+    }
+  }
+}

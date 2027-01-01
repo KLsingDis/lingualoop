@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-hiragana-03",
+  "lang": "ja",
+  "track": "hiragana",
+  "level": "零基础",
+  "title": "平假名 · さ し す せ そ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "さ",
+      "平假名 · sa"
+    ],
+    [
+      "し",
+      "平假名 · shi"
+    ],
+    [
+      "す",
+      "平假名 · su"
+    ],
+    [
+      "せ",
+      "平假名 · se"
+    ],
+    [
+      "そ",
+      "平假名 · so"
+    ]
+  ],
+  "example": "さ sa · し shi · す su · せ se · そ so",
+  "exampleAudio": "さ、し、す、せ、そ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "さ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "さ",
+        "し",
+        "す",
+        "せ",
+        "そ"
+      ],
+      "answer": "さ"
+    },
+    "read": {
+      "source": "し",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "sa",
+        "shi",
+        "su",
+        "se",
+        "so"
+      ],
+      "answer": "shi"
+    },
+    "speak": {
+      "prompt": "读出 さ、し",
+      "model": "さ、し",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 shi 配对的平假名。",
+      "answers": [
+        "し"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "し",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "さ",
+        "し",
+        "す",
+        "せ",
+        "そ"
+      ],
+      "answer": "し"
+    },
+    "read": {
+      "source": "す",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "sa",
+        "shi",
+        "su",
+        "se",
+        "so"
+      ],
+      "answer": "su"
+    },
+    "speak": {
+      "prompt": "读出 し、す",
+      "model": "し、す",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 su 配对的平假名。",
+      "answers": [
+        "す"
+      ]
+    }
+  }
+}

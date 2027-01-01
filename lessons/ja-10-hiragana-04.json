@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-hiragana-04",
+  "lang": "ja",
+  "track": "hiragana",
+  "level": "零基础",
+  "title": "平假名 · た ち つ て と",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "た",
+      "平假名 · ta"
+    ],
+    [
+      "ち",
+      "平假名 · chi"
+    ],
+    [
+      "つ",
+      "平假名 · tsu"
+    ],
+    [
+      "て",
+      "平假名 · te"
+    ],
+    [
+      "と",
+      "平假名 · to"
+    ]
+  ],
+  "example": "た ta · ち chi · つ tsu · て te · と to",
+  "exampleAudio": "た、ち、つ、て、と",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "た",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "た",
+        "ち",
+        "つ",
+        "て",
+        "と"
+      ],
+      "answer": "た"
+    },
+    "read": {
+      "source": "ち",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ta",
+        "chi",
+        "tsu",
+        "te",
+        "to"
+      ],
+      "answer": "chi"
+    },
+    "speak": {
+      "prompt": "读出 た、ち",
+      "model": "た、ち",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 chi 配对的平假名。",
+      "answers": [
+        "ち"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ち",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "た",
+        "ち",
+        "つ",
+        "て",
+        "と"
+      ],
+      "answer": "ち"
+    },
+    "read": {
+      "source": "つ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ta",
+        "chi",
+        "tsu",
+        "te",
+        "to"
+      ],
+      "answer": "tsu"
+    },
+    "speak": {
+      "prompt": "读出 ち、つ",
+      "model": "ち、つ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 tsu 配对的平假名。",
+      "answers": [
+        "つ"
+      ]
+    }
+  }
+}

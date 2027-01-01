@@ -1,0 +1,102 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-05-booking",
+  "title": "预约和改期",
+  "goal": "从电话留言中找出空档，预约并确认改期。",
+  "phrases": [
+    [
+      "appointment",
+      "预约"
+    ],
+    [
+      "available",
+      "有空的"
+    ],
+    [
+      "on Monday",
+      "在周一"
+    ],
+    [
+      "on Friday",
+      "在周五"
+    ],
+    [
+      "at ten",
+      "在十点"
+    ]
+  ],
+  "example": "Is ten on Monday available? — 周一十点有空吗？",
+  "tip": "十点用 at ten，星期用 on。先用 Is ... available? 问空档，再用 I can come ... 确认。",
+  "practice": {
+    "listen": {
+      "source": "Monday at ten is full. We have an opening at eleven on Monday.",
+      "prompt": "周一还能约几点？",
+      "options": [
+        "九点",
+        "十点",
+        "十一点"
+      ],
+      "answer": "十一点"
+    },
+    "speak": {
+      "prompt": "给理发店打电话，问周五十点还有没有空位。",
+      "model": "Is ten on Friday available?",
+      "criteria": "说出周五和十点，问能否预约。"
+    },
+    "read": {
+      "source": "Booking confirmed: Friday, 10 am. Please arrive at 9:50 am.",
+      "prompt": "预约正式开始的时间是几点？",
+      "options": [
+        "九点五十",
+        "十点",
+        "十点五十"
+      ],
+      "answer": "十点"
+    },
+    "write": {
+      "prompt": "给前台写“我周一十点能来”，用 I can come 开头。",
+      "answers": [
+        "I can come at ten on Monday.",
+        "I can come on Monday at ten.",
+        "I can come at 10 on Monday.",
+        "I can come on Monday at 10."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Your appointment has moved from Monday to Friday. The time is still ten.",
+      "prompt": "新预约在哪天？",
+      "options": [
+        "周五",
+        "周一",
+        "周三"
+      ],
+      "answer": "周五"
+    },
+    "speak": {
+      "prompt": "原定周一的预约有冲突，问能否改到周五。",
+      "model": "Can I move my appointment from Monday to Friday?",
+      "criteria": "说清原来和希望改到的日期。"
+    },
+    "read": {
+      "source": "Friday: 9 am taken · 10 am taken · 11 am free",
+      "prompt": "周五可以预约哪个时段？",
+      "options": [
+        "九点",
+        "十一点",
+        "十点"
+      ],
+      "answer": "十一点"
+    },
+    "write": {
+      "prompt": "用 Can I move 开头，问能否把我的预约改到周五。",
+      "answers": [
+        "Can I move my appointment to Friday?",
+        "Can I move my appointment to this Friday?"
+      ]
+    }
+  }
+}

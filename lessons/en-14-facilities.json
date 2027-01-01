@@ -1,0 +1,93 @@
+{
+  "id": "en-14-facilities",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "phrases": [
+    [
+      "elevator",
+      "电梯"
+    ],
+    [
+      "stairs",
+      "楼梯"
+    ],
+    [
+      "next to",
+      "紧挨着"
+    ]
+  ],
+  "example": "Is there an elevator here? — 这里有电梯吗？",
+  "title": "找电梯和楼梯",
+  "goal": "听清设施位置，询问附近有没有电梯或楼梯。",
+  "tip": "问有没有一部电梯用 Is there an elevator? 问楼梯用 Are there any stairs? 把 elevator 换成 exit，再把一个出口改成两个出口，分别说和写。",
+  "practice": {
+    "listen": {
+      "source": "The elevator is next to the bank. The stairs are near the exit.",
+      "prompt": "电梯紧挨着哪里？",
+      "options": [
+        "出口",
+        "银行",
+        "咖啡馆"
+      ],
+      "answer": "银行"
+    },
+    "speak": {
+      "prompt": "向工作人员询问出口附近有没有电梯。",
+      "model": "Is there an elevator near the exit?",
+      "criteria": "问的是有没有电梯，限定出口附近。"
+    },
+    "read": {
+      "source": "Map update: The stairs are next to the shop. The elevator is opposite the shop.",
+      "prompt": "商店紧挨着什么？",
+      "options": [
+        "楼梯",
+        "电梯",
+        "出口"
+      ],
+      "answer": "楼梯"
+    },
+    "write": {
+      "prompt": "给同伴发消息，问这里有没有出口，用 Is there、an exit 和 here。",
+      "answers": [
+        "Is there an exit here?",
+        "Is there an exit here, please?",
+        "Is there an exit here please?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "There are two exits by the cafe and one by the bank.",
+      "prompt": "咖啡馆旁有几个出口？",
+      "options": [
+        "一个",
+        "三个",
+        "两个"
+      ],
+      "answer": "两个"
+    },
+    "speak": {
+      "prompt": "问工作人员咖啡馆附近有没有楼梯。",
+      "model": "Are there any stairs near the cafe?",
+      "criteria": "用复数提问，说清咖啡馆附近。"
+    },
+    "read": {
+      "source": "West hall: one elevator and two exits. East hall: two elevators and one exit.",
+      "prompt": "哪个大厅有两部电梯？",
+      "options": [
+        "西厅",
+        "东厅",
+        "两边都有"
+      ],
+      "answer": "东厅"
+    },
+    "write": {
+      "prompt": "给同伴发消息，问这里是否有两个出口。用 Are there、two 或 2 和 here。",
+      "answers": [
+        "Are there two exits here?",
+        "Are there 2 exits here?"
+      ]
+    }
+  }
+}

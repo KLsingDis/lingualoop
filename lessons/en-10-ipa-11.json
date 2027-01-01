@@ -1,0 +1,100 @@
+{
+  "license": "原创 · MIT",
+  "id": "en-10-ipa-11",
+  "lang": "en",
+  "track": "ipa",
+  "level": "零基础",
+  "title": "英式教学音标 · l r j w",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "l",
+      "英式教学音标 · leaf"
+    ],
+    [
+      "r",
+      "英式教学音标 · red"
+    ],
+    [
+      "j",
+      "英式教学音标 · yes"
+    ],
+    [
+      "w",
+      "英式教学音标 · wet"
+    ]
+  ],
+  "example": "l leaf · r red · j yes · w wet",
+  "exampleAudio": "leaf, red, yes, wet",
+  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+  "practice": {
+    "listen": {
+      "source": "leaf",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "l",
+        "r",
+        "j",
+        "w"
+      ],
+      "answer": "l"
+    },
+    "read": {
+      "source": "red",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "l",
+        "r",
+        "j",
+        "w"
+      ],
+      "answer": "r"
+    },
+    "speak": {
+      "prompt": "读出 leaf、red",
+      "model": "leaf、red",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 red 配对的英式教学音标。",
+      "answers": [
+        "r"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "red",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "l",
+        "r",
+        "j",
+        "w"
+      ],
+      "answer": "r"
+    },
+    "read": {
+      "source": "yes",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "l",
+        "r",
+        "j",
+        "w"
+      ],
+      "answer": "j"
+    },
+    "speak": {
+      "prompt": "读出 red、yes",
+      "model": "red、yes",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 yes 配对的英式教学音标。",
+      "answers": [
+        "j"
+      ]
+    }
+  }
+}

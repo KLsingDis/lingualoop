@@ -1,0 +1,96 @@
+{
+  "id": "en-12-repeat",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "phrases": [
+    [
+      "again",
+      "再一次"
+    ],
+    [
+      "slowly",
+      "慢慢地"
+    ],
+    [
+      "room number",
+      "房间号"
+    ]
+  ],
+  "example": "Could you say that again? — 能再说一遍吗？",
+  "title": "没听清时请求重复",
+  "goal": "分辨易混数字，请对方重复或放慢语速。",
+  "tip": "Could you 后接动词原形。say that again 是再说一次，speak more slowly 是放慢语速。试着把 say 换成 repeat，去掉多余的 again，再手写请求。",
+  "practice": {
+    "listen": {
+      "source": "Room thirteen, not thirty. That's one three.",
+      "prompt": "最终确认的房间号是多少？",
+      "options": [
+        "30",
+        "13",
+        "31"
+      ],
+      "answer": "13"
+    },
+    "speak": {
+      "prompt": "向前台请求再说一次房间号。",
+      "model": "Could you say the room number again?",
+      "criteria": "明确说出房间号这个对象和重复请求。"
+    },
+    "read": {
+      "source": "The class is in room 14. Room 40 is for lunch.",
+      "prompt": "上课去几号房？",
+      "options": [
+        "40",
+        "41",
+        "14"
+      ],
+      "answer": "14"
+    },
+    "write": {
+      "prompt": "给前台打字请求重复房间号。用 Could you、repeat 和 the room number。",
+      "answers": [
+        "Could you repeat the room number?",
+        "Could you please repeat the room number?",
+        "Could you repeat the room number, please?",
+        "Could you repeat the room number please?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "We were in room sixteen. Now we're in room sixty.",
+      "prompt": "现在在哪个房间？",
+      "options": [
+        "60",
+        "16",
+        "6"
+      ],
+      "answer": "60"
+    },
+    "speak": {
+      "prompt": "电话里对方说得太快，请礼貌地让对方放慢语速。",
+      "model": "Could you speak more slowly, please?",
+      "criteria": "要求放慢语速，语气礼貌。"
+    },
+    "read": {
+      "source": "Send the code by text. Don't call. The room number is already on my card.",
+      "prompt": "对方要你发什么？",
+      "options": [
+        "房间号",
+        "代码",
+        "电话号码"
+      ],
+      "answer": "代码"
+    },
+    "write": {
+      "prompt": "给同伴打字，请他发代码。用 Could you、send me 和 the code。",
+      "answers": [
+        "Could you send me the code?",
+        "Could you please send me the code?",
+        "Could you send me the code, please?",
+        "Could you send me the code please?"
+      ]
+    }
+  }
+}

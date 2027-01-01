@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-hiragana-09",
+  "lang": "ja",
+  "track": "hiragana",
+  "level": "零基础",
+  "title": "平假名 · ら り る れ ろ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "ら",
+      "平假名 · ra"
+    ],
+    [
+      "り",
+      "平假名 · ri"
+    ],
+    [
+      "る",
+      "平假名 · ru"
+    ],
+    [
+      "れ",
+      "平假名 · re"
+    ],
+    [
+      "ろ",
+      "平假名 · ro"
+    ]
+  ],
+  "example": "ら ra · り ri · る ru · れ re · ろ ro",
+  "exampleAudio": "ら、り、る、れ、ろ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "ら",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ら",
+        "り",
+        "る",
+        "れ",
+        "ろ"
+      ],
+      "answer": "ら"
+    },
+    "read": {
+      "source": "り",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ra",
+        "ri",
+        "ru",
+        "re",
+        "ro"
+      ],
+      "answer": "ri"
+    },
+    "speak": {
+      "prompt": "读出 ら、り",
+      "model": "ら、り",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 ri 配对的平假名。",
+      "answers": [
+        "り"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "り",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ら",
+        "り",
+        "る",
+        "れ",
+        "ろ"
+      ],
+      "answer": "り"
+    },
+    "read": {
+      "source": "る",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ra",
+        "ri",
+        "ru",
+        "re",
+        "ro"
+      ],
+      "answer": "ru"
+    },
+    "speak": {
+      "prompt": "读出 り、る",
+      "model": "り、る",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 ru 配对的平假名。",
+      "answers": [
+        "る"
+      ]
+    }
+  }
+}

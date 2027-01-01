@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-katakana-01",
+  "lang": "ja",
+  "track": "katakana",
+  "level": "零基础",
+  "title": "片假名 · ア イ ウ エ オ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "ア",
+      "片假名 · a"
+    ],
+    [
+      "イ",
+      "片假名 · i"
+    ],
+    [
+      "ウ",
+      "片假名 · u"
+    ],
+    [
+      "エ",
+      "片假名 · e"
+    ],
+    [
+      "オ",
+      "片假名 · o"
+    ]
+  ],
+  "example": "ア a · イ i · ウ u · エ e · オ o",
+  "exampleAudio": "ア、イ、ウ、エ、オ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "ア",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ア",
+        "イ",
+        "ウ",
+        "エ",
+        "オ"
+      ],
+      "answer": "ア"
+    },
+    "read": {
+      "source": "イ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "a",
+        "i",
+        "u",
+        "e",
+        "o"
+      ],
+      "answer": "i"
+    },
+    "speak": {
+      "prompt": "读出 ア、イ",
+      "model": "ア、イ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 i 配对的片假名。",
+      "answers": [
+        "イ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "イ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ア",
+        "イ",
+        "ウ",
+        "エ",
+        "オ"
+      ],
+      "answer": "イ"
+    },
+    "read": {
+      "source": "ウ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "a",
+        "i",
+        "u",
+        "e",
+        "o"
+      ],
+      "answer": "u"
+    },
+    "speak": {
+      "prompt": "读出 イ、ウ",
+      "model": "イ、ウ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 u 配对的片假名。",
+      "answers": [
+        "ウ"
+      ]
+    }
+  }
+}

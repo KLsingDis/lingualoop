@@ -1,0 +1,95 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-09-lost",
+  "title": "找回遗失物",
+  "goal": "描述丢失的物品，听懂领取地点和所需证件。",
+  "phrases": [
+    [
+      "lost and found",
+      "失物招领处"
+    ],
+    [
+      "wallet",
+      "钱包"
+    ],
+    [
+      "black",
+      "黑色的"
+    ],
+    [
+      "pick up",
+      "领取"
+    ]
+  ],
+  "example": "I lost a black wallet. — 我丢了一个黑色钱包。",
+  "tip": "用 I lost 加颜色和物品说明丢了什么。代词 it 放在 pick 和 up 中间。",
+  "practice": {
+    "listen": {
+      "source": "We found your wallet on the bus. You can pick it up at the station.",
+      "prompt": "应该去哪里领钱包？",
+      "options": [
+        "公交车上",
+        "车站",
+        "酒店"
+      ],
+      "answer": "车站"
+    },
+    "speak": {
+      "prompt": "向失物招领处说明你在公交车上丢了黑色钱包。",
+      "model": "I lost a black wallet on the bus.",
+      "criteria": "说清物品、颜色和遗失地点。"
+    },
+    "read": {
+      "source": "Found: a black phone on the bus, a blue wallet at the café, a black wallet on the train.",
+      "prompt": "黑色钱包是在哪里发现的？",
+      "options": [
+        "咖啡厅",
+        "公交车上",
+        "列车上"
+      ],
+      "answer": "列车上"
+    },
+    "write": {
+      "prompt": "发消息询问在哪里领取它，用 Where can I 和 pick up。",
+      "answers": [
+        "Where can I pick it up?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Please bring your photo ID to collect the bag. You do not need a ticket.",
+      "prompt": "领取包时需要带什么？",
+      "options": [
+        "带照片的身份证件",
+        "车票",
+        "购物小票"
+      ],
+      "answer": "带照片的身份证件"
+    },
+    "speak": {
+      "prompt": "你已经找到钱包，问今天能否领取。",
+      "model": "Can I pick up my wallet today?",
+      "criteria": "提到钱包，明确问今天能否领取。"
+    },
+    "read": {
+      "source": "Lost and found: weekdays 9 to 5, Saturday 10 to 2, closed Sunday.",
+      "prompt": "周六几点关门？",
+      "options": [
+        "下午五点",
+        "下午两点",
+        "上午十点"
+      ],
+      "answer": "下午两点"
+    },
+    "write": {
+      "prompt": "用 I lost 开头，发消息说你在列车上丢了一个蓝色的包。",
+      "answers": [
+        "I lost a blue bag on the train.",
+        "I lost my blue bag on the train."
+      ]
+    }
+  }
+}

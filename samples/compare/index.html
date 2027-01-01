@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日语发音对比 · 打出来</title>
+<link rel="stylesheet" href="../../style.css">
+<style>
+h1 {margin: 14px 0 6px}
+article {margin: 20px 0}
+h2 {font-size: 21px}
+p {color: var(--dim)}
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:10px;margin-top:16px}
+.grid button {flex-direction:column;gap:0;padding:12px}
+.grid small {font-weight:400}
+.grid button[aria-pressed=true] {background:var(--brand);color:var(--paper)}
+#status {min-height:2em;color:var(--brand);margin-top:8px}
+header {flex-wrap:wrap}
+</style>
+<main>
+<header><a class="link" href="../../index.html">‹ 返回练习</a><button class="secondary" id="stop">停止播放</button></header>
+<h1>日语发音对比</h1>
+<p>同一句话，四种声音。点选音色可重听或切换，连播按 ① → ② → B → D 的顺序播放。试听不计入学习记录。</p>
+<div role="status" id="status"></div>
+<div id="list"></div>
+<p>音声提供　VOICEVOX:四国めたん · VOICEVOX:雨晴はう（ノーマル）<br>Kokoro　B · jf_tebukuro / D · jf_gongitsune</p>
+</main>
+<script src="../../data/voices.js"></script>
+<script>
+'use strict';
+const lines = [
+ ['点单 · 数量和长音','コーヒーを一つ、お茶を二つください。','请给我一杯咖啡、两杯茶。'],
+ ['预约 · 时间和问句','金曜日の十時は空いていますか。','周五十点有空吗？'],
+ ['问路 · 方向和停顿','西口を出て、右に曲がってください。','出西口后请右转。']
+];
+const names = ['① 四国めたん','② 雨晴はう','B · Tebukuro','D · Gongitsune'];
+const info = document.querySelector('#status');
+let active;
+function stop() {
+  active?.pause();
+  active = null;
+  document.querySelectorAll('[aria-pressed=true]').forEach(b => b.setAttribute('aria-pressed','false'));
+  info.textContent = '';
+}
+document.querySelector('#stop').onclick = stop;
+addEventListener('pagehide', stop);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') stop(); });
+function add(parent, tag, text, style='') {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  el.className = style;
+  parent.append(el);
+  return el;
+}
+lines.forEach(([title, line, gloss], i) => {
+  const n = i + 1;
+  const paths = ['v2-'+n+'.mp3','v10-'+n+'.mp3','../../'+window.VOICES['ja-JP'][line],'d'+n+'.mp3'];
+  const card = add(document.querySelector('#list'),'article','','card');
+  const head = add(card,'header','');
+  add(head,'strong',title);
+  add(head,'button','▶ 连播四版','link').onclick = () => play(0,true);
+  add(card,'h2',line).lang = 'ja';
+  add(card,'p',gloss);
+  const grid = add(card,'div','','grid');
+  const buttons = names.map((name,j) => {
+    const b = add(grid,'button',name,'secondary');
+    add(b,'small',j<2?'VOICEVOX':j===2?'Kokoro · 日常示范':'Kokoro · 复测音色');
+    b.setAttribute('aria-pressed','false');
+    b.onclick = () => play(j,false);
+    return b;
+  });
+  function play(j, continuous) {
+    stop();
+    const clip = active = new Audio(paths[j]);
+    buttons[j].setAttribute('aria-pressed','true');
+    info.textContent = title + '　' + names[j];
+    clip.onended = () => {
+      if (clip !== active) return;
+      if (continuous && j<3) play(j+1,true);
+      else stop();
+    };
+    clip.onerror = () => {
+      if (clip !== active) return;
+      stop();
+      info.textContent = '音频无法播放，请检查本地文件是否完整。';
+    };
+    clip.play().catch(clip.onerror);
+  }
+});
+</script>
+</html>

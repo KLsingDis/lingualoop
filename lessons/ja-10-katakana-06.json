@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-katakana-06",
+  "lang": "ja",
+  "track": "katakana",
+  "level": "零基础",
+  "title": "片假名 · ハ ヒ フ ヘ ホ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "ハ",
+      "片假名 · ha"
+    ],
+    [
+      "ヒ",
+      "片假名 · hi"
+    ],
+    [
+      "フ",
+      "片假名 · fu"
+    ],
+    [
+      "ヘ",
+      "片假名 · he"
+    ],
+    [
+      "ホ",
+      "片假名 · ho"
+    ]
+  ],
+  "example": "ハ ha · ヒ hi · フ fu · ヘ he · ホ ho",
+  "exampleAudio": "ハ、ヒ、フ、ヘ、ホ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "ハ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ハ",
+        "ヒ",
+        "フ",
+        "ヘ",
+        "ホ"
+      ],
+      "answer": "ハ"
+    },
+    "read": {
+      "source": "ヒ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ha",
+        "hi",
+        "fu",
+        "he",
+        "ho"
+      ],
+      "answer": "hi"
+    },
+    "speak": {
+      "prompt": "读出 ハ、ヒ",
+      "model": "ハ、ヒ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 hi 配对的片假名。",
+      "answers": [
+        "ヒ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ヒ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ハ",
+        "ヒ",
+        "フ",
+        "ヘ",
+        "ホ"
+      ],
+      "answer": "ヒ"
+    },
+    "read": {
+      "source": "フ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ha",
+        "hi",
+        "fu",
+        "he",
+        "ho"
+      ],
+      "answer": "fu"
+    },
+    "speak": {
+      "prompt": "读出 ヒ、フ",
+      "model": "ヒ、フ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 fu 配对的片假名。",
+      "answers": [
+        "フ"
+      ]
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-katakana-07",
+  "lang": "ja",
+  "track": "katakana",
+  "level": "零基础",
+  "title": "片假名 · マ ミ ム メ モ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "マ",
+      "片假名 · ma"
+    ],
+    [
+      "ミ",
+      "片假名 · mi"
+    ],
+    [
+      "ム",
+      "片假名 · mu"
+    ],
+    [
+      "メ",
+      "片假名 · me"
+    ],
+    [
+      "モ",
+      "片假名 · mo"
+    ]
+  ],
+  "example": "マ ma · ミ mi · ム mu · メ me · モ mo",
+  "exampleAudio": "マ、ミ、ム、メ、モ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "マ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "マ",
+        "ミ",
+        "ム",
+        "メ",
+        "モ"
+      ],
+      "answer": "マ"
+    },
+    "read": {
+      "source": "ミ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ma",
+        "mi",
+        "mu",
+        "me",
+        "mo"
+      ],
+      "answer": "mi"
+    },
+    "speak": {
+      "prompt": "读出 マ、ミ",
+      "model": "マ、ミ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 mi 配对的片假名。",
+      "answers": [
+        "ミ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "ミ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "マ",
+        "ミ",
+        "ム",
+        "メ",
+        "モ"
+      ],
+      "answer": "ミ"
+    },
+    "read": {
+      "source": "ム",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ma",
+        "mi",
+        "mu",
+        "me",
+        "mo"
+      ],
+      "answer": "mu"
+    },
+    "speak": {
+      "prompt": "读出 ミ、ム",
+      "model": "ミ、ム",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 mu 配对的片假名。",
+      "answers": [
+        "ム"
+      ]
+    }
+  }
+}

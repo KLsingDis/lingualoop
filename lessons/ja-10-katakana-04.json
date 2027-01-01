@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-katakana-04",
+  "lang": "ja",
+  "track": "katakana",
+  "level": "零基础",
+  "title": "片假名 · タ チ ツ テ ト",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "タ",
+      "片假名 · ta"
+    ],
+    [
+      "チ",
+      "片假名 · chi"
+    ],
+    [
+      "ツ",
+      "片假名 · tsu"
+    ],
+    [
+      "テ",
+      "片假名 · te"
+    ],
+    [
+      "ト",
+      "片假名 · to"
+    ]
+  ],
+  "example": "タ ta · チ chi · ツ tsu · テ te · ト to",
+  "exampleAudio": "タ、チ、ツ、テ、ト",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "タ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "タ",
+        "チ",
+        "ツ",
+        "テ",
+        "ト"
+      ],
+      "answer": "タ"
+    },
+    "read": {
+      "source": "チ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ta",
+        "chi",
+        "tsu",
+        "te",
+        "to"
+      ],
+      "answer": "chi"
+    },
+    "speak": {
+      "prompt": "读出 タ、チ",
+      "model": "タ、チ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 chi 配对的片假名。",
+      "answers": [
+        "チ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "チ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "タ",
+        "チ",
+        "ツ",
+        "テ",
+        "ト"
+      ],
+      "answer": "チ"
+    },
+    "read": {
+      "source": "ツ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ta",
+        "chi",
+        "tsu",
+        "te",
+        "to"
+      ],
+      "answer": "tsu"
+    },
+    "speak": {
+      "prompt": "读出 チ、ツ",
+      "model": "チ、ツ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 tsu 配对的片假名。",
+      "answers": [
+        "ツ"
+      ]
+    }
+  }
+}

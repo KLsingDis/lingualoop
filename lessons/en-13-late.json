@@ -1,0 +1,95 @@
+{
+  "id": "en-13-late",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "phrases": [
+    [
+      "late",
+      "迟到的"
+    ],
+    [
+      "traffic",
+      "路上的车流"
+    ],
+    [
+      "on my way",
+      "在路上"
+    ]
+  ],
+  "example": "I'll be ten minutes late. — 我会迟到十分钟。",
+  "title": "报告迟到",
+  "goal": "区分迟到时长与抵达时刻，通知等候的人。",
+  "tip": "I'll be late 表示会迟到，时长放在 late 前。I'll be there at five 表示五点到。把十分钟改成一分钟，先说再写，注意用 one minute。",
+  "practice": {
+    "listen": {
+      "source": "The bus is late. I'll be there at five fifteen.",
+      "prompt": "说话人预计几点到？",
+      "options": [
+        "5:50",
+        "5:00",
+        "5:15"
+      ],
+      "answer": "5:15"
+    },
+    "speak": {
+      "prompt": "向等你的朋友道歉并说会晚五分钟。",
+      "model": "Sorry, I'll be five minutes late.",
+      "criteria": "有歉意，迟到时长准确。"
+    },
+    "read": {
+      "source": "Meet at six. I'm running ten minutes late. Please wait by the door.",
+      "prompt": "对方要你在哪里等？",
+      "options": [
+        "门口",
+        "车站",
+        "店内"
+      ],
+      "answer": "门口"
+    },
+    "write": {
+      "prompt": "发消息给朋友，用 I'll be 和 late 写会迟到十五分钟，数字拼成英文。",
+      "answers": [
+        "I'll be fifteen minutes late.",
+        "I will be fifteen minutes late.",
+        "I’ll be fifteen minutes late."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I'm stuck in traffic. Please start without me.",
+      "prompt": "对方建议怎么做？",
+      "options": [
+        "先开始",
+        "去接他",
+        "等他到"
+      ],
+      "answer": "先开始"
+    },
+    "speak": {
+      "prompt": "告诉朋友你在路上，提议六点见面。",
+      "model": "I'm on my way. Can we meet at six?",
+      "criteria": "说明正在赶来，并询问六点是否合适。"
+    },
+    "read": {
+      "source": "I'll be there at seven. Please order at six thirty.",
+      "prompt": "对方何时到？",
+      "options": [
+        "6:30",
+        "7:00",
+        "7:30"
+      ],
+      "answer": "7:00"
+    },
+    "write": {
+      "prompt": "用 I'll be there 和 at 给朋友写你八点到，数字拼成英文。",
+      "answers": [
+        "I'll be there at eight.",
+        "I will be there at eight.",
+        "I’ll be there at eight.",
+        "I'll be there at eight o'clock."
+      ]
+    }
+  }
+}

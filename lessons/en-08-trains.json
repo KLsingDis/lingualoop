@@ -1,0 +1,98 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-08-trains",
+  "title": "看站台和换乘",
+  "goal": "听懂站台变更，向工作人员确认在哪里换车。",
+  "phrases": [
+    [
+      "platform",
+      "站台"
+    ],
+    [
+      "change trains",
+      "换乘列车"
+    ],
+    [
+      "direct train",
+      "直达列车"
+    ],
+    [
+      "airport",
+      "机场"
+    ]
+  ],
+  "example": "Where do I change trains? — 我在哪里换车？",
+  "tip": "用 on 加站台号说明位置。问去某地是否直达，可以用 Is there a direct train to ...?",
+  "practice": {
+    "listen": {
+      "source": "The airport train now leaves from platform six, not platform four.",
+      "prompt": "去机场现在应到几号站台？",
+      "options": [
+        "四号",
+        "五号",
+        "六号"
+      ],
+      "answer": "六号"
+    },
+    "speak": {
+      "prompt": "问工作人员有没有去机场的直达列车。",
+      "model": "Is there a direct train to the airport?",
+      "criteria": "提到机场，明确询问能否直达。"
+    },
+    "read": {
+      "source": "City → Hill Road → Lake. For the airport, change trains at Hill Road.",
+      "prompt": "去机场在哪里换乘？",
+      "options": [
+        "Hill Road",
+        "City",
+        "Lake"
+      ],
+      "answer": "Hill Road"
+    },
+    "write": {
+      "prompt": "用 Where do I 开头，问在哪里换乘列车。",
+      "answers": [
+        "Where do I change trains?",
+        "Where do I need to change trains?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "This train goes to the lake. For the airport, change trains at Central.",
+      "prompt": "去机场要在哪一站换车？",
+      "options": [
+        "Lake",
+        "Central",
+        "Airport"
+      ],
+      "answer": "Central"
+    },
+    "speak": {
+      "prompt": "朋友还在四号站台，告诉他去机场的列车在六号站台。",
+      "model": "The airport train is on platform six.",
+      "criteria": "明确列车目的地和新站台。"
+    },
+    "read": {
+      "source": "Airport trains: 8:10 via Hill Road, change once. 8:25 direct. 8:40 via Central, change once.",
+      "prompt": "不想换车，应搭哪一班？",
+      "options": [
+        "8:10",
+        "8:40",
+        "8:25"
+      ],
+      "answer": "8:25"
+    },
+    "write": {
+      "prompt": "用 Meet me 开头，告诉朋友在四号站台碰面。",
+      "answers": [
+        "Meet me on platform four.",
+        "Meet me on platform 4.",
+        "Meet me at platform four.",
+        "Meet me at platform 4."
+      ]
+    }
+  }
+}

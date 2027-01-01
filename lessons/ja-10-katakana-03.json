@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-katakana-03",
+  "lang": "ja",
+  "track": "katakana",
+  "level": "零基础",
+  "title": "片假名 · サ シ ス セ ソ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "サ",
+      "片假名 · sa"
+    ],
+    [
+      "シ",
+      "片假名 · shi"
+    ],
+    [
+      "ス",
+      "片假名 · su"
+    ],
+    [
+      "セ",
+      "片假名 · se"
+    ],
+    [
+      "ソ",
+      "片假名 · so"
+    ]
+  ],
+  "example": "サ sa · シ shi · ス su · セ se · ソ so",
+  "exampleAudio": "サ、シ、ス、セ、ソ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "サ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "サ",
+        "シ",
+        "ス",
+        "セ",
+        "ソ"
+      ],
+      "answer": "サ"
+    },
+    "read": {
+      "source": "シ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "sa",
+        "shi",
+        "su",
+        "se",
+        "so"
+      ],
+      "answer": "shi"
+    },
+    "speak": {
+      "prompt": "读出 サ、シ",
+      "model": "サ、シ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 shi 配对的片假名。",
+      "answers": [
+        "シ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "シ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "サ",
+        "シ",
+        "ス",
+        "セ",
+        "ソ"
+      ],
+      "answer": "シ"
+    },
+    "read": {
+      "source": "ス",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "sa",
+        "shi",
+        "su",
+        "se",
+        "so"
+      ],
+      "answer": "su"
+    },
+    "speak": {
+      "prompt": "读出 シ、ス",
+      "model": "シ、ス",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 su 配对的片假名。",
+      "answers": [
+        "ス"
+      ]
+    }
+  }
+}

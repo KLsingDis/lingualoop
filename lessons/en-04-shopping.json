@@ -1,0 +1,102 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-04-shopping",
+  "title": "挑尺码和换货",
+  "goal": "听懂折后价，询问尺码并给店员写换货请求。",
+  "phrases": [
+    [
+      "blue",
+      "蓝色的"
+    ],
+    [
+      "medium",
+      "中码"
+    ],
+    [
+      "large",
+      "大码"
+    ],
+    [
+      "exchange",
+      "换货"
+    ],
+    [
+      "receipt",
+      "收据"
+    ]
+  ],
+  "example": "Do you have this in blue? — 这件有蓝色的吗？",
+  "tip": "in 后面可以放颜色或尺码。exchange A for B 表示把 A 换成 B。",
+  "practice": {
+    "listen": {
+      "source": "The blue shirt was thirty dollars. Today it is twenty dollars.",
+      "prompt": "蓝色衬衫今天多少钱？",
+      "options": [
+        "10 美元",
+        "20 美元",
+        "30 美元"
+      ],
+      "answer": "20 美元"
+    },
+    "speak": {
+      "prompt": "拿起一件衬衫，问店员有没有中码。",
+      "model": "Do you have this shirt in medium?",
+      "criteria": "问的是这件衬衫，尺码是中码。"
+    },
+    "read": {
+      "source": "Blue shirts: small and large only. White shirts: all sizes.",
+      "prompt": "哪种衬衫有中码？",
+      "options": [
+        "只有蓝色",
+        "两种都有",
+        "只有白色"
+      ],
+      "answer": "只有白色"
+    },
+    "write": {
+      "prompt": "给店员写“这件有大码的吗”，用 Do you have this 开头。",
+      "answers": [
+        "Do you have this in large?",
+        "Do you have this in a large?",
+        "Do you have this in size large?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "We have the blue shirt in medium. For a large, we only have white.",
+      "prompt": "现在大码只有什么颜色？",
+      "options": [
+        "白色",
+        "蓝色",
+        "黑色"
+      ],
+      "answer": "白色"
+    },
+    "speak": {
+      "prompt": "向店员询问能否把这件衬衫换成大码。",
+      "model": "Can I exchange this shirt for a large?",
+      "criteria": "提出换货，指出衬衫和所需尺码。"
+    },
+    "read": {
+      "source": "Exchanges within seven days. Bring the shirt and your receipt. No refunds.",
+      "prompt": "除了衬衫，换货还要带什么？",
+      "options": [
+        "包装盒",
+        "收据",
+        "银行卡"
+      ],
+      "answer": "收据"
+    },
+    "write": {
+      "prompt": "用 Can I exchange 开头，问能否把这件换成中码。",
+      "answers": [
+        "Can I exchange this for a medium?",
+        "Can I exchange this for a size medium?",
+        "Can I exchange this for a medium one?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "en-16-delivery",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "phrases": [
+    [
+      "package",
+      "包裹"
+    ],
+    [
+      "front door",
+      "正门"
+    ],
+    [
+      "doorbell",
+      "门铃"
+    ]
+  ],
+  "example": "Please leave the package by the front door. — 请把包裹放在正门旁。",
+  "title": "给快递员留言",
+  "goal": "听懂送货指示，交代放置位置和不要做的事。",
+  "tip": "Please 后接动词原形，否定请求在动词前加 don't。对比 Please call me 和 Please don't call me。把打电话换成按门铃（ring the doorbell），先说再写。",
+  "practice": {
+    "listen": {
+      "source": "Please use the side door. The front door is locked.",
+      "prompt": "送货员应走哪扇门？",
+      "options": [
+        "正门",
+        "侧门",
+        "后门"
+      ],
+      "answer": "侧门"
+    },
+    "speak": {
+      "prompt": "请快递员把包裹放在侧门旁。",
+      "model": "Please leave the package by the side door.",
+      "criteria": "说明包裹、位置和请求。"
+    },
+    "read": {
+      "source": "Delivery note: Leave the box by the back door. Use the front door for letters only.",
+      "prompt": "箱子应该放在哪儿？",
+      "options": [
+        "后门旁",
+        "正门旁",
+        "侧门旁"
+      ],
+      "answer": "后门旁"
+    },
+    "write": {
+      "prompt": "请快递员按门铃。用 please 和 ring the doorbell，写一句肯定请求。",
+      "answers": [
+        "Please ring the doorbell.",
+        "Ring the doorbell, please.",
+        "Ring the doorbell please."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Don't ring the doorbell. Please text me when you arrive.",
+      "prompt": "到达后该怎么通知对方？",
+      "options": [
+        "打电话",
+        "按门铃",
+        "发短信"
+      ],
+      "answer": "发短信"
+    },
+    "speak": {
+      "prompt": "请快递员不要打电话，改发短信。",
+      "model": "Please don't call. Just text me.",
+      "criteria": "清楚说出禁止项和替代方式。"
+    },
+    "read": {
+      "source": "Please knock. Do not ring the doorbell. My phone is off.",
+      "prompt": "收件人希望怎么提醒他？",
+      "options": [
+        "按门铃",
+        "敲门",
+        "打电话"
+      ],
+      "answer": "敲门"
+    },
+    "write": {
+      "prompt": "请快递员不要按门铃。用 please、don't 或 do not 和 ring the doorbell。",
+      "answers": [
+        "Please don't ring the doorbell.",
+        "Please do not ring the doorbell.",
+        "Please don’t ring the doorbell.",
+        "Don't ring the doorbell, please.",
+        "Do not ring the doorbell, please."
+      ]
+    }
+  }
+}

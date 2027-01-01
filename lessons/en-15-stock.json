@@ -1,0 +1,93 @@
+{
+  "id": "en-15-stock",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "phrases": [
+    [
+      "in stock",
+      "有货"
+    ],
+    [
+      "sold out",
+      "售罄"
+    ],
+    [
+      "milk",
+      "牛奶"
+    ]
+  ],
+  "example": "Do you have any milk? — 你们有牛奶吗？",
+  "title": "确认库存和替代品",
+  "goal": "询问是否有货，缺货时改买指定数量的饮品。",
+  "tip": "问还有没有时可以说 any milk 或 any eggs。milk 通常不加 s，数瓶数时把 bottle 变复数。把一瓶牛奶改成两瓶，先说再写。",
+  "practice": {
+    "listen": {
+      "source": "We have milk and bread, but the eggs are sold out.",
+      "prompt": "什么卖完了？",
+      "options": [
+        "牛奶",
+        "面包",
+        "鸡蛋"
+      ],
+      "answer": "鸡蛋"
+    },
+    "speak": {
+      "prompt": "询问店员鸡蛋是否有货，用 in stock。",
+      "model": "Do you have any eggs in stock?",
+      "criteria": "明确提到鸡蛋，并询问库存。"
+    },
+    "read": {
+      "source": "Today: Milk is sold out. Bread is back in stock. Eggs arrive tomorrow.",
+      "prompt": "今天可以买到什么？",
+      "options": [
+        "鸡蛋",
+        "面包",
+        "牛奶"
+      ],
+      "answer": "面包"
+    },
+    "write": {
+      "prompt": "给店员发消息问还有没有面包，用 Do you have 和 any bread。",
+      "answers": [
+        "Do you have any bread?",
+        "Do you have any bread left?",
+        "Do you have any bread in stock?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The milk is sold out. We still have two bottles of juice.",
+      "prompt": "还剩多少果汁？",
+      "options": [
+        "两瓶",
+        "一瓶",
+        "三瓶"
+      ],
+      "answer": "两瓶"
+    },
+    "speak": {
+      "prompt": "牛奶卖完了，问能否改买两瓶果汁。",
+      "model": "Can I get two bottles of juice instead?",
+      "criteria": "提出替代方案，饮料和瓶数准确。"
+    },
+    "read": {
+      "source": "Order change: Replace one bottle of milk with three bottles of water. Keep the bread.",
+      "prompt": "改完后要几瓶水？",
+      "options": [
+        "一瓶",
+        "两瓶",
+        "三瓶"
+      ],
+      "answer": "三瓶"
+    },
+    "write": {
+      "prompt": "给店员留言，请给你两瓶水。用 Can I get、two bottles of water，结尾加 please。",
+      "answers": [
+        "Can I get two bottles of water, please?",
+        "Can I get two bottles of water please?"
+      ]
+    }
+  }
+}

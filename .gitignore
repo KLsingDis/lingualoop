@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+node_modules/
+debug.log
+*.patch
+*.zip
+__pycache__/

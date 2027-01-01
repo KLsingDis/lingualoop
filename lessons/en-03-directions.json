@@ -1,0 +1,96 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-03-directions",
+  "title": "在车站找出口",
+  "goal": "听懂转弯提示，问清出口并发路线给朋友。",
+  "phrases": [
+    [
+      "turn left",
+      "向左转"
+    ],
+    [
+      "turn right",
+      "向右转"
+    ],
+    [
+      "exit",
+      "出口"
+    ],
+    [
+      "stairs",
+      "楼梯"
+    ]
+  ],
+  "example": "Turn left at the stairs. — 到楼梯处向左转。",
+  "tip": "at 后接转弯的地点。问哪个出口通往某地，可以说 Which exit leads to ...?",
+  "practice": {
+    "listen": {
+      "source": "For the museum, turn right at the stairs. The park is on the left.",
+      "prompt": "去博物馆在楼梯处怎么走？",
+      "options": [
+        "左转",
+        "右转",
+        "直走"
+      ],
+      "answer": "右转"
+    },
+    "speak": {
+      "prompt": "向站务员询问哪个出口通往公园。",
+      "model": "Which exit leads to the park?",
+      "criteria": "问到出口，明确目的地是公园。"
+    },
+    "read": {
+      "source": "Exit A → Park · Exit B → Museum · Exit C → Bus stop",
+      "prompt": "去坐公交车走哪个出口？",
+      "options": [
+        "A 口",
+        "B 口",
+        "C 口"
+      ],
+      "answer": "C 口"
+    },
+    "write": {
+      "prompt": "给朋友写一句指路消息，用 Turn 开头，告诉他在楼梯处右转。",
+      "answers": [
+        "Turn right at the stairs.",
+        "Turn right at the staircase."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Exit B is closed. For the museum, use Exit A today.",
+      "prompt": "今天去博物馆应走哪个出口？",
+      "options": [
+        "A 口",
+        "B 口",
+        "C 口"
+      ],
+      "answer": "A 口"
+    },
+    "speak": {
+      "prompt": "朋友想去公交站，请告诉他在楼梯处左转。",
+      "model": "Turn left at the stairs for the bus stop.",
+      "criteria": "说明转弯地点、方向和目的地。"
+    },
+    "read": {
+      "source": "To the library: go past the stairs and turn left at the clock.",
+      "prompt": "在哪里左转？",
+      "options": [
+        "楼梯处",
+        "钟旁",
+        "图书馆内"
+      ],
+      "answer": "钟旁"
+    },
+    "write": {
+      "prompt": "用 Take 开头，发消息让朋友走 C 口。",
+      "answers": [
+        "Take Exit C.",
+        "Take the C exit."
+      ]
+    }
+  }
+}

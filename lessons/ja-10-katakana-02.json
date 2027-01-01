@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-katakana-02",
+  "lang": "ja",
+  "track": "katakana",
+  "level": "零基础",
+  "title": "片假名 · カ キ ク ケ コ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "カ",
+      "片假名 · ka"
+    ],
+    [
+      "キ",
+      "片假名 · ki"
+    ],
+    [
+      "ク",
+      "片假名 · ku"
+    ],
+    [
+      "ケ",
+      "片假名 · ke"
+    ],
+    [
+      "コ",
+      "片假名 · ko"
+    ]
+  ],
+  "example": "カ ka · キ ki · ク ku · ケ ke · コ ko",
+  "exampleAudio": "カ、キ、ク、ケ、コ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "カ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "カ",
+        "キ",
+        "ク",
+        "ケ",
+        "コ"
+      ],
+      "answer": "カ"
+    },
+    "read": {
+      "source": "キ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ka",
+        "ki",
+        "ku",
+        "ke",
+        "ko"
+      ],
+      "answer": "ki"
+    },
+    "speak": {
+      "prompt": "读出 カ、キ",
+      "model": "カ、キ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 ki 配对的片假名。",
+      "answers": [
+        "キ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "キ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "カ",
+        "キ",
+        "ク",
+        "ケ",
+        "コ"
+      ],
+      "answer": "キ"
+    },
+    "read": {
+      "source": "ク",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ka",
+        "ki",
+        "ku",
+        "ke",
+        "ko"
+      ],
+      "answer": "ku"
+    },
+    "speak": {
+      "prompt": "读出 キ、ク",
+      "model": "キ、ク",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 ku 配对的片假名。",
+      "answers": [
+        "ク"
+      ]
+    }
+  }
+}

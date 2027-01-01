@@ -1,0 +1,92 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-hiragana-10",
+  "lang": "ja",
+  "track": "hiragana",
+  "level": "零基础",
+  "title": "平假名 · わ を ん",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "わ",
+      "平假名 · wa"
+    ],
+    [
+      "を",
+      "平假名 · wo"
+    ],
+    [
+      "ん",
+      "平假名 · n"
+    ]
+  ],
+  "example": "わ wa · を wo · ん n",
+  "exampleAudio": "わ、を、ん",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "わ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "わ",
+        "を",
+        "ん"
+      ],
+      "answer": "わ"
+    },
+    "read": {
+      "source": "を",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "wa",
+        "wo",
+        "n"
+      ],
+      "answer": "wo"
+    },
+    "speak": {
+      "prompt": "读出 わ、を",
+      "model": "わ、を",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 wo 配对的平假名。",
+      "answers": [
+        "を"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "を",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "わ",
+        "を",
+        "ん"
+      ],
+      "answer": "を"
+    },
+    "read": {
+      "source": "ん",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "wa",
+        "wo",
+        "n"
+      ],
+      "answer": "n"
+    },
+    "speak": {
+      "prompt": "读出 を、ん",
+      "model": "を、ん",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 n 配对的平假名。",
+      "answers": [
+        "ん"
+      ]
+    }
+  }
+}

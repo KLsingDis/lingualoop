@@ -1,0 +1,92 @@
+{
+  "license": "原创 · MIT",
+  "id": "en-10-ipa-03",
+  "lang": "en",
+  "track": "ipa",
+  "level": "零基础",
+  "title": "英式教学音标 · ʌ ɜː ə",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "ʌ",
+      "英式教学音标 · cup"
+    ],
+    [
+      "ɜː",
+      "英式教学音标 · bird"
+    ],
+    [
+      "ə",
+      "英式教学音标 · about"
+    ]
+  ],
+  "example": "ʌ cup · ɜː bird · ə about",
+  "exampleAudio": "cup, bird, about",
+  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+  "practice": {
+    "listen": {
+      "source": "cup",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ʌ",
+        "ɜː",
+        "ə"
+      ],
+      "answer": "ʌ"
+    },
+    "read": {
+      "source": "bird",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "ʌ",
+        "ɜː",
+        "ə"
+      ],
+      "answer": "ɜː"
+    },
+    "speak": {
+      "prompt": "读出 cup、bird",
+      "model": "cup、bird",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 bird 配对的英式教学音标。",
+      "answers": [
+        "ɜː"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "bird",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ʌ",
+        "ɜː",
+        "ə"
+      ],
+      "answer": "ɜː"
+    },
+    "read": {
+      "source": "about",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "ʌ",
+        "ɜː",
+        "ə"
+      ],
+      "answer": "ə"
+    },
+    "speak": {
+      "prompt": "读出 bird、about",
+      "model": "bird、about",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 about 配对的英式教学音标。",
+      "answers": [
+        "ə"
+      ]
+    }
+  }
+}

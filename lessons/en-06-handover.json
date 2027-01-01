@@ -1,0 +1,100 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-06-handover",
+  "title": "交接班和截止时间",
+  "goal": "听清任务分工，给下一班留一条带截止时间的消息。",
+  "phrases": [
+    [
+      "morning shift",
+      "早班"
+    ],
+    [
+      "night shift",
+      "夜班"
+    ],
+    [
+      "check the list",
+      "核对清单"
+    ],
+    [
+      "send the report",
+      "发送报告"
+    ],
+    [
+      "by noon",
+      "最迟中午"
+    ]
+  ],
+  "example": "Please check the list by noon. — 请最迟在中午核对好清单。",
+  "tip": "by 表示最晚完成时间。先交代动作，再加 by 和时间。与 at noon 指的中午那个时刻区分开。",
+  "practice": {
+    "listen": {
+      "source": "I checked the list. Please send the report by noon.",
+      "prompt": "接班同事还要做什么？",
+      "options": [
+        "核对清单",
+        "发送报告",
+        "修改班次"
+      ],
+      "answer": "发送报告"
+    },
+    "speak": {
+      "prompt": "你是早班负责人，请同事最迟十点核对好清单。",
+      "model": "Please check the list by ten.",
+      "criteria": "说清动作、清单和最晚时间。"
+    },
+    "read": {
+      "source": "Morning shift: check the list. Night shift: pack the orders. Sam: send the report.",
+      "prompt": "夜班负责哪一项？",
+      "options": [
+        "发送报告",
+        "核对清单",
+        "打包订单"
+      ],
+      "answer": "打包订单"
+    },
+    "write": {
+      "prompt": "用 Please 开头，留言请同事最迟中午发送报告。",
+      "answers": [
+        "Please send the report by noon.",
+        "Please send the report by midday."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The report is ready. Please send it by ten and check the list by noon.",
+      "prompt": "报告最迟几点发出？",
+      "options": [
+        "十点",
+        "中午十二点",
+        "下午两点"
+      ],
+      "answer": "十点"
+    },
+    "speak": {
+      "prompt": "告诉夜班同事清单已核对，请他发送报告。",
+      "model": "I checked the list. Please send the report.",
+      "criteria": "区分已做的核对和待做的发送。"
+    },
+    "read": {
+      "source": "Update: Jo is covering the morning shift for Lee. Pat is on the night shift.",
+      "prompt": "谁代替 Lee 上早班？",
+      "options": [
+        "Pat",
+        "Jo",
+        "Lee"
+      ],
+      "answer": "Jo"
+    },
+    "write": {
+      "prompt": "用 I will 开头，向组长确认你最迟十点会核对好清单。",
+      "answers": [
+        "I will check the list by ten.",
+        "I will check the list by 10."
+      ]
+    }
+  }
+}

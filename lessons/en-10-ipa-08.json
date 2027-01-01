@@ -1,0 +1,100 @@
+{
+  "license": "原创 · MIT",
+  "id": "en-10-ipa-08",
+  "lang": "en",
+  "track": "ipa",
+  "level": "零基础",
+  "title": "英式教学音标 · θ ð s z",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "θ",
+      "英式教学音标 · thin"
+    ],
+    [
+      "ð",
+      "英式教学音标 · this"
+    ],
+    [
+      "s",
+      "英式教学音标 · see"
+    ],
+    [
+      "z",
+      "英式教学音标 · zoo"
+    ]
+  ],
+  "example": "θ thin · ð this · s see · z zoo",
+  "exampleAudio": "thin, this, see, zoo",
+  "tip": "例词与本组目标音一一配对。使用音标键输入。采用传统英式转写，个别词的读音因口音而异。",
+  "practice": {
+    "listen": {
+      "source": "thin",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "θ",
+        "ð",
+        "s",
+        "z"
+      ],
+      "answer": "θ"
+    },
+    "read": {
+      "source": "this",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "θ",
+        "ð",
+        "s",
+        "z"
+      ],
+      "answer": "ð"
+    },
+    "speak": {
+      "prompt": "读出 thin、this",
+      "model": "thin、this",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 this 配对的英式教学音标。",
+      "answers": [
+        "ð"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "this",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "θ",
+        "ð",
+        "s",
+        "z"
+      ],
+      "answer": "ð"
+    },
+    "read": {
+      "source": "see",
+      "prompt": "选出与材料配对的 目标音标。",
+      "options": [
+        "θ",
+        "ð",
+        "s",
+        "z"
+      ],
+      "answer": "s"
+    },
+    "speak": {
+      "prompt": "读出 this、see",
+      "model": "this、see",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 see 配对的英式教学音标。",
+      "answers": [
+        "s"
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "license": "原创 · MIT",
+  "id": "en-30-toefl-2",
+  "lang": "en",
+  "track": "toefl",
+  "level": "备考练习",
+  "title": "托福 iBT · 主旨与推断",
+  "goal": "用原创材料练听辨、阅读推断和表达。",
+  "phrases": [
+    [
+      "waiting list",
+      "候补名单"
+    ],
+    [
+      "let me know",
+      "告知我"
+    ]
+  ],
+  "example": "The tutoring center closes at four on Fridays. Appointments booked after four will move online, and students will get a link by email.",
+  "tip": "练习短题并做换题复测。写作环节为短填空，口语为自评。本练习采用局部任务，不换算官方分数。",
+  "practice": {
+    "listen": {
+      "source": "Before you leave the equipment room, check that the charger is inside the case. A spare charger is available from the librarian.",
+      "prompt": "What should you check before leaving?",
+      "options": [
+        "That the charger is in the case",
+        "That the room is locked",
+        "That a spare is booked"
+      ],
+      "answer": "That the charger is in the case"
+    },
+    "read": {
+      "source": "The tutoring center closes at four on Fridays. Appointments booked after four will move online, and students will get a link by email.",
+      "prompt": "What changes for a Friday appointment at five?",
+      "options": [
+        "It moves online.",
+        "It is cancelled.",
+        "It starts at four."
+      ],
+      "answer": "It moves online."
+    },
+    "speak": {
+      "prompt": "把自己当作接收通知的学生，读出材料，再脱稿说明下一步怎么做。 The tutoring center closes at four on Fridays. Appointments booked after four will move online, and students will get a link by email.",
+      "model": "The tutoring center closes at four on Fridays. Appointments booked after four will move online, and students will get a link by email.",
+      "criteria": "核对关键信息与限制条件，自己判断是否说清楚。"
+    },
+    "write": {
+      "prompt": "Complete the interview response: I would send an email ___ confirm the change.",
+      "answers": [
+        "to"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Our hiking group will meet at the bus stop. The north trail is closed, so we will take the shorter route along the river.",
+      "prompt": "Why is the group changing its route?",
+      "options": [
+        "The north trail is closed.",
+        "The bus is delayed.",
+        "The river trail is closed."
+      ],
+      "answer": "The north trail is closed."
+    },
+    "read": {
+      "source": "Food waste can be reduced when diners choose their portion size. A campus study found that plates chosen by diners had less waste than standard portions.",
+      "prompt": "Why were chosen portions discussed?",
+      "options": [
+        "They were associated with less waste.",
+        "They cost more.",
+        "They took longer to prepare."
+      ],
+      "answer": "They were associated with less waste."
+    },
+    "speak": {
+      "prompt": "把自己当作接收通知的学生，读出材料，再脱稿说明下一步怎么做。 Food waste can be reduced when diners choose their portion size. A campus study found that plates chosen by diners had less waste than standard portions.",
+      "model": "Food waste can be reduced when diners choose their portion size. A campus study found that plates chosen by diners had less waste than standard portions.",
+      "criteria": "核对关键信息与限制条件，自己判断是否说清楚。"
+    },
+    "write": {
+      "prompt": "Complete the email: Could you tell me ___ the event starts?",
+      "answers": [
+        "when"
+      ]
+    }
+  }
+}

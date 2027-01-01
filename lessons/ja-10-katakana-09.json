@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-katakana-09",
+  "lang": "ja",
+  "track": "katakana",
+  "level": "零基础",
+  "title": "片假名 · ラ リ ル レ ロ",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "ラ",
+      "片假名 · ra"
+    ],
+    [
+      "リ",
+      "片假名 · ri"
+    ],
+    [
+      "ル",
+      "片假名 · ru"
+    ],
+    [
+      "レ",
+      "片假名 · re"
+    ],
+    [
+      "ロ",
+      "片假名 · ro"
+    ]
+  ],
+  "example": "ラ ra · リ ri · ル ru · レ re · ロ ro",
+  "exampleAudio": "ラ、リ、ル、レ、ロ",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "ラ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ラ",
+        "リ",
+        "ル",
+        "レ",
+        "ロ"
+      ],
+      "answer": "ラ"
+    },
+    "read": {
+      "source": "リ",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ra",
+        "ri",
+        "ru",
+        "re",
+        "ro"
+      ],
+      "answer": "ri"
+    },
+    "speak": {
+      "prompt": "读出 ラ、リ",
+      "model": "ラ、リ",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 ri 配对的片假名。",
+      "answers": [
+        "リ"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "リ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ラ",
+        "リ",
+        "ル",
+        "レ",
+        "ロ"
+      ],
+      "answer": "リ"
+    },
+    "read": {
+      "source": "ル",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ra",
+        "ri",
+        "ru",
+        "re",
+        "ro"
+      ],
+      "answer": "ru"
+    },
+    "speak": {
+      "prompt": "读出 リ、ル",
+      "model": "リ、ル",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 ru 配对的片假名。",
+      "answers": [
+        "ル"
+      ]
+    }
+  }
+}

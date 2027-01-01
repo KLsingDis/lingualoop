@@ -1,0 +1,94 @@
+{
+  "id": "en-11-intro",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "phrases": [
+    [
+      "my name is",
+      "我的名字是"
+    ],
+    [
+      "from",
+      "来自"
+    ],
+    [
+      "nice to meet you",
+      "很高兴认识你"
+    ]
+  ],
+  "example": "My name is Kim. I'm from Seoul. — 我叫金，来自首尔。",
+  "title": "初次见面",
+  "goal": "辨认家乡和称呼，给新同学介绍自己。",
+  "tip": "I'm from 表示来自哪里，I live in 表示现在住在哪里。把例句换成自己的名字和家乡，脱稿说，再手写。说自己和同伴来自同一地方时把 I'm 换成 We're。",
+  "practice": {
+    "listen": {
+      "source": "I'm Ben. I'm from London, but I live in Paris.",
+      "prompt": "Ben 来自哪里？",
+      "options": [
+        "巴黎",
+        "伦敦",
+        "罗马"
+      ],
+      "answer": "伦敦"
+    },
+    "speak": {
+      "prompt": "你是 Sam，向新同学问好、报名字并表示很高兴认识对方。",
+      "model": "Hi, I'm Sam. Nice to meet you.",
+      "criteria": "听得出问候、名字和见面的喜悦。"
+    },
+    "read": {
+      "source": "Hi! I'm Lee. I'm from Seoul. I live in Rome now.",
+      "prompt": "Lee 现在住在哪里？",
+      "options": [
+        "罗马",
+        "首尔",
+        "伦敦"
+      ],
+      "answer": "罗马"
+    },
+    "write": {
+      "prompt": "给同学打字介绍你来自北京，用第一人称和 from。",
+      "answers": [
+        "I'm from Beijing.",
+        "I am from Beijing.",
+        "I’m from Beijing."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "My name is Susan. Please call me Sue.",
+      "prompt": "对方希望怎么称呼她？",
+      "options": [
+        "Susan",
+        "Sam",
+        "Sue"
+      ],
+      "answer": "Sue"
+    },
+    "speak": {
+      "prompt": "告诉同桌你来自伦敦，再反问对方来自哪里。",
+      "model": "I'm from London. How about you?",
+      "criteria": "说出伦敦，并给对方回答的机会。"
+    },
+    "read": {
+      "source": "Sam and I live in London. We're both from Paris.",
+      "prompt": "两人都来自哪里？",
+      "options": [
+        "伦敦",
+        "巴黎",
+        "首尔"
+      ],
+      "answer": "巴黎"
+    },
+    "write": {
+      "prompt": "代表你和同伴给小组发消息，用 we 和 from 写你们来自东京。",
+      "answers": [
+        "We're from Tokyo.",
+        "We are from Tokyo.",
+        "We’re from Tokyo."
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "id": "ja-00-first-kana",
+  "lang": "ja",
+  "title": "日语第一课 · あ・い・う",
+  "goal": "听辨、认读和输入三个平假名。",
+  "phrases": [
+    [
+      "あ",
+      "a"
+    ],
+    [
+      "い",
+      "i"
+    ],
+    [
+      "う",
+      "u"
+    ]
+  ],
+  "example": "あい — 两拍，あ、い",
+  "exampleAudio": "あい",
+  "tip": "启用日语输入法并切到平假名，输入 a / i / u 得到 あ / い / う，确认候选后再检查。う 的嘴唇不要明显前突。",
+  "practice": {
+    "listen": {
+      "source": "あい",
+      "prompt": "听到哪一组假名？",
+      "options": [
+        "あい",
+        "いあ",
+        "うい"
+      ],
+      "answer": "あい"
+    },
+    "read": {
+      "source": "い",
+      "prompt": "这个假名对应哪个音？",
+      "options": [
+        "a",
+        "i",
+        "u"
+      ],
+      "answer": "i"
+    },
+    "speak": {
+      "prompt": "按 あ、い 的顺序念两拍。",
+      "model": "あい",
+      "criteria": "对照播放示例，核对发音和顺序。"
+    },
+    "write": {
+      "prompt": "用平假名输入 i。",
+      "answers": [
+        "い"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "いう",
+      "prompt": "听到哪一组假名？",
+      "options": [
+        "あい",
+        "いう",
+        "うい"
+      ],
+      "answer": "いう"
+    },
+    "read": {
+      "source": "う",
+      "prompt": "这个假名对应哪个音？",
+      "options": [
+        "u",
+        "a",
+        "i"
+      ],
+      "answer": "u"
+    },
+    "speak": {
+      "prompt": "按 い、う 的顺序念两拍。",
+      "model": "いう",
+      "criteria": "对照播放示例，核对发音和顺序。"
+    },
+    "write": {
+      "prompt": "用平假名输入 u。",
+      "answers": [
+        "う"
+      ]
+    }
+  }
+}

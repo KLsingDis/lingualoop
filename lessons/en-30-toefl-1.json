@@ -1,0 +1,87 @@
+{
+  "license": "原创 · MIT",
+  "id": "en-30-toefl-1",
+  "lang": "en",
+  "track": "toefl",
+  "level": "备考练习",
+  "title": "托福 iBT · 细节与条件",
+  "goal": "用原创材料练听辨、阅读推断和表达。",
+  "phrases": [
+    [
+      "waiting list",
+      "候补名单"
+    ],
+    [
+      "let me know",
+      "告知我"
+    ]
+  ],
+  "example": "The campus workshop is full. Students who register by Thursday will be put on a waiting list and notified if space becomes available.",
+  "tip": "练习短题并做换题复测。写作环节为短填空，口语为自评。本练习采用局部任务，不换算官方分数。",
+  "practice": {
+    "listen": {
+      "source": "The lab is closed this morning. Pick up the equipment after two, and return it to the second-floor office before five.",
+      "prompt": "Where should the equipment be returned?",
+      "options": [
+        "The second-floor office",
+        "The lab",
+        "The front desk"
+      ],
+      "answer": "The second-floor office"
+    },
+    "read": {
+      "source": "The campus workshop is full. Students who register by Thursday will be put on a waiting list and notified if space becomes available.",
+      "prompt": "What happens if you register by Thursday?",
+      "options": [
+        "You join a waiting list.",
+        "Your place is guaranteed.",
+        "You skip the workshop."
+      ],
+      "answer": "You join a waiting list."
+    },
+    "speak": {
+      "prompt": "把自己当作接收通知的学生，读出材料，再脱稿说明下一步怎么做。 The campus workshop is full. Students who register by Thursday will be put on a waiting list and notified if space becomes available.",
+      "model": "The campus workshop is full. Students who register by Thursday will be put on a waiting list and notified if space becomes available.",
+      "criteria": "核对关键信息与限制条件，自己判断是否说清楚。"
+    },
+    "write": {
+      "prompt": "Complete this email request: Could you ___ me know if a spot opens?",
+      "answers": [
+        "let"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Before you leave the equipment room, check that the charger is inside the case. A spare charger is available from the librarian.",
+      "prompt": "What should you check before leaving?",
+      "options": [
+        "That the charger is in the case",
+        "That the room is locked",
+        "That a spare is booked"
+      ],
+      "answer": "That the charger is in the case"
+    },
+    "read": {
+      "source": "The tutoring center closes at four on Fridays. Appointments booked after four will move online, and students will get a link by email.",
+      "prompt": "What changes for a Friday appointment at five?",
+      "options": [
+        "It moves online.",
+        "It is cancelled.",
+        "It starts at four."
+      ],
+      "answer": "It moves online."
+    },
+    "speak": {
+      "prompt": "把自己当作接收通知的学生，读出材料，再脱稿说明下一步怎么做。 The tutoring center closes at four on Fridays. Appointments booked after four will move online, and students will get a link by email.",
+      "model": "The tutoring center closes at four on Fridays. Appointments booked after four will move online, and students will get a link by email.",
+      "criteria": "核对关键信息与限制条件，自己判断是否说清楚。"
+    },
+    "write": {
+      "prompt": "Complete the interview response: I would send an email ___ confirm the change.",
+      "answers": [
+        "to"
+      ]
+    }
+  }
+}

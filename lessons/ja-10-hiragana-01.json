@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-hiragana-01",
+  "lang": "ja",
+  "track": "hiragana",
+  "level": "零基础",
+  "title": "平假名 · あ い う え お",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "あ",
+      "平假名 · a"
+    ],
+    [
+      "い",
+      "平假名 · i"
+    ],
+    [
+      "う",
+      "平假名 · u"
+    ],
+    [
+      "え",
+      "平假名 · e"
+    ],
+    [
+      "お",
+      "平假名 · o"
+    ]
+  ],
+  "example": "あ a · い i · う u · え e · お o",
+  "exampleAudio": "あ、い、う、え、お",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "あ",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "あ",
+        "い",
+        "う",
+        "え",
+        "お"
+      ],
+      "answer": "あ"
+    },
+    "read": {
+      "source": "い",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "a",
+        "i",
+        "u",
+        "e",
+        "o"
+      ],
+      "answer": "i"
+    },
+    "speak": {
+      "prompt": "读出 あ、い",
+      "model": "あ、い",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 i 配对的平假名。",
+      "answers": [
+        "い"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "い",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "あ",
+        "い",
+        "う",
+        "え",
+        "お"
+      ],
+      "answer": "い"
+    },
+    "read": {
+      "source": "う",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "a",
+        "i",
+        "u",
+        "e",
+        "o"
+      ],
+      "answer": "u"
+    },
+    "speak": {
+      "prompt": "读出 い、う",
+      "model": "い、う",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 u 配对的平假名。",
+      "answers": [
+        "う"
+      ]
+    }
+  }
+}

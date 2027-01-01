@@ -1,0 +1,100 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-01-cafe",
+  "title": "在咖啡店点单",
+  "goal": "听清饮品和数量，给同伴发一条点单消息。",
+  "phrases": [
+    [
+      "tea",
+      "茶"
+    ],
+    [
+      "coffee",
+      "咖啡"
+    ],
+    [
+      "two cups of",
+      "两杯……"
+    ],
+    [
+      "please",
+      "请"
+    ]
+  ],
+  "example": "Two cups of tea, please. — 请给我两杯茶。",
+  "tip": "一杯用 a cup of，两杯用 two cups of。先说数量，再说饮品。加上 to go 就是打包。",
+  "practice": {
+    "listen": {
+      "source": "One cup of coffee and two cups of tea, please.",
+      "prompt": "客人要几杯茶？",
+      "options": [
+        "一杯",
+        "两杯",
+        "三杯"
+      ],
+      "answer": "两杯"
+    },
+    "speak": {
+      "prompt": "你在柜台，点一杯茶并说明要打包。",
+      "model": "A cup of tea to go, please.",
+      "criteria": "说清一杯、茶、打包三个信息，能连贯说完。"
+    },
+    "read": {
+      "source": "Order 16: two coffees, one tea. The tea is for Mia.",
+      "prompt": "Mia 喝什么？",
+      "options": [
+        "茶",
+        "咖啡",
+        "水"
+      ],
+      "answer": "茶"
+    },
+    "write": {
+      "prompt": "给店员留言，请给我两杯咖啡。用 cups of 和 please。",
+      "answers": [
+        "Two cups of coffee, please.",
+        "Two cups of coffee please.",
+        "Please give me two cups of coffee."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Two cups of coffee to go, and a tea for here.",
+      "prompt": "要带走的是哪一份？",
+      "options": [
+        "一杯茶",
+        "一杯咖啡",
+        "两杯咖啡"
+      ],
+      "answer": "两杯咖啡"
+    },
+    "speak": {
+      "prompt": "同伴要两杯茶，你再加一杯咖啡。请一次说完。",
+      "model": "Two cups of tea and a cup of coffee, please.",
+      "criteria": "两种饮品的数量都对，能礼貌地提出请求。"
+    },
+    "read": {
+      "source": "Sam: I have the coffee. Can you get two teas to go?",
+      "prompt": "Sam 还想让你买什么？",
+      "options": [
+        "两杯咖啡",
+        "两杯茶",
+        "一杯茶"
+      ],
+      "answer": "两杯茶"
+    },
+    "write": {
+      "prompt": "发消息点一杯茶，说明打包。用 to go 和 please。",
+      "answers": [
+        "A cup of tea to go, please.",
+        "One tea to go, please.",
+        "A tea to go, please.",
+        "A cup of tea to go please.",
+        "One cup of tea to go, please."
+      ]
+    }
+  }
+}

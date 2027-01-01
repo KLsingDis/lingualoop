@@ -1,0 +1,108 @@
+{
+  "license": "原创 · MIT",
+  "id": "ja-10-hiragana-07",
+  "lang": "ja",
+  "track": "hiragana",
+  "level": "零基础",
+  "title": "平假名 · ま み む め も",
+  "goal": "听辨、认读与默写本组符号。",
+  "phrases": [
+    [
+      "ま",
+      "平假名 · ma"
+    ],
+    [
+      "み",
+      "平假名 · mi"
+    ],
+    [
+      "む",
+      "平假名 · mu"
+    ],
+    [
+      "め",
+      "平假名 · me"
+    ],
+    [
+      "も",
+      "平假名 · mo"
+    ]
+  ],
+  "example": "ま ma · み mi · む mu · め me · も mo",
+  "exampleAudio": "ま、み、む、め、も",
+  "tip": "用日语输入法输入转写后确认假名。を／ヲ 输入 wo，ん／ン 输入 nn。",
+  "practice": {
+    "listen": {
+      "source": "ま",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ま",
+        "み",
+        "む",
+        "め",
+        "も"
+      ],
+      "answer": "ま"
+    },
+    "read": {
+      "source": "み",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ma",
+        "mi",
+        "mu",
+        "me",
+        "mo"
+      ],
+      "answer": "mi"
+    },
+    "speak": {
+      "prompt": "读出 ま、み",
+      "model": "ま、み",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 mi 配对的平假名。",
+      "answers": [
+        "み"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "み",
+      "prompt": "听示例，选出对应的本组符号。",
+      "options": [
+        "ま",
+        "み",
+        "む",
+        "め",
+        "も"
+      ],
+      "answer": "み"
+    },
+    "read": {
+      "source": "む",
+      "prompt": "选出与材料配对的 转写。",
+      "options": [
+        "ma",
+        "mi",
+        "mu",
+        "me",
+        "mo"
+      ],
+      "answer": "mu"
+    },
+    "speak": {
+      "prompt": "读出 み、む",
+      "model": "み、む",
+      "criteria": "对照示例核对目标音。"
+    },
+    "write": {
+      "prompt": "输入与 mu 配对的平假名。",
+      "answers": [
+        "む"
+      ]
+    }
+  }
+}

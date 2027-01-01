@@ -1,0 +1,97 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-02-meet",
+  "title": "约好见面时间",
+  "goal": "听出时间变化，确认见面时间和地点。",
+  "phrases": [
+    [
+      "Let's meet",
+      "我们见面吧"
+    ],
+    [
+      "at noon",
+      "在中午"
+    ],
+    [
+      "at the station",
+      "在车站"
+    ],
+    [
+      "at the park",
+      "在公园"
+    ]
+  ],
+  "example": "Let's meet at the park at noon. — 我们中午在公园见。",
+  "tip": "见面地点和钟点都可以用 at。中午说 at noon，三点说 at three。听到 instead 要留意改后的安排。",
+  "practice": {
+    "listen": {
+      "source": "Let's meet at the station at noon. The park is too far.",
+      "prompt": "在哪里见面？",
+      "options": [
+        "公园",
+        "车站",
+        "咖啡店"
+      ],
+      "answer": "车站"
+    },
+    "speak": {
+      "prompt": "邀请朋友三点在公园见。",
+      "model": "Let's meet at the park at three.",
+      "criteria": "有邀请，地点是公园，钟点是三点。"
+    },
+    "read": {
+      "source": "Ben: Is noon OK? Mia: I work until two. Can we meet at three instead? Ben: Yes!",
+      "prompt": "最后定在几点？",
+      "options": [
+        "十二点",
+        "两点",
+        "三点"
+      ],
+      "answer": "三点"
+    },
+    "write": {
+      "prompt": "用 Let's meet 写一条邀请，中午在车站见。",
+      "answers": [
+        "Let's meet at the station at noon.",
+        "Let's meet at noon at the station."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I can't meet at three. Let's meet at noon instead.",
+      "prompt": "改到几点？",
+      "options": [
+        "中午十二点",
+        "三点",
+        "两点"
+      ],
+      "answer": "中午十二点"
+    },
+    "speak": {
+      "prompt": "朋友提议在公园见。请把地点改成车站，时间定为中午。",
+      "model": "Let's meet at the station at noon instead.",
+      "criteria": "说明更换地点，车站和中午两个信息准确。"
+    },
+    "read": {
+      "source": "Meet at the park at two. If it rains, meet at the station. It is raining now.",
+      "prompt": "现在应该去哪里？",
+      "options": [
+        "车站",
+        "公园",
+        "家"
+      ],
+      "answer": "车站"
+    },
+    "write": {
+      "prompt": "用 Let's meet 写一条邀请，三点在公园见。时间用英文。",
+      "answers": [
+        "Let's meet at the park at three.",
+        "Let's meet at three at the park.",
+        "Let's meet at the park at three o'clock."
+      ]
+    }
+  }
+}

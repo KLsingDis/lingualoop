@@ -1,18 +1,105 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>打出来 · 语言拼写练习</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<header><h1>打出来</h1><p>认得不算会，打出来才算。英语 / 日语拼写练习</p></header>
-<nav>
-<button data-lang="en" class="active">英语</button><button data-lang="ja">日语</button>
-<button id="modeBtn">模式：看中文打</button><button id="wrongBtn">错题本 (<span id="wrongCount">0</span>)</button>
-<label class="import">导入题库<input id="file" type="file" accept=".csv,.tsv,.txt,.json" hidden></label>
-</nav>
-<section class="card">
-<div class="meta"><span id="progress"></span><span id="score"></span></div>
-<div id="prompt" class="prompt"></div><div id="hint" class="hint"></div>
-<div id="slots" class="slots" aria-label="拼写进度"></div>
-<input id="answer" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="在这里打字，回车检查">
-<div id="feedback"></div>
-<div class="row"><button id="speak">🔊 发音</button><button id="check" class="primary">检查</button><button id="show">看答案</button><button id="next">下一题 →</button></div>
-</section>
-<p class="note">发音用浏览器自带语音（iPhone / 安卓 / 电脑都能用，不用下载音频）。进度和错题只存在本机浏览器。题库格式见 README，可导入 CSV / TSV / JSON。</p>
-</main><script src="data/seed.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>打出来 · 语言拼写练习</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>
+        <svg aria-hidden="true" viewBox="0 0 44 44" class="logo">
+          <rect x="1" y="1" width="42" height="42" rx="13" fill="currentColor"/>
+          <path d="M12 15h2m7 0h2m7 0h2M12 22h2m7 0h2m7 0h2M16 29h12" stroke="white" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        打出来
+      </h1>
+      <div class="switch" role="group" aria-label="学习语言">
+        <button data-lang="en">英语</button><button data-lang="ja">日语</button>
+      </div>
+    </header>
+    <nav aria-label="练习方式">
+      <button data-tab="daily">今日背诵</button>
+      <button data-tab="course">课程</button>
+      <button data-tab="free">自由练习</button>
+      <button data-tab="wrong">错题本 <span id="wrongCount"></span></button>
+      <button id="import">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+        导入<span>题库</span>
+      </button>
+      <input id="file" type="file" accept=".csv,.tsv,.txt,.json" hidden>
+    </nav>
+    <details id="habit">
+      <summary><strong id="streak"></strong><span id="target" role="status"></span><span>设置</span></summary>
+      <div class="preferences">
+        <label>跟打 <select id="copies"><option>3</option><option>4</option><option>5</option></select> 遍</label>
+        <label>每日目标 <select id="goal"><option>1</option><option>3</option><option>5</option></select> 词</label>
+        <label><input type="checkbox" id="notify"> 每日页内提醒</label>
+        <input type="time" id="clock" aria-label="提醒时间" value="19:00">
+      </div>
+      <p>跟打次数从下一轮跟打开始生效，之后独立默写两遍。英日合计，今日背诵或课程必背过关 1 词就能续上连续天数。加练不计。提醒仅在页面打开时显示。</p>
+    <a class="link" href="samples/compare/index.html" target="_blank" rel="noopener">试听日语发音 · VOICEVOX 与 B、D（新窗口）</a>
+    </details>
+    <div id="nudge" role="status" hidden><span></span><button>今天不再提醒</button></div>
+    <div id="warning" role="alert" hidden></div>
+    <section id="course" aria-label="课程" hidden></section>
+    <section class="card" id="spelling" aria-label="拼写练习">
+      <div class="meta">
+        <span id="progress"></span>
+        <progress id="bar" aria-label="完成进度" value="0" max="5"></progress>
+        <button id="modeBtn"></button>
+      </div>
+      <div id="steps" aria-label="新词学习步骤">
+        <span>跟打</span><i></i><span>默写 1</span><i></i><span>默写 2</span>
+      </div>
+      <div id="question" aria-live="polite">
+        <div class="word">
+          <h2 id="prompt" dir="auto"></h2>
+          <button id="speak" title="播放发音" aria-label="播放发音">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
+          </button>
+        </div>
+        <div id="hint"></div>
+      </div>
+      <section id="handwriting" aria-label="手写练习" hidden>
+        <p id="writingHint"></p>
+        <div class="writing-grid">
+          <span id="writingGuide" aria-hidden="true"></span>
+          <canvas id="writingCanvas" width="560" height="560" aria-label="手写练习格"></canvas>
+        </div>
+        <button id="clearWriting" type="button" class="secondary">清空重写</button>
+      </section>
+      <form id="practice">
+        <div id="phoneticKeys"></div>
+        <div class="entry">
+          <input id="answer" aria-label="拼写答案" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done">
+          <button id="check" class="primary" type="submit">检查</button>
+        </div>
+        <div id="extras">
+          <div id="feedback" role="status"></div>
+          <button id="show" type="button">想不起来</button>
+        </div>
+      </form>
+      <button id="again" class="primary" hidden>再练一轮</button>
+    </section>
+    <footer>
+      <span id="note"></span>
+      <span class="local">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        进度仅存本机
+      </span>
+    </footer>
+  </main>
+  <script src="data/seed.js"></script>
+  <script src="study.js"></script>
+  <script src="handwriting.js"></script>
+  <script src="course.js"></script>
+  <script src="data/lessons.js"></script>
+  <script src="lesson-ui.js"></script>
+  <script src="data/voices.js"></script>
+  <script src="voice.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

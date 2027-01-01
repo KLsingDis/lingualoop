@@ -1,0 +1,99 @@
+{
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "id": "en-07-hotel",
+  "title": "入住酒店和寄存行李",
+  "goal": "听清入住与退房时间，向前台询问能否寄存行李。",
+  "phrases": [
+    [
+      "check in",
+      "办理入住"
+    ],
+    [
+      "check out",
+      "退房"
+    ],
+    [
+      "luggage",
+      "行李"
+    ],
+    [
+      "front desk",
+      "前台"
+    ]
+  ],
+  "example": "Can I leave my luggage here? — 我可以把行李寄存在这里吗？",
+  "tip": "check in 和 check out 表示两个不同的动作。用 before 或 after 说明寄存行李的时间。",
+  "practice": {
+    "listen": {
+      "source": "You can check in at three. Until then, leave your luggage at the front desk.",
+      "prompt": "房间几点可以入住？",
+      "options": [
+        "一点",
+        "三点",
+        "五点"
+      ],
+      "answer": "三点"
+    },
+    "speak": {
+      "prompt": "你到早了，问前台能否在入住前寄存行李。",
+      "model": "Can I leave my luggage here before I check in?",
+      "criteria": "说到行李，明确是在入住之前，并提出请求。"
+    },
+    "read": {
+      "source": "Breakfast: 7 to 9 am. Check out by 11 am. Rooms ready at 3 pm.",
+      "prompt": "最迟几点退房？",
+      "options": [
+        "上午九点",
+        "下午三点",
+        "上午十一点"
+      ],
+      "answer": "上午十一点"
+    },
+    "write": {
+      "prompt": "给酒店写一句“我能在三点入住吗”，用 Can I 和 check in。",
+      "answers": [
+        "Can I check in at three?",
+        "Can I check in at 3?",
+        "Can I check in at three o’clock?",
+        "Can I check in at three o'clock?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Please check out by ten. You can leave your bags with us until six.",
+      "prompt": "最晚几点取走寄存的行李？",
+      "options": [
+        "六点",
+        "十点",
+        "四点"
+      ],
+      "answer": "六点"
+    },
+    "speak": {
+      "prompt": "你想多留一会儿，问前台能否中午退房。",
+      "model": "Can I check out at noon?",
+      "criteria": "询问退房时间，说清中午。"
+    },
+    "read": {
+      "source": "After checkout, take bags to the luggage room next to the café. Collect your key deposit at the front desk.",
+      "prompt": "退房后把行李送到哪里？",
+      "options": [
+        "前台",
+        "行李房",
+        "咖啡厅内"
+      ],
+      "answer": "行李房"
+    },
+    "write": {
+      "prompt": "用 Can I leave my luggage 开头，问能否退房后在这里寄存行李。",
+      "answers": [
+        "Can I leave my luggage here after I check out?",
+        "Can I leave my luggage here after checkout?",
+        "Can I leave my luggage here after check-out?"
+      ]
+    }
+  }
+}

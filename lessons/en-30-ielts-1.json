@@ -1,0 +1,87 @@
+{
+  "license": "原创 · MIT",
+  "id": "en-30-ielts-1",
+  "lang": "en",
+  "track": "ielts",
+  "level": "备考练习",
+  "title": "雅思 Academic · 细节与条件",
+  "goal": "用原创材料练听辨、阅读推断和表达。",
+  "phrases": [
+    [
+      "whereas",
+      "连接分句表示相比之下"
+    ],
+    [
+      "rose from",
+      "从某个数值上升"
+    ]
+  ],
+  "example": "In a trial, library weekend visits rose from 120 to 180 after opening hours were extended. The researchers did not track weekday visits.",
+  "tip": "练习短题并做换题复测。写作环节为短填空，口语为自评。本练习采用局部任务，不换算官方分数。",
+  "practice": {
+    "listen": {
+      "source": "The gallery opens at nine, but the school group should use the side entrance at ten fifteen. The main door will be reserved for a delivery.",
+      "prompt": "When should the school group arrive?",
+      "options": [
+        "10:15",
+        "9:00",
+        "10:50"
+      ],
+      "answer": "10:15"
+    },
+    "read": {
+      "source": "In a trial, library weekend visits rose from 120 to 180 after opening hours were extended. The researchers did not track weekday visits.",
+      "prompt": "Which claim does the text support?",
+      "options": [
+        "Weekend visits increased.",
+        "Weekday visits decreased.",
+        "All visits doubled."
+      ],
+      "answer": "Weekend visits increased."
+    },
+    "speak": {
+      "prompt": "先读材料，再脱稿概括主要变化，并说出材料没有证明什么。 In a trial, library weekend visits rose from 120 to 180 after opening hours were extended. The researchers did not track weekday visits.",
+      "model": "In a trial, library weekend visits rose from 120 to 180 after opening hours were extended. The researchers did not track weekday visits.",
+      "criteria": "核对关键信息与限制条件，自己判断是否说清楚。"
+    },
+    "write": {
+      "prompt": "Complete the trend sentence: Weekend visits rose ___ 120 to 180.",
+      "answers": [
+        "from"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "You can collect your badge in Room B on Monday. On Tuesday, collection moves downstairs to the reception desk.",
+      "prompt": "Where do you collect a badge on Tuesday?",
+      "options": [
+        "At reception",
+        "Room B",
+        "The main hall"
+      ],
+      "answer": "At reception"
+    },
+    "read": {
+      "source": "The city added sheltered bicycle parking in two districts. Cycling rose in both, but the report does not say whether the increase was caused by the shelters.",
+      "prompt": "What conclusion is justified?",
+      "options": [
+        "Cycling increased in both districts.",
+        "Shelters caused the change.",
+        "Cycling declined."
+      ],
+      "answer": "Cycling increased in both districts."
+    },
+    "speak": {
+      "prompt": "先读材料，再脱稿概括主要变化，并说出材料没有证明什么。 The city added sheltered bicycle parking in two districts. Cycling rose in both, but the report does not say whether the increase was caused by the shelters.",
+      "model": "The city added sheltered bicycle parking in two districts. Cycling rose in both, but the report does not say whether the increase was caused by the shelters.",
+      "criteria": "核对关键信息与限制条件，自己判断是否说清楚。"
+    },
+    "write": {
+      "prompt": "Complete the comparison: Cycling rose ___ both districts.",
+      "answers": [
+        "in"
+      ]
+    }
+  }
+}

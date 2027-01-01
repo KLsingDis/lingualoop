@@ -1,0 +1,91 @@
+{
+  "level": "零基础",
+  "license": "原创 · MIT",
+  "id": "en-00-first-sounds",
+  "lang": "en",
+  "title": "英语第一课 · 从字母到 Sam",
+  "goal": "区分字母名与词音，尝试拼读 Sam。",
+  "phrases": [
+    [
+      "s",
+      "词首 /s/，像 sun 开头"
+    ],
+    [
+      "a",
+      "/æ/，像 am 开头"
+    ],
+    [
+      "m",
+      "词首 /m/，像 moon 开头"
+    ]
+  ],
+  "example": "Sam /sæm/",
+  "exampleAudio": "Sam",
+  "tip": "按 S → A → M 输入 Sam。字母 A 的名称是 /eɪ/，在 Sam 中发 /æ/。先听整词，再尝试把 /s/、/æ/、/m/ 连起来。",
+  "practice": {
+    "listen": {
+      "source": "Sam",
+      "prompt": "听到哪个名字？",
+      "options": [
+        "Sam",
+        "Max",
+        "Pam"
+      ],
+      "answer": "Sam"
+    },
+    "read": {
+      "source": "am",
+      "prompt": "哪个音对应最前面的 a？",
+      "options": [
+        "/æ/",
+        "/m/",
+        "/s/"
+      ],
+      "answer": "/æ/"
+    },
+    "speak": {
+      "prompt": "把 /s/、/æ/、/m/ 连起来。",
+      "model": "Sam",
+      "criteria": "对照播放示例，核对发音和顺序。"
+    },
+    "write": {
+      "prompt": "输入由 /s/、/æ/、/m/ 组成的名字。",
+      "answers": [
+        "Sam"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "am",
+      "prompt": "听到哪个词？",
+      "options": [
+        "Sam",
+        "am",
+        "as"
+      ],
+      "answer": "am"
+    },
+    "read": {
+      "source": "Sam",
+      "prompt": "哪个音对应最后的 m？",
+      "options": [
+        "/æ/",
+        "/s/",
+        "/m/"
+      ],
+      "answer": "/m/"
+    },
+    "speak": {
+      "prompt": "把 /æ/、/m/ 连起来。",
+      "model": "am",
+      "criteria": "对照播放示例，核对发音和顺序。"
+    },
+    "write": {
+      "prompt": "输入由 /æ/、/m/ 组成的词。",
+      "answers": [
+        "am"
+      ]
+    }
+  }
+}
