@@ -1,0 +1,89 @@
+{
+  "id": "en-23-laundry",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "自助洗衣",
+  "goal": "分辨洗衣和烘干，提醒室友剩余时间。",
+  "phrases": [
+    [
+      "washer",
+      "洗衣机"
+    ],
+    [
+      "dryer",
+      "烘干机"
+    ]
+  ],
+  "example": "The dryer is still running. — 烘干机还在运转。",
+  "tip": "still running 表示仍在运行，has stopped 表示已经停了。换成洗衣机说两种状态。",
+  "practice": {
+    "listen": {
+      "source": "The washer takes thirty minutes. The dryer takes twenty.",
+      "prompt": "烘干需几分钟？",
+      "options": [
+        "三十",
+        "二十",
+        "五十"
+      ],
+      "answer": "二十"
+    },
+    "speak": {
+      "prompt": "告诉室友洗衣机还在运行。",
+      "model": "The washer is still running.",
+      "criteria": "说对机器和当前状态。"
+    },
+    "read": {
+      "source": "Washer 3: busy. Dryer 4: free. Dryer 5: busy.",
+      "prompt": "哪台可以马上用？",
+      "options": [
+        "四号",
+        "三号",
+        "五号"
+      ],
+      "answer": "四号"
+    },
+    "write": {
+      "prompt": "告诉室友二号房的洗衣机还在运行。用 washer 和 still running。",
+      "answers": [
+        "The washer in room two is still running.",
+        "The washer in room 2 is still running."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The dryer has stopped. The washer has ten minutes left.",
+      "prompt": "哪台机器已经停了？",
+      "options": [
+        "烘干机",
+        "洗衣机",
+        "两台"
+      ],
+      "answer": "烘干机"
+    },
+    "speak": {
+      "prompt": "提醒室友还有十分钟就洗完。",
+      "model": "The washer has ten minutes left.",
+      "criteria": "说明洗衣机还剩十分钟。"
+    },
+    "read": {
+      "source": "Drying ends at six. Please collect your clothes by six fifteen.",
+      "prompt": "最晚什么时候取衣？",
+      "options": [
+        "六点",
+        "五点半",
+        "六点十五"
+      ],
+      "answer": "六点十五"
+    },
+    "write": {
+      "prompt": "给室友留言，三号烘干机已经停了。用 Dryer 和 has stopped，不缩写。",
+      "answers": [
+        "Dryer three has stopped.",
+        "Dryer 3 has stopped.",
+        "Dryer number three has stopped."
+      ]
+    }
+  }
+}

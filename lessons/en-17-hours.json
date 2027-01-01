@@ -1,0 +1,88 @@
+{
+  "id": "en-17-hours",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "查询营业时间",
+  "goal": "听清开关门时间，按不同日期安排到店。",
+  "phrases": [
+    [
+      "open",
+      "开门"
+    ],
+    [
+      "close",
+      "关门"
+    ]
+  ],
+  "example": "What time do you close? — 你们几点关门？",
+  "tip": "问店家用 do you，问一家店用 does the shop，后面都接动词原形。把关门改成开门再提问。",
+  "practice": {
+    "listen": {
+      "source": "We open at nine and close at five on weekdays.",
+      "prompt": "工作日几点关门？",
+      "options": [
+        "九点",
+        "五点",
+        "六点"
+      ],
+      "answer": "五点"
+    },
+    "speak": {
+      "prompt": "向店员询问周日几点开门。",
+      "model": "What time do you open on Sundays?",
+      "criteria": "问的是开门，指明周日。"
+    },
+    "read": {
+      "source": "Cafe hours: Monday to Friday, 8 to 4. Saturday, 11 to 3.",
+      "prompt": "周六几点开门？",
+      "options": [
+        "十一点",
+        "八点",
+        "三点"
+      ],
+      "answer": "十一点"
+    },
+    "write": {
+      "prompt": "用 What time 和 do you 问店员今天几点关门。",
+      "answers": [
+        "What time do you close today?",
+        "What time do you close today, please?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "On Saturday we open at ten, one hour later than usual.",
+      "prompt": "周六几点开门？",
+      "options": [
+        "九点",
+        "十一点",
+        "十点"
+      ],
+      "answer": "十点"
+    },
+    "speak": {
+      "prompt": "向朋友询问书店今天几点关门。",
+      "model": "What time does the bookstore close today?",
+      "criteria": "问书店关门时间，说明今天。"
+    },
+    "read": {
+      "source": "Library notice: The doors close at six. The desk closes at five.",
+      "prompt": "服务台几点关闭？",
+      "options": [
+        "六点",
+        "五点",
+        "七点"
+      ],
+      "answer": "五点"
+    },
+    "write": {
+      "prompt": "用 What time 和 the shop 问朋友商店几点开门。",
+      "answers": [
+        "What time does the shop open?",
+        "What time does the shop open, please?"
+      ]
+    }
+  }
+}

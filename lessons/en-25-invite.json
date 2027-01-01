@@ -1,0 +1,88 @@
+{
+  "id": "en-25-invite",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "婉拒与另约",
+  "goal": "听懂邀请和备选日期，拒绝后提出新安排。",
+  "phrases": [
+    [
+      "busy",
+      "忙的"
+    ],
+    [
+      "instead",
+      "改为"
+    ]
+  ],
+  "example": "How about Sunday instead? — 改到周日怎么样？",
+  "tip": "How about 后可以接日期或动词的 ing 形式。先提议周六，再提议去游泳。",
+  "practice": {
+    "listen": {
+      "source": "I'm busy on Friday. Can we meet on Saturday instead?",
+      "prompt": "提议改到哪天？",
+      "options": [
+        "周六",
+        "周五",
+        "周日"
+      ],
+      "answer": "周六"
+    },
+    "speak": {
+      "prompt": "告诉朋友周六没空，提议改到周日。",
+      "model": "I'm busy on Saturday. How about Sunday?",
+      "criteria": "先拒绝周六，再提出周日。"
+    },
+    "read": {
+      "source": "Movie night: Friday is full. Seats are available on Sunday only.",
+      "prompt": "哪天还能订座？",
+      "options": [
+        "周五",
+        "周六",
+        "周日"
+      ],
+      "answer": "周日"
+    },
+    "write": {
+      "prompt": "给朋友提议改到周一。用 How about 和 instead。",
+      "answers": [
+        "How about Monday instead?",
+        "How about Monday instead, then?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I don't feel like swimming. How about going for a walk?",
+      "prompt": "建议做什么？",
+      "options": [
+        "游泳",
+        "看电影",
+        "散步"
+      ],
+      "answer": "散步"
+    },
+    "speak": {
+      "prompt": "邀请朋友周五去看电影。",
+      "model": "How about seeing a movie on Friday?",
+      "criteria": "电影和周五都明确，语气是邀请。"
+    },
+    "read": {
+      "source": "Lee: Let's go skating. Kim: The rink is closed. Let's swim instead.",
+      "prompt": "Kim 提议什么？",
+      "options": [
+        "滑冰",
+        "游泳",
+        "散步"
+      ],
+      "answer": "游泳"
+    },
+    "write": {
+      "prompt": "给朋友提议改成游泳。用 How about 和 instead，活动只用一个词。",
+      "answers": [
+        "How about swimming instead?",
+        "How about swimming instead, then?"
+      ]
+    }
+  }
+}

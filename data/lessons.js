@@ -2648,6 +2648,898 @@ const LESSONS = [
     }
   },
   {
+    "id": "en-17-hours",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "查询营业时间",
+    "goal": "听清开关门时间，按不同日期安排到店。",
+    "phrases": [
+      [
+        "open",
+        "开门"
+      ],
+      [
+        "close",
+        "关门"
+      ]
+    ],
+    "example": "What time do you close? — 你们几点关门？",
+    "tip": "问店家用 do you，问一家店用 does the shop，后面都接动词原形。把关门改成开门再提问。",
+    "practice": {
+      "listen": {
+        "source": "We open at nine and close at five on weekdays.",
+        "prompt": "工作日几点关门？",
+        "options": [
+          "九点",
+          "五点",
+          "六点"
+        ],
+        "answer": "五点"
+      },
+      "speak": {
+        "prompt": "向店员询问周日几点开门。",
+        "model": "What time do you open on Sundays?",
+        "criteria": "问的是开门，指明周日。"
+      },
+      "read": {
+        "source": "Cafe hours: Monday to Friday, 8 to 4. Saturday, 11 to 3.",
+        "prompt": "周六几点开门？",
+        "options": [
+          "十一点",
+          "八点",
+          "三点"
+        ],
+        "answer": "十一点"
+      },
+      "write": {
+        "prompt": "用 What time 和 do you 问店员今天几点关门。",
+        "answers": [
+          "What time do you close today?",
+          "What time do you close today, please?"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "On Saturday we open at ten, one hour later than usual.",
+        "prompt": "周六几点开门？",
+        "options": [
+          "九点",
+          "十一点",
+          "十点"
+        ],
+        "answer": "十点"
+      },
+      "speak": {
+        "prompt": "向朋友询问书店今天几点关门。",
+        "model": "What time does the bookstore close today?",
+        "criteria": "问书店关门时间，说明今天。"
+      },
+      "read": {
+        "source": "Library notice: The doors close at six. The desk closes at five.",
+        "prompt": "服务台几点关闭？",
+        "options": [
+          "六点",
+          "五点",
+          "七点"
+        ],
+        "answer": "五点"
+      },
+      "write": {
+        "prompt": "用 What time 和 the shop 问朋友商店几点开门。",
+        "answers": [
+          "What time does the shop open?",
+          "What time does the shop open, please?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-18-payment",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "结账和收据",
+    "goal": "确认可用的支付方式，说明选择并索要收据。",
+    "phrases": [
+      [
+        "cash",
+        "现金"
+      ],
+      [
+        "receipt",
+        "收据"
+      ]
+    ],
+    "example": "Can I pay by card? — 可以刷卡吗？",
+    "tip": "刷卡说 by card，付现金说 in cash。用 Can I 询问，再用 I'll 表达决定。",
+    "practice": {
+      "listen": {
+        "source": "We take cards and cash, but not checks.",
+        "prompt": "哪种方式不能用？",
+        "options": [
+          "现金",
+          "银行卡",
+          "支票"
+        ],
+        "answer": "支票"
+      },
+      "speak": {
+        "prompt": "问收银员能否付现金。",
+        "model": "Can I pay in cash?",
+        "criteria": "提出疑问，明确现金。"
+      },
+      "read": {
+        "source": "Self checkout: cards only. For cash, go to desk two.",
+        "prompt": "现金结账去哪儿？",
+        "options": [
+          "二号柜台",
+          "自助机",
+          "一号柜台"
+        ],
+        "answer": "二号柜台"
+      },
+      "write": {
+        "prompt": "问店员这里能否付现金。用 Can I 开头，写出“这里”。",
+        "answers": [
+          "Can I pay in cash here?",
+          "Can I pay cash here?",
+          "Can I pay in cash here, please?"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The card reader is down. Please pay in cash today.",
+        "prompt": "今天应怎么付？",
+        "options": [
+          "现金",
+          "刷卡",
+          "支票"
+        ],
+        "answer": "现金"
+      },
+      "speak": {
+        "prompt": "告诉收银员你付现金，并要一张收据。",
+        "model": "I'll pay in cash. Can I have a receipt?",
+        "criteria": "说出支付方式和收据请求。"
+      },
+      "read": {
+        "source": "Choose a receipt: email or paper. Paper receipts print at desk three.",
+        "prompt": "在哪里打印纸质收据？",
+        "options": [
+          "一号柜台",
+          "二号柜台",
+          "三号柜台"
+        ],
+        "answer": "三号柜台"
+      },
+      "write": {
+        "prompt": "告诉店员你决定刷卡付款。用 I will 或缩写，支付方式用 by。",
+        "answers": [
+          "I will pay by card.",
+          "I'll pay by card.",
+          "I’ll pay by card."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-19-meal",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "调整餐点配料",
+    "goal": "区分去掉和加量，替同伴改餐。",
+    "phrases": [
+      [
+        "onions",
+        "洋葱"
+      ],
+      [
+        "without",
+        "不加"
+      ]
+    ],
+    "example": "I'd like a burger without onions. — 我想要一个不加洋葱的汉堡。",
+    "tip": "without 表示不要，extra 表示多加。把洋葱换成奶酪 cheese，再分别提出两种相反要求。",
+    "practice": {
+      "listen": {
+        "source": "One sandwich without cheese and one with extra onions.",
+        "prompt": "第一份三明治不要什么？",
+        "options": [
+          "奶酪",
+          "洋葱",
+          "番茄"
+        ],
+        "answer": "奶酪"
+      },
+      "speak": {
+        "prompt": "向店员要一个多加奶酪的汉堡。",
+        "model": "I'd like a burger with extra cheese.",
+        "criteria": "说清汉堡、奶酪和加量。"
+      },
+      "read": {
+        "source": "Order A: no onions. Order B: extra cheese. Order C: no cheese.",
+        "prompt": "谁不要奶酪？",
+        "options": [
+          "A",
+          "B",
+          "C"
+        ],
+        "answer": "C"
+      },
+      "write": {
+        "prompt": "给店家写不要洋葱的简短备注。用 No 开头，礼貌收尾。",
+        "answers": [
+          "No onions, please.",
+          "No onions please."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "Keep the cheese, but leave out the onions and tomatoes.",
+        "prompt": "哪样保留？",
+        "options": [
+          "洋葱",
+          "奶酪",
+          "番茄"
+        ],
+        "answer": "奶酪"
+      },
+      "speak": {
+        "prompt": "点一份不加番茄的三明治。",
+        "model": "Can I get a sandwich without tomatoes?",
+        "criteria": "点明三明治和去掉番茄。"
+      },
+      "read": {
+        "source": "Sam wants extra onions. Lee wants extra tomatoes. Both want cheese.",
+        "prompt": "谁要多加洋葱？",
+        "options": [
+          "Sam",
+          "Lee",
+          "两人"
+        ],
+        "answer": "Sam"
+      },
+      "write": {
+        "prompt": "写多加洋葱的简短备注。用 Extra 开头，礼貌收尾。",
+        "answers": [
+          "Extra onions, please.",
+          "Extra onions please."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-20-borrow",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "借用与归还",
+    "goal": "分清谁把物品借给谁，约定归还时间。",
+    "phrases": [
+      [
+        "borrow",
+        "借入"
+      ],
+      [
+        "lend",
+        "借出"
+      ]
+    ],
+    "example": "Can I borrow your pen? — 我能借用你的笔吗？",
+    "tip": "借入用 I borrow，借出用 you lend me。把 pen 换成 charger，用两种视角提问。",
+    "practice": {
+      "listen": {
+        "source": "Sam, can I borrow your charger? I'll bring it back at noon.",
+        "prompt": "对方什么时候归还？",
+        "options": [
+          "早上",
+          "中午",
+          "晚上"
+        ],
+        "answer": "中午"
+      },
+      "speak": {
+        "prompt": "向同学借一把伞，并承诺明天还。",
+        "model": "Can I borrow your umbrella? I'll return it tomorrow.",
+        "criteria": "借伞并承诺明天归还。"
+      },
+      "read": {
+        "source": "Mia lent her book to Leo. Sam lent Leo a pen.",
+        "prompt": "书是谁借出的？",
+        "options": [
+          "Leo",
+          "Sam",
+          "Mia"
+        ],
+        "answer": "Mia"
+      },
+      "write": {
+        "prompt": "问同伴能否借用他的手机。用 Can I 和 borrow，手机用 phone。",
+        "answers": [
+          "Can I borrow your phone?",
+          "Can I borrow your phone, please?",
+          "Can I please borrow your phone?"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I can lend you a pen, but I need my ruler today.",
+        "prompt": "说话人愿意借出什么？",
+        "options": [
+          "笔",
+          "尺子",
+          "书"
+        ],
+        "answer": "笔"
+      },
+      "speak": {
+        "prompt": "问同伴能否把他的书借给你，用 lend。",
+        "model": "Could you lend me your book?",
+        "criteria": "明确对方借出，自己借入，物品是书。"
+      },
+      "read": {
+        "source": "Please return the pen on Friday and the book on Monday.",
+        "prompt": "哪天还书？",
+        "options": [
+          "周五",
+          "周一",
+          "周二"
+        ],
+        "answer": "周一"
+      },
+      "write": {
+        "prompt": "问同伴能否把他的伞借给你。用 Can you 和 lend。",
+        "answers": [
+          "Can you lend me your umbrella?",
+          "Can you please lend me your umbrella?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-21-tickets",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "取票与入场",
+    "goal": "听清取票位置和入场要求，转告同伴。",
+    "phrases": [
+      [
+        "ticket",
+        "票"
+      ],
+      [
+        "gate",
+        "入口、闸口"
+      ]
+    ],
+    "example": "Where can I pick up my tickets? — 我在哪里取票？",
+    "tip": "at 指定地点，through 表示从某处通过。试着说在二号窗口取票，再从三号门进。",
+    "practice": {
+      "listen": {
+        "source": "Pick up your tickets at window two, then use gate four.",
+        "prompt": "几号窗口取票？",
+        "options": [
+          "四号",
+          "一号",
+          "二号"
+        ],
+        "answer": "二号"
+      },
+      "speak": {
+        "prompt": "向工作人员说明要取两张票。",
+        "model": "I'd like to pick up two tickets.",
+        "criteria": "说清取票和张数。"
+      },
+      "read": {
+        "source": "Online orders: window 5. New sales: window 3. Entrance: gate 1.",
+        "prompt": "网上订的票到几号窗口取？",
+        "options": [
+          "五号",
+          "三号",
+          "一号"
+        ],
+        "answer": "五号"
+      },
+      "write": {
+        "prompt": "给朋友发指令，请在三号窗口取票。用 Please、pick up the tickets，数字写英文。",
+        "answers": [
+          "Please pick up the tickets at window three.",
+          "Please, pick up the tickets at window three.",
+          "Pick up the tickets at window three, please.",
+          "Pick up the tickets at window three please."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "Gate one is closed. Please enter through gate five.",
+        "prompt": "从几号门进？",
+        "options": [
+          "一号",
+          "五号",
+          "三号"
+        ],
+        "answer": "五号"
+      },
+      "speak": {
+        "prompt": "向朋友说明一号门关闭，改走五号门。",
+        "model": "Gate one is closed. Use gate five.",
+        "criteria": "原入口关闭，给出新入口。"
+      },
+      "read": {
+        "source": "Blue tickets: gate 2. Red tickets: gate 6. Staff: gate 4.",
+        "prompt": "红票走几号门？",
+        "options": [
+          "二号",
+          "四号",
+          "六号"
+        ],
+        "answer": "六号"
+      },
+      "write": {
+        "prompt": "给同伴发指令，请从二号门进入。用 Please、enter through，数字写英文。",
+        "answers": [
+          "Please enter through gate two.",
+          "Please, enter through gate two.",
+          "Enter through gate two, please.",
+          "Enter through gate two please."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-22-mail",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "选择寄件方式",
+    "goal": "核对费用和送达日，选择合适的服务。",
+    "phrases": [
+      [
+        "standard",
+        "普通的"
+      ],
+      [
+        "express",
+        "加急的"
+      ]
+    ],
+    "example": "How much is express delivery? — 加急配送多少钱？",
+    "tip": "How much 问价钱，How long 问时长。把加急换成普通配送，再分别问价钱和时长。",
+    "practice": {
+      "listen": {
+        "source": "Standard delivery is four dollars. Express is nine.",
+        "prompt": "加急多少钱？",
+        "options": [
+          "九美元",
+          "四美元",
+          "五美元"
+        ],
+        "answer": "九美元"
+      },
+      "speak": {
+        "prompt": "询问普通配送需要多久。",
+        "model": "How long does standard delivery take?",
+        "criteria": "问的是时长，指定普通配送。"
+      },
+      "read": {
+        "source": "Standard: Friday, $5. Express: Wednesday, $8.",
+        "prompt": "哪天能收到加急件？",
+        "options": [
+          "周五",
+          "周三",
+          "周四"
+        ],
+        "answer": "周三"
+      },
+      "write": {
+        "prompt": "给邮局客服写消息，用 How much is 询问普通配送的价格。",
+        "answers": [
+          "How much is standard delivery?",
+          "How much is standard delivery, please?"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "Express takes one day. Standard takes three days.",
+        "prompt": "普通配送需几天？",
+        "options": [
+          "一天",
+          "两天",
+          "三天"
+        ],
+        "answer": "三天"
+      },
+      "speak": {
+        "prompt": "说明想用加急并询问能否明天到。",
+        "model": "I'd like express delivery. Can it arrive tomorrow?",
+        "criteria": "说明加急，确认明天能否到。"
+      },
+      "read": {
+        "source": "Express orders placed before noon arrive tomorrow. Later orders take three days.",
+        "prompt": "要明天到，何时前下单？",
+        "options": [
+          "中午",
+          "下午三点",
+          "晚上"
+        ],
+        "answer": "中午"
+      },
+      "write": {
+        "prompt": "给客服写消息，用 How long 和 take 问加急配送需要多久。",
+        "answers": [
+          "How long does express delivery take?",
+          "How long does express delivery take, please?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-23-laundry",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "自助洗衣",
+    "goal": "分辨洗衣和烘干，提醒室友剩余时间。",
+    "phrases": [
+      [
+        "washer",
+        "洗衣机"
+      ],
+      [
+        "dryer",
+        "烘干机"
+      ]
+    ],
+    "example": "The dryer is still running. — 烘干机还在运转。",
+    "tip": "still running 表示仍在运行，has stopped 表示已经停了。换成洗衣机说两种状态。",
+    "practice": {
+      "listen": {
+        "source": "The washer takes thirty minutes. The dryer takes twenty.",
+        "prompt": "烘干需几分钟？",
+        "options": [
+          "三十",
+          "二十",
+          "五十"
+        ],
+        "answer": "二十"
+      },
+      "speak": {
+        "prompt": "告诉室友洗衣机还在运行。",
+        "model": "The washer is still running.",
+        "criteria": "说对机器和当前状态。"
+      },
+      "read": {
+        "source": "Washer 3: busy. Dryer 4: free. Dryer 5: busy.",
+        "prompt": "哪台可以马上用？",
+        "options": [
+          "四号",
+          "三号",
+          "五号"
+        ],
+        "answer": "四号"
+      },
+      "write": {
+        "prompt": "告诉室友二号房的洗衣机还在运行。用 washer 和 still running。",
+        "answers": [
+          "The washer in room two is still running.",
+          "The washer in room 2 is still running."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The dryer has stopped. The washer has ten minutes left.",
+        "prompt": "哪台机器已经停了？",
+        "options": [
+          "烘干机",
+          "洗衣机",
+          "两台"
+        ],
+        "answer": "烘干机"
+      },
+      "speak": {
+        "prompt": "提醒室友还有十分钟就洗完。",
+        "model": "The washer has ten minutes left.",
+        "criteria": "说明洗衣机还剩十分钟。"
+      },
+      "read": {
+        "source": "Drying ends at six. Please collect your clothes by six fifteen.",
+        "prompt": "最晚什么时候取衣？",
+        "options": [
+          "六点",
+          "五点半",
+          "六点十五"
+        ],
+        "answer": "六点十五"
+      },
+      "write": {
+        "prompt": "给室友留言，三号烘干机已经停了。用 Dryer 和 has stopped，不缩写。",
+        "answers": [
+          "Dryer three has stopped.",
+          "Dryer 3 has stopped.",
+          "Dryer number three has stopped."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-24-repair",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "报告房间故障",
+    "goal": "指出坏掉的设备，确认维修时间。",
+    "phrases": [
+      [
+        "light",
+        "灯"
+      ],
+      [
+        "broken",
+        "坏了的"
+      ]
+    ],
+    "example": "The kitchen light doesn't work. — 厨房的灯不亮。",
+    "tip": "一个灯用 doesn't work，多个灯用 don't work。把厨房换成卧室 bedroom，再从一盏改成多盏。",
+    "practice": {
+      "listen": {
+        "source": "The bedroom light works. It's the kitchen light that needs fixing.",
+        "prompt": "哪儿的灯需要修？",
+        "options": [
+          "浴室",
+          "卧室",
+          "厨房"
+        ],
+        "answer": "厨房"
+      },
+      "speak": {
+        "prompt": "向房东说明浴室的灯不亮。",
+        "model": "The bathroom light doesn't work.",
+        "criteria": "说清浴室和灯的故障。"
+      },
+      "read": {
+        "source": "Repair list: kitchen tap on Monday, bedroom light on Tuesday.",
+        "prompt": "周二修什么？",
+        "options": [
+          "厨房水龙头",
+          "卧室灯",
+          "浴室灯"
+        ],
+        "answer": "卧室灯"
+      },
+      "write": {
+        "prompt": "用 The bedroom light 和 work 给房东写卧室灯不亮，用一般现在时否定句。",
+        "answers": [
+          "The bedroom light doesn't work.",
+          "The bedroom light does not work.",
+          "The bedroom light doesn’t work."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I can come at two to fix the lights, but not at noon.",
+        "prompt": "师傅几点能来？",
+        "options": [
+          "十二点",
+          "两点",
+          "三点"
+        ],
+        "answer": "两点"
+      },
+      "speak": {
+        "prompt": "说明厨房的几盏灯都不亮，问能否今天来。",
+        "model": "The kitchen lights don't work. Can you come today?",
+        "criteria": "说明多盏灯和今天上门的请求。"
+      },
+      "read": {
+        "source": "Flat A: two broken lights. Flat B: one broken tap. Flat C: no repairs.",
+        "prompt": "哪户需要修灯？",
+        "options": [
+          "A",
+          "B",
+          "C"
+        ],
+        "answer": "A"
+      },
+      "write": {
+        "prompt": "给房东写浴室的几盏灯不亮。用 bathroom 和 work 的一般现在时否定句。",
+        "answers": [
+          "The bathroom lights don't work.",
+          "The bathroom lights do not work.",
+          "The bathroom lights don’t work."
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-25-invite",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "婉拒与另约",
+    "goal": "听懂邀请和备选日期，拒绝后提出新安排。",
+    "phrases": [
+      [
+        "busy",
+        "忙的"
+      ],
+      [
+        "instead",
+        "改为"
+      ]
+    ],
+    "example": "How about Sunday instead? — 改到周日怎么样？",
+    "tip": "How about 后可以接日期或动词的 ing 形式。先提议周六，再提议去游泳。",
+    "practice": {
+      "listen": {
+        "source": "I'm busy on Friday. Can we meet on Saturday instead?",
+        "prompt": "提议改到哪天？",
+        "options": [
+          "周六",
+          "周五",
+          "周日"
+        ],
+        "answer": "周六"
+      },
+      "speak": {
+        "prompt": "告诉朋友周六没空，提议改到周日。",
+        "model": "I'm busy on Saturday. How about Sunday?",
+        "criteria": "先拒绝周六，再提出周日。"
+      },
+      "read": {
+        "source": "Movie night: Friday is full. Seats are available on Sunday only.",
+        "prompt": "哪天还能订座？",
+        "options": [
+          "周五",
+          "周六",
+          "周日"
+        ],
+        "answer": "周日"
+      },
+      "write": {
+        "prompt": "给朋友提议改到周一。用 How about 和 instead。",
+        "answers": [
+          "How about Monday instead?",
+          "How about Monday instead, then?"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "I don't feel like swimming. How about going for a walk?",
+        "prompt": "建议做什么？",
+        "options": [
+          "游泳",
+          "看电影",
+          "散步"
+        ],
+        "answer": "散步"
+      },
+      "speak": {
+        "prompt": "邀请朋友周五去看电影。",
+        "model": "How about seeing a movie on Friday?",
+        "criteria": "电影和周五都明确，语气是邀请。"
+      },
+      "read": {
+        "source": "Lee: Let's go skating. Kim: The rink is closed. Let's swim instead.",
+        "prompt": "Kim 提议什么？",
+        "options": [
+          "滑冰",
+          "游泳",
+          "散步"
+        ],
+        "answer": "游泳"
+      },
+      "write": {
+        "prompt": "给朋友提议改成游泳。用 How about 和 instead，活动只用一个词。",
+        "answers": [
+          "How about swimming instead?",
+          "How about swimming instead, then?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "en-26-weather",
+    "lang": "en",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "下雨时更改计划",
+    "goal": "区分原定计划和最终地点，发出变更通知。",
+    "phrases": [
+      [
+        "rain",
+        "下雨"
+      ],
+      [
+        "indoors",
+        "在室内"
+      ]
+    ],
+    "example": "Let's meet indoors. — 我们在室内见吧。",
+    "tip": "Let's 后跟动词原形，Let's not 后也用原形。把见面换成在外面吃饭，再提出相反建议。",
+    "practice": {
+      "listen": {
+        "source": "It's raining. Let's meet at the library instead of the park.",
+        "prompt": "最后在哪儿见？",
+        "options": [
+          "公园",
+          "图书馆",
+          "车站"
+        ],
+        "answer": "图书馆"
+      },
+      "speak": {
+        "prompt": "告诉同伴下雨了，建议在咖啡馆见。",
+        "model": "It's raining. Let's meet at the cafe.",
+        "criteria": "说明下雨并提出咖啡馆。"
+      },
+      "read": {
+        "source": "Picnic update: Bring your lunch to the hall. The garden is closed.",
+        "prompt": "午饭带去哪里？",
+        "options": [
+          "大厅",
+          "花园",
+          "教室"
+        ],
+        "answer": "大厅"
+      },
+      "write": {
+        "prompt": "用 Let's 提议在室内吃饭，地点用一个副词。",
+        "answers": [
+          "Let's eat indoors.",
+          "Let’s eat indoors.",
+          "Let us eat indoors."
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "The rain has stopped, but the field is wet. Let's play in the gym.",
+        "prompt": "最终去哪儿活动？",
+        "options": [
+          "操场",
+          "花园",
+          "体育馆"
+        ],
+        "answer": "体育馆"
+      },
+      "speak": {
+        "prompt": "建议不要去公园，改到室内。",
+        "model": "Let's not go to the park. Let's stay indoors.",
+        "criteria": "否定去公园，提出室内方案。"
+      },
+      "read": {
+        "source": "The outdoor class is canceled. The indoor class starts at three as usual.",
+        "prompt": "哪项还照常进行？",
+        "options": [
+          "户外课",
+          "室内课",
+          "两项都在"
+        ],
+        "answer": "室内课"
+      },
+      "write": {
+        "prompt": "用 Let's not 提议别在外面吃饭，地点用 outside。",
+        "answers": [
+          "Let's not eat outside.",
+          "Let’s not eat outside.",
+          "Let us not eat outside."
+        ]
+      }
+    }
+  },
+  {
     "license": "原创 · MIT",
     "id": "en-30-ielts-1",
     "lang": "en",
@@ -6647,6 +7539,901 @@ const LESSONS = [
           "チャイムは鳴らさないでください。",
           "チャイムをならさないでください。",
           "チャイムはならさないでください。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-17-hours",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "查询营业时间",
+    "goal": "区分营业的起点与终点，确认周末安排。",
+    "phrases": [
+      [
+        "開店",
+        "开店（かいてん）"
+      ],
+      [
+        "閉店",
+        "关店（へいてん）"
+      ]
+    ],
+    "example": "何時までですか。 — 到几点为止？",
+    "tip": "から 表示开始，まで 表示截止。把「九時から五時まで」换成上午十点到下午四点，再分别问两端时间。",
+    "practice": {
+      "listen": {
+        "source": "平日は朝九時から午後六時までです。",
+        "prompt": "工作日几点关门？",
+        "options": [
+          "下午六点",
+          "下午五点",
+          "上午九点"
+        ],
+        "answer": "下午六点"
+      },
+      "speak": {
+        "prompt": "向店员询问周日从几点开始营业。",
+        "model": "日曜日は何時からですか。",
+        "criteria": "说出周日，用 から 问开始时间。"
+      },
+      "read": {
+        "source": "土曜日は午前十時開店、午後四時閉店。日曜日は休みです。",
+        "prompt": "周六几点开门？",
+        "options": [
+          "上午十点",
+          "下午四点",
+          "全天休息"
+        ],
+        "answer": "上午十点"
+      },
+      "write": {
+        "prompt": "发消息问今天营业到几点，用「まで」和礼貌问句。",
+        "answers": [
+          "今日は何時までですか。",
+          "今日、何時までですか。",
+          "今日何時までですか。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "土曜日は十時に開店します。日曜日はお休みです。",
+        "prompt": "哪天不营业？",
+        "options": [
+          "周日",
+          "周六",
+          "周五"
+        ],
+        "answer": "周日"
+      },
+      "speak": {
+        "prompt": "问店员明天几点关门，用 閉店。",
+        "model": "明日は何時に閉店しますか。",
+        "criteria": "说出明天，询问关店时刻。"
+      },
+      "read": {
+        "source": "月曜日は午後一時から、火曜日は午前九時から営業します。",
+        "prompt": "周一从几点开始？",
+        "options": [
+          "中午十二点",
+          "下午一点",
+          "上午九点"
+        ],
+        "answer": "下午一点"
+      },
+      "write": {
+        "prompt": "发消息问明天从几点开始营业，用「から」和礼貌问句。",
+        "answers": [
+          "明日は何時からですか。",
+          "明日、何時からですか。",
+          "明日何時からですか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-18-payment",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "结账和收据",
+    "goal": "确认支付限制，向收银员说明付款方式。",
+    "phrases": [
+      [
+        "現金",
+        "现金（げんきん）"
+      ],
+      [
+        "レシート",
+        "收据"
+      ]
+    ],
+    "example": "カードでお願いします。 — 请刷卡。",
+    "tip": "「カードで」指选择刷卡，「カードは使えますか」问能否刷卡。换成现金，各说一遍。",
+    "practice": {
+      "listen": {
+        "source": "こちらのレジは現金のみです。カードは隣のレジで使えます。",
+        "prompt": "这个收银台只收什么？",
+        "options": [
+          "电子钱包",
+          "银行卡",
+          "现金"
+        ],
+        "answer": "现金"
+      },
+      "speak": {
+        "prompt": "询问能不能刷卡。",
+        "model": "カードは使えますか。",
+        "criteria": "明确银行卡，询问是否可用。"
+      },
+      "read": {
+        "source": "一番レジは現金のみ。二番レジはカードのみ。三番レジは休止中です。",
+        "prompt": "刷卡去几号收银台？",
+        "options": [
+          "二号",
+          "一号",
+          "三号"
+        ],
+        "answer": "二号"
+      },
+      "write": {
+        "prompt": "给店员写现金付款的短请求，用「でお願いします」。",
+        "answers": [
+          "現金でお願いします。",
+          "現金でおねがいします。",
+          "現金で、お願いします。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "レシートは袋の中です。おつりはこちらです。",
+        "prompt": "收据在哪里？",
+        "options": [
+          "钱包里",
+          "袋子里",
+          "柜台上"
+        ],
+        "answer": "袋子里"
+      },
+      "speak": {
+        "prompt": "说明用现金，并请给收据。",
+        "model": "現金でお願いします。レシートもください。",
+        "criteria": "选择现金，索要收据。"
+      },
+      "read": {
+        "source": "レシートが必要な方は、会計の前にお知らせください。",
+        "prompt": "何时提出收据要求？",
+        "options": [
+          "付款后",
+          "结账前",
+          "离店后"
+        ],
+        "answer": "结账前"
+      },
+      "write": {
+        "prompt": "询问信用卡能否使用，用「使えますか」。",
+        "answers": [
+          "クレジットカードは使えますか。",
+          "クレジットカードが使えますか。",
+          "クレジットカード、使えますか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-19-meal",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "调整餐点配料",
+    "goal": "区分去掉、少放与多放，写下点餐备注。",
+    "phrases": [
+      [
+        "玉ねぎ",
+        "洋葱（たまねぎ）"
+      ],
+      [
+        "抜き",
+        "去掉（ぬき）"
+      ]
+    ],
+    "example": "玉ねぎ抜きでお願いします。 — 请不要放洋葱。",
+    "tip": "抜き 完全去掉，少なめ 仍有少量，多め 要多放。把洋葱换成酱汁 ソース，写三种要求。",
+    "practice": {
+      "listen": {
+        "source": "一つは玉ねぎ抜きで、もう一つはチーズ多めでお願いします。",
+        "prompt": "第一份要求是什么？",
+        "options": [
+          "不放洋葱",
+          "多放奶酪",
+          "少放洋葱"
+        ],
+        "answer": "不放洋葱"
+      },
+      "speak": {
+        "prompt": "向店员要求少放酱汁。",
+        "model": "ソースは少なめでお願いします。",
+        "criteria": "说清酱汁，要求少放而非去掉。"
+      },
+      "read": {
+        "source": "一番はチーズ抜き、二番は玉ねぎ少なめ、三番は玉ねぎ抜き。",
+        "prompt": "哪份完全不要洋葱？",
+        "options": [
+          "二号",
+          "一号",
+          "三号"
+        ],
+        "answer": "三号"
+      },
+      "write": {
+        "prompt": "请店家不放奶酪，用「抜き」和礼貌请求 お願いします。",
+        "answers": [
+          "チーズ抜きでお願いします。",
+          "チーズは抜きでお願いします。",
+          "チーズ抜きでおねがいします。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "玉ねぎはそのままで、ソースだけ少なめにしてください。",
+        "prompt": "只减少哪一种？",
+        "options": [
+          "奶酪",
+          "酱汁",
+          "洋葱"
+        ],
+        "answer": "酱汁"
+      },
+      "speak": {
+        "prompt": "告诉店员洋葱多放一点。",
+        "model": "玉ねぎは多めでお願いします。",
+        "criteria": "指明洋葱，提出加量。"
+      },
+      "read": {
+        "source": "父は野菜多め、母はご飯少なめ。私は普通でお願いします。",
+        "prompt": "谁要多放蔬菜？",
+        "options": [
+          "我",
+          "爸爸",
+          "妈妈"
+        ],
+        "answer": "爸爸"
+      },
+      "write": {
+        "prompt": "请店家多放奶酪，用「多め」和礼貌请求 お願いします。",
+        "answers": [
+          "チーズ多めでお願いします。",
+          "チーズは多めでお願いします。",
+          "チーズ多めでおねがいします。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-20-borrow",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "借用与归还",
+    "goal": "区分借入与借出，约定归还时间。",
+    "phrases": [
+      [
+        "借りる",
+        "借入（かりる）"
+      ],
+      [
+        "貸す",
+        "借出（かす）"
+      ]
+    ],
+    "example": "ペンを借りてもいいですか。 — 我可以借支笔吗？",
+    "tip": "自己借入说 借りてもいいですか，请别人借出说 貸してください。换成伞（傘），分别问一次。",
+    "practice": {
+      "listen": {
+        "source": "傘を貸してください。明日の朝、返します。",
+        "prompt": "什么时候还伞？",
+        "options": [
+          "今天晚上",
+          "明天早上",
+          "明天下午"
+        ],
+        "answer": "明天早上"
+      },
+      "speak": {
+        "prompt": "向同学借一本书，约定周一归还。",
+        "model": "本を貸してください。月曜日に返します。",
+        "criteria": "借书，约定周一还。"
+      },
+      "read": {
+        "source": "田中さんに本を借りました。山田さんにはペンを借りました。",
+        "prompt": "书是向谁借的？",
+        "options": [
+          "山田",
+          "田中",
+          "林"
+        ],
+        "answer": "田中"
+      },
+      "write": {
+        "prompt": "用「借りてもいいですか」问同伴能否借伞，物品后加助词。",
+        "answers": [
+          "傘を借りてもいいですか。",
+          "傘を借りても良いですか。",
+          "かさを借りてもいいですか。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "ペンは貸せますが、ノートは今使っています。",
+        "prompt": "说话人能借出什么？",
+        "options": [
+          "笔",
+          "伞",
+          "笔记本"
+        ],
+        "answer": "笔"
+      },
+      "speak": {
+        "prompt": "请同学借给你一把伞，用 貸す 的请求形式。",
+        "model": "傘を貸してください。",
+        "criteria": "对象是伞，请对方借出。"
+      },
+      "read": {
+        "source": "本は金曜日までに、傘は水曜日までに返してください。",
+        "prompt": "伞最晚哪天归还？",
+        "options": [
+          "周五",
+          "周日",
+          "周三"
+        ],
+        "answer": "周三"
+      },
+      "write": {
+        "prompt": "用「貸してください」请同学把笔记本借给你，物品后加助词。",
+        "answers": [
+          "ノートを貸してください。",
+          "ノートを貸して下さい。",
+          "ノートを貸してくださいね。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-21-tickets",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "取票与入场",
+    "goal": "听辨窗口编号和入口，向同伴转达指令。",
+    "phrases": [
+      [
+        "窓口",
+        "窗口（まどぐち）"
+      ],
+      [
+        "入場",
+        "入场（にゅうじょう）"
+      ]
+    ],
+    "example": "窓口でチケットを受け取ります。 — 在窗口取票。",
+    "tip": "动作发生地用 で，通过的入口可以用 から。试着把在窗口取票改成从东门进入。",
+    "practice": {
+      "listen": {
+        "source": "チケットは二番の窓口で受け取ってください。入口は四番です。",
+        "prompt": "几号窗口取票？",
+        "options": [
+          "一号",
+          "二号",
+          "四号"
+        ],
+        "answer": "二号"
+      },
+      "speak": {
+        "prompt": "向窗口说明想取两张票。",
+        "model": "チケットを二枚受け取りたいです。",
+        "criteria": "取票，数量两张。"
+      },
+      "read": {
+        "source": "予約済みの方は五番窓口へ。当日券は三番窓口で販売します。",
+        "prompt": "已预约应去几号窗口？",
+        "options": [
+          "一号",
+          "五号",
+          "三号"
+        ],
+        "answer": "五号"
+      },
+      "write": {
+        "prompt": "请同伴在窗口取票，用「受け取ってください」，票用片假名。",
+        "answers": [
+          "窓口でチケットを受け取ってください。",
+          "チケットを窓口で受け取ってください。",
+          "窓口でチケットを受け取って下さい。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "西口は閉まっています。東口から入ってください。",
+        "prompt": "从哪里进？",
+        "options": [
+          "西口",
+          "东口",
+          "南口"
+        ],
+        "answer": "东口"
+      },
+      "speak": {
+        "prompt": "告诉同伴西口关闭，请从东口进。",
+        "model": "西口は使えません。東口から入ってください。",
+        "criteria": "指出原入口不可用，给出新入口。"
+      },
+      "read": {
+        "source": "一般のお客様は南口から、スタッフは北口からお入りください。",
+        "prompt": "普通观众从哪儿进？",
+        "options": [
+          "北口",
+          "西口",
+          "南口"
+        ],
+        "answer": "南口"
+      },
+      "write": {
+        "prompt": "请同伴从北口进入，使用「から」和礼貌请求句。",
+        "answers": [
+          "北口から入ってください。",
+          "北口から入って下さい。",
+          "北口から入ってくださいね。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-22-mail",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "在邮局寄信",
+    "goal": "确认邮资和送达日期，选择普通或加急。",
+    "phrases": [
+      [
+        "速達",
+        "快递、加急（そくたつ）"
+      ],
+      [
+        "普通郵便",
+        "普通邮件（ふつうゆうびん）"
+      ]
+    ],
+    "example": "速達だといくらですか。 — 寄加急的话多少钱？",
+    "tip": "いくら 问金额，いつ 问时间。用「普通郵便だと」开头分别提问。",
+    "practice": {
+      "listen": {
+        "source": "この手紙は普通郵便で百十円、速達で四百十円です。",
+        "prompt": "这封信寄加急共多少钱？",
+        "options": [
+          "110日元",
+          "300日元",
+          "410日元"
+        ],
+        "answer": "410日元"
+      },
+      "speak": {
+        "prompt": "问柜员普通邮件什么时候到。",
+        "model": "普通郵便だといつ届きますか。",
+        "criteria": "询问普通邮件的送达时间。"
+      },
+      "read": {
+        "source": "お届け予定：普通郵便は金曜日、速達は水曜日です。",
+        "prompt": "加急预计哪天到？",
+        "options": [
+          "周四",
+          "周三",
+          "周五"
+        ],
+        "answer": "周三"
+      },
+      "write": {
+        "prompt": "给客服留言，问寄普通邮件多少钱。用「だと」和礼貌问句。",
+        "answers": [
+          "普通郵便だといくらですか。",
+          "普通郵便だと、いくらですか。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "速達なら明日、普通郵便なら月曜日に届きます。",
+        "prompt": "普通邮件什么时候到？",
+        "options": [
+          "周一",
+          "今天",
+          "明天"
+        ],
+        "answer": "周一"
+      },
+      "speak": {
+        "prompt": "告诉柜员要寄加急，确认明天能否到。",
+        "model": "速達でお願いします。明日届きますか。",
+        "criteria": "选择加急，问明天能否送达。"
+      },
+      "read": {
+        "source": "午前中に出すと翌日に届きます。午後に出すと二日後です。",
+        "prompt": "要次日到，何时寄出？",
+        "options": [
+          "上午",
+          "下午",
+          "晚上"
+        ],
+        "answer": "上午"
+      },
+      "write": {
+        "prompt": "给客服留言，问加急什么时候到。用「だと」和动词 届く 的礼貌问句。",
+        "answers": [
+          "速達だといつ届きますか。",
+          "速達だと、いつ届きますか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-23-laundry",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "自助洗衣",
+    "goal": "读懂机器状态，告诉室友还要等多久。",
+    "phrases": [
+      [
+        "洗濯機",
+        "洗衣机（せんたくき）"
+      ],
+      [
+        "乾燥機",
+        "烘干机（かんそうき）"
+      ]
+    ],
+    "example": "乾燥機はまだ動いています。 — 烘干机还在运转。",
+    "tip": "まだ動いています 表示仍在运行，もう止まりました 表示已经停了。把烘干机换成洗衣机再说一遍。",
+    "practice": {
+      "listen": {
+        "source": "洗濯は三十分、乾燥は二十分かかります。",
+        "prompt": "烘干需要几分钟？",
+        "options": [
+          "三十",
+          "五十",
+          "二十"
+        ],
+        "answer": "二十"
+      },
+      "speak": {
+        "prompt": "说明洗衣机还在运行。",
+        "model": "洗濯機はまだ動いています。",
+        "criteria": "洗衣机和仍在运行两个信息准确。"
+      },
+      "read": {
+        "source": "三番の洗濯機は使用中。四番の乾燥機は空いています。五番は故障中。",
+        "prompt": "哪台能马上用？",
+        "options": [
+          "五号",
+          "四号",
+          "三号"
+        ],
+        "answer": "四号"
+      },
+      "write": {
+        "prompt": "给室友写二楼的洗衣机还在运转。用「まだ」和「動いています」，楼层用汉字。",
+        "answers": [
+          "二階の洗濯機はまだ動いています。",
+          "二階の洗濯機がまだ動いています。",
+          "まだ二階の洗濯機が動いています。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "乾燥機は止まりました。洗濯はあと十分です。",
+        "prompt": "哪台已经停了？",
+        "options": [
+          "烘干机",
+          "洗衣机",
+          "两台"
+        ],
+        "answer": "烘干机"
+      },
+      "speak": {
+        "prompt": "告诉室友还有十分钟洗完。",
+        "model": "洗濯はあと十分で終わります。",
+        "criteria": "说清洗衣，还剩十分钟。"
+      },
+      "read": {
+        "source": "乾燥は六時に終わります。六時十五分までに取りに来てください。",
+        "prompt": "最晚何时取衣？",
+        "options": [
+          "六点",
+          "五点半",
+          "六点十五"
+        ],
+        "answer": "六点十五"
+      },
+      "write": {
+        "prompt": "给室友写烘干机已经停了。用「もう」和 止まる 的礼貌过去式。",
+        "answers": [
+          "乾燥機はもう止まりました。",
+          "乾燥機がもう止まりました。",
+          "もう乾燥機は止まりました。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-24-repair",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "报告房间故障",
+    "goal": "向房东说明设备问题，确认上门时间。",
+    "phrases": [
+      [
+        "電気",
+        "灯、电（でんき）"
+      ],
+      [
+        "修理",
+        "维修（しゅうり）"
+      ]
+    ],
+    "example": "台所の電気がつきません。 — 厨房的灯不亮。",
+    "tip": "灯亮用 つきます，不亮用 つきません。修好后用 つきました 报告变化。把台所换成玄関再说。",
+    "practice": {
+      "listen": {
+        "source": "台所の電気はつきますが、玄関の電気がつきません。",
+        "prompt": "哪里灯不亮？",
+        "options": [
+          "卧室",
+          "厨房",
+          "玄关"
+        ],
+        "answer": "玄关"
+      },
+      "speak": {
+        "prompt": "向房东说明浴室的灯不亮。",
+        "model": "お風呂場の電気がつきません。",
+        "criteria": "指出浴室和灯不亮。"
+      },
+      "read": {
+        "source": "月曜日は台所の水道、火曜日は寝室の電気を修理します。",
+        "prompt": "周二修什么？",
+        "options": [
+          "浴室灯",
+          "厨房水管",
+          "卧室灯"
+        ],
+        "answer": "卧室灯"
+      },
+      "write": {
+        "prompt": "写给房东，卧室的灯不亮。用「寝室の電気」和「つきません」。",
+        "answers": [
+          "寝室の電気がつきません。",
+          "寝室の電気はつきません。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "お昼は無理ですが、午後二時に修理に伺います。",
+        "prompt": "师傅几点来？",
+        "options": [
+          "下午三点",
+          "中午十二点",
+          "下午两点"
+        ],
+        "answer": "下午两点"
+      },
+      "speak": {
+        "prompt": "玄关的灯不亮，问能否今天来修。",
+        "model": "玄関の電気がつきません。今日来られますか。",
+        "criteria": "故障位置准确，询问今天能否来。"
+      },
+      "read": {
+        "source": "一号室は修理済み。二号室は明日修理します。三号室は見積もり中です。",
+        "prompt": "哪间已修好？",
+        "options": [
+          "一号",
+          "三号",
+          "二号"
+        ],
+        "answer": "一号"
+      },
+      "write": {
+        "prompt": "给房东报喜，玄关的灯亮了。用「玄関の電気」和「つきました」。",
+        "answers": [
+          "玄関の電気がつきました。",
+          "玄関の電気はつきました。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-25-invite",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "婉拒与另约",
+    "goal": "听出委婉拒绝，向朋友提出替代安排。",
+    "phrases": [
+      [
+        "予定",
+        "安排（よてい）"
+      ],
+      [
+        "一緒に",
+        "一起（いっしょに）"
+      ]
+    ],
+    "example": "日曜日はどうですか。 — 周日怎么样？",
+    "tip": "日期加 はどうですか 提议时间，动词用 ませんか 邀请一起行动。先提议周六，再邀请看电影。",
+    "practice": {
+      "listen": {
+        "source": "金曜日はちょっと難しいです。土曜日はどうですか。",
+        "prompt": "改约哪天？",
+        "options": [
+          "周五",
+          "周日",
+          "周六"
+        ],
+        "answer": "周六"
+      },
+      "speak": {
+        "prompt": "说明周六有安排，提议改到周日。",
+        "model": "土曜日は予定があります。日曜日はどうですか。",
+        "criteria": "婉拒周六，提出周日。"
+      },
+      "read": {
+        "source": "映画の予約状況：金曜日は満席。日曜日のみ空席あり。",
+        "prompt": "哪天还有空位？",
+        "options": [
+          "周日",
+          "周五",
+          "周六"
+        ],
+        "answer": "周日"
+      },
+      "write": {
+        "prompt": "给朋友提议周一怎么样，用「どうですか」。",
+        "answers": [
+          "月曜日はどうですか。",
+          "月曜日、どうですか。",
+          "月曜日は、どうですか。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "泳ぐのはちょっと。散歩しませんか。",
+        "prompt": "建议做什么？",
+        "options": [
+          "游泳",
+          "散步",
+          "看电影"
+        ],
+        "answer": "散步"
+      },
+      "speak": {
+        "prompt": "邀请朋友周五一起看电影。",
+        "model": "金曜日に一緒に映画を見ませんか。",
+        "criteria": "周五、电影和邀请语气都明确。"
+      },
+      "read": {
+        "source": "林：スケートに行きませんか。森：今日は休みですよ。泳ぎに行きませんか。",
+        "prompt": "森建议做什么？",
+        "options": [
+          "散步",
+          "滑冰",
+          "游泳"
+        ],
+        "answer": "游泳"
+      },
+      "write": {
+        "prompt": "邀请朋友一起散步，写出“一起”，用「しませんか」结尾。",
+        "answers": [
+          "一緒に散歩しませんか。",
+          "いっしょに散歩しませんか。",
+          "一緒に、散歩しませんか。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ja-26-weather",
+    "lang": "ja",
+    "level": "入门",
+    "license": "原创 · MIT",
+    "title": "下雨时更改计划",
+    "goal": "分清原计划和新地点，提议室内活动。",
+    "phrases": [
+      [
+        "雨",
+        "雨（あめ）"
+      ],
+      [
+        "室内",
+        "室内（しつない）"
+      ]
+    ],
+    "example": "室内で食べましょう。 — 在室内吃吧。",
+    "tip": "活动地点用 で，移动目的地用 に。先说在教室吃，再说去教室，比较助词。",
+    "practice": {
+      "listen": {
+        "source": "雨なので、公園ではなく図書館で会いましょう。",
+        "prompt": "改到哪里见面？",
+        "options": [
+          "图书馆",
+          "公园",
+          "车站"
+        ],
+        "answer": "图书馆"
+      },
+      "speak": {
+        "prompt": "告诉朋友因为下雨，改在咖啡馆见。",
+        "model": "雨なので、カフェで会いましょう。",
+        "criteria": "说出下雨和新的见面地点。"
+      },
+      "read": {
+        "source": "庭は使えません。お弁当はホールで食べてください。",
+        "prompt": "在哪里吃便当？",
+        "options": [
+          "花园",
+          "大厅",
+          "教室"
+        ],
+        "answer": "大厅"
+      },
+      "write": {
+        "prompt": "给朋友写在教室吃吧。用「教室」和「食べましょう」，注意地点助词。",
+        "answers": [
+          "教室で食べましょう。",
+          "教室で、食べましょう。",
+          "教室でお昼を食べましょう。"
+        ]
+      }
+    },
+    "retest": {
+      "listen": {
+        "source": "雨はやみましたが、運動場はぬれています。体育館に行きましょう。",
+        "prompt": "最后建议去哪里？",
+        "options": [
+          "花园",
+          "体育馆",
+          "操场"
+        ],
+        "answer": "体育馆"
+      },
+      "speak": {
+        "prompt": "提议不去公园，改去体育馆。",
+        "model": "公園ではなく、体育館に行きましょう。",
+        "criteria": "排除公园，改去体育馆。"
+      },
+      "read": {
+        "source": "屋外のレッスンは中止です。室内のレッスンは予定通り三時に始まります。",
+        "prompt": "哪项照常进行？",
+        "options": [
+          "两项都在",
+          "户外课",
+          "室内课"
+        ],
+        "answer": "室内课"
+      },
+      "write": {
+        "prompt": "给朋友发消息，提议去教室。用「教室」和「行きましょう」，用 に 或 へ。",
+        "answers": [
+          "教室に行きましょう。",
+          "教室へ行きましょう。"
         ]
       }
     }

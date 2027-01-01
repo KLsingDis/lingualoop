@@ -1,0 +1,92 @@
+{
+  "id": "en-21-tickets",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "取票与入场",
+  "goal": "听清取票位置和入场要求，转告同伴。",
+  "phrases": [
+    [
+      "ticket",
+      "票"
+    ],
+    [
+      "gate",
+      "入口、闸口"
+    ]
+  ],
+  "example": "Where can I pick up my tickets? — 我在哪里取票？",
+  "tip": "at 指定地点，through 表示从某处通过。试着说在二号窗口取票，再从三号门进。",
+  "practice": {
+    "listen": {
+      "source": "Pick up your tickets at window two, then use gate four.",
+      "prompt": "几号窗口取票？",
+      "options": [
+        "四号",
+        "一号",
+        "二号"
+      ],
+      "answer": "二号"
+    },
+    "speak": {
+      "prompt": "向工作人员说明要取两张票。",
+      "model": "I'd like to pick up two tickets.",
+      "criteria": "说清取票和张数。"
+    },
+    "read": {
+      "source": "Online orders: window 5. New sales: window 3. Entrance: gate 1.",
+      "prompt": "网上订的票到几号窗口取？",
+      "options": [
+        "五号",
+        "三号",
+        "一号"
+      ],
+      "answer": "五号"
+    },
+    "write": {
+      "prompt": "给朋友发指令，请在三号窗口取票。用 Please、pick up the tickets，数字写英文。",
+      "answers": [
+        "Please pick up the tickets at window three.",
+        "Please, pick up the tickets at window three.",
+        "Pick up the tickets at window three, please.",
+        "Pick up the tickets at window three please."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Gate one is closed. Please enter through gate five.",
+      "prompt": "从几号门进？",
+      "options": [
+        "一号",
+        "五号",
+        "三号"
+      ],
+      "answer": "五号"
+    },
+    "speak": {
+      "prompt": "向朋友说明一号门关闭，改走五号门。",
+      "model": "Gate one is closed. Use gate five.",
+      "criteria": "原入口关闭，给出新入口。"
+    },
+    "read": {
+      "source": "Blue tickets: gate 2. Red tickets: gate 6. Staff: gate 4.",
+      "prompt": "红票走几号门？",
+      "options": [
+        "二号",
+        "四号",
+        "六号"
+      ],
+      "answer": "六号"
+    },
+    "write": {
+      "prompt": "给同伴发指令，请从二号门进入。用 Please、enter through，数字写英文。",
+      "answers": [
+        "Please enter through gate two.",
+        "Please, enter through gate two.",
+        "Enter through gate two, please.",
+        "Enter through gate two please."
+      ]
+    }
+  }
+}

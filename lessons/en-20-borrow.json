@@ -1,0 +1,89 @@
+{
+  "id": "en-20-borrow",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "借用与归还",
+  "goal": "分清谁把物品借给谁，约定归还时间。",
+  "phrases": [
+    [
+      "borrow",
+      "借入"
+    ],
+    [
+      "lend",
+      "借出"
+    ]
+  ],
+  "example": "Can I borrow your pen? — 我能借用你的笔吗？",
+  "tip": "借入用 I borrow，借出用 you lend me。把 pen 换成 charger，用两种视角提问。",
+  "practice": {
+    "listen": {
+      "source": "Sam, can I borrow your charger? I'll bring it back at noon.",
+      "prompt": "对方什么时候归还？",
+      "options": [
+        "早上",
+        "中午",
+        "晚上"
+      ],
+      "answer": "中午"
+    },
+    "speak": {
+      "prompt": "向同学借一把伞，并承诺明天还。",
+      "model": "Can I borrow your umbrella? I'll return it tomorrow.",
+      "criteria": "借伞并承诺明天归还。"
+    },
+    "read": {
+      "source": "Mia lent her book to Leo. Sam lent Leo a pen.",
+      "prompt": "书是谁借出的？",
+      "options": [
+        "Leo",
+        "Sam",
+        "Mia"
+      ],
+      "answer": "Mia"
+    },
+    "write": {
+      "prompt": "问同伴能否借用他的手机。用 Can I 和 borrow，手机用 phone。",
+      "answers": [
+        "Can I borrow your phone?",
+        "Can I borrow your phone, please?",
+        "Can I please borrow your phone?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I can lend you a pen, but I need my ruler today.",
+      "prompt": "说话人愿意借出什么？",
+      "options": [
+        "笔",
+        "尺子",
+        "书"
+      ],
+      "answer": "笔"
+    },
+    "speak": {
+      "prompt": "问同伴能否把他的书借给你，用 lend。",
+      "model": "Could you lend me your book?",
+      "criteria": "明确对方借出，自己借入，物品是书。"
+    },
+    "read": {
+      "source": "Please return the pen on Friday and the book on Monday.",
+      "prompt": "哪天还书？",
+      "options": [
+        "周五",
+        "周一",
+        "周二"
+      ],
+      "answer": "周一"
+    },
+    "write": {
+      "prompt": "问同伴能否把他的伞借给你。用 Can you 和 lend。",
+      "answers": [
+        "Can you lend me your umbrella?",
+        "Can you please lend me your umbrella?"
+      ]
+    }
+  }
+}

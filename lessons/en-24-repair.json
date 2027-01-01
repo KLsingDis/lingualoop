@@ -1,0 +1,90 @@
+{
+  "id": "en-24-repair",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "报告房间故障",
+  "goal": "指出坏掉的设备，确认维修时间。",
+  "phrases": [
+    [
+      "light",
+      "灯"
+    ],
+    [
+      "broken",
+      "坏了的"
+    ]
+  ],
+  "example": "The kitchen light doesn't work. — 厨房的灯不亮。",
+  "tip": "一个灯用 doesn't work，多个灯用 don't work。把厨房换成卧室 bedroom，再从一盏改成多盏。",
+  "practice": {
+    "listen": {
+      "source": "The bedroom light works. It's the kitchen light that needs fixing.",
+      "prompt": "哪儿的灯需要修？",
+      "options": [
+        "浴室",
+        "卧室",
+        "厨房"
+      ],
+      "answer": "厨房"
+    },
+    "speak": {
+      "prompt": "向房东说明浴室的灯不亮。",
+      "model": "The bathroom light doesn't work.",
+      "criteria": "说清浴室和灯的故障。"
+    },
+    "read": {
+      "source": "Repair list: kitchen tap on Monday, bedroom light on Tuesday.",
+      "prompt": "周二修什么？",
+      "options": [
+        "厨房水龙头",
+        "卧室灯",
+        "浴室灯"
+      ],
+      "answer": "卧室灯"
+    },
+    "write": {
+      "prompt": "用 The bedroom light 和 work 给房东写卧室灯不亮，用一般现在时否定句。",
+      "answers": [
+        "The bedroom light doesn't work.",
+        "The bedroom light does not work.",
+        "The bedroom light doesn’t work."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "I can come at two to fix the lights, but not at noon.",
+      "prompt": "师傅几点能来？",
+      "options": [
+        "十二点",
+        "两点",
+        "三点"
+      ],
+      "answer": "两点"
+    },
+    "speak": {
+      "prompt": "说明厨房的几盏灯都不亮，问能否今天来。",
+      "model": "The kitchen lights don't work. Can you come today?",
+      "criteria": "说明多盏灯和今天上门的请求。"
+    },
+    "read": {
+      "source": "Flat A: two broken lights. Flat B: one broken tap. Flat C: no repairs.",
+      "prompt": "哪户需要修灯？",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": "A"
+    },
+    "write": {
+      "prompt": "给房东写浴室的几盏灯不亮。用 bathroom 和 work 的一般现在时否定句。",
+      "answers": [
+        "The bathroom lights don't work.",
+        "The bathroom lights do not work.",
+        "The bathroom lights don’t work."
+      ]
+    }
+  }
+}

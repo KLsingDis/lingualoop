@@ -1,0 +1,90 @@
+{
+  "id": "en-18-payment",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "结账和收据",
+  "goal": "确认可用的支付方式，说明选择并索要收据。",
+  "phrases": [
+    [
+      "cash",
+      "现金"
+    ],
+    [
+      "receipt",
+      "收据"
+    ]
+  ],
+  "example": "Can I pay by card? — 可以刷卡吗？",
+  "tip": "刷卡说 by card，付现金说 in cash。用 Can I 询问，再用 I'll 表达决定。",
+  "practice": {
+    "listen": {
+      "source": "We take cards and cash, but not checks.",
+      "prompt": "哪种方式不能用？",
+      "options": [
+        "现金",
+        "银行卡",
+        "支票"
+      ],
+      "answer": "支票"
+    },
+    "speak": {
+      "prompt": "问收银员能否付现金。",
+      "model": "Can I pay in cash?",
+      "criteria": "提出疑问，明确现金。"
+    },
+    "read": {
+      "source": "Self checkout: cards only. For cash, go to desk two.",
+      "prompt": "现金结账去哪儿？",
+      "options": [
+        "二号柜台",
+        "自助机",
+        "一号柜台"
+      ],
+      "answer": "二号柜台"
+    },
+    "write": {
+      "prompt": "问店员这里能否付现金。用 Can I 开头，写出“这里”。",
+      "answers": [
+        "Can I pay in cash here?",
+        "Can I pay cash here?",
+        "Can I pay in cash here, please?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The card reader is down. Please pay in cash today.",
+      "prompt": "今天应怎么付？",
+      "options": [
+        "现金",
+        "刷卡",
+        "支票"
+      ],
+      "answer": "现金"
+    },
+    "speak": {
+      "prompt": "告诉收银员你付现金，并要一张收据。",
+      "model": "I'll pay in cash. Can I have a receipt?",
+      "criteria": "说出支付方式和收据请求。"
+    },
+    "read": {
+      "source": "Choose a receipt: email or paper. Paper receipts print at desk three.",
+      "prompt": "在哪里打印纸质收据？",
+      "options": [
+        "一号柜台",
+        "二号柜台",
+        "三号柜台"
+      ],
+      "answer": "三号柜台"
+    },
+    "write": {
+      "prompt": "告诉店员你决定刷卡付款。用 I will 或缩写，支付方式用 by。",
+      "answers": [
+        "I will pay by card.",
+        "I'll pay by card.",
+        "I’ll pay by card."
+      ]
+    }
+  }
+}

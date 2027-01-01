@@ -1,0 +1,90 @@
+{
+  "id": "en-26-weather",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "下雨时更改计划",
+  "goal": "区分原定计划和最终地点，发出变更通知。",
+  "phrases": [
+    [
+      "rain",
+      "下雨"
+    ],
+    [
+      "indoors",
+      "在室内"
+    ]
+  ],
+  "example": "Let's meet indoors. — 我们在室内见吧。",
+  "tip": "Let's 后跟动词原形，Let's not 后也用原形。把见面换成在外面吃饭，再提出相反建议。",
+  "practice": {
+    "listen": {
+      "source": "It's raining. Let's meet at the library instead of the park.",
+      "prompt": "最后在哪儿见？",
+      "options": [
+        "公园",
+        "图书馆",
+        "车站"
+      ],
+      "answer": "图书馆"
+    },
+    "speak": {
+      "prompt": "告诉同伴下雨了，建议在咖啡馆见。",
+      "model": "It's raining. Let's meet at the cafe.",
+      "criteria": "说明下雨并提出咖啡馆。"
+    },
+    "read": {
+      "source": "Picnic update: Bring your lunch to the hall. The garden is closed.",
+      "prompt": "午饭带去哪里？",
+      "options": [
+        "大厅",
+        "花园",
+        "教室"
+      ],
+      "answer": "大厅"
+    },
+    "write": {
+      "prompt": "用 Let's 提议在室内吃饭，地点用一个副词。",
+      "answers": [
+        "Let's eat indoors.",
+        "Let’s eat indoors.",
+        "Let us eat indoors."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "The rain has stopped, but the field is wet. Let's play in the gym.",
+      "prompt": "最终去哪儿活动？",
+      "options": [
+        "操场",
+        "花园",
+        "体育馆"
+      ],
+      "answer": "体育馆"
+    },
+    "speak": {
+      "prompt": "建议不要去公园，改到室内。",
+      "model": "Let's not go to the park. Let's stay indoors.",
+      "criteria": "否定去公园，提出室内方案。"
+    },
+    "read": {
+      "source": "The outdoor class is canceled. The indoor class starts at three as usual.",
+      "prompt": "哪项还照常进行？",
+      "options": [
+        "户外课",
+        "室内课",
+        "两项都在"
+      ],
+      "answer": "室内课"
+    },
+    "write": {
+      "prompt": "用 Let's not 提议别在外面吃饭，地点用 outside。",
+      "answers": [
+        "Let's not eat outside.",
+        "Let’s not eat outside.",
+        "Let us not eat outside."
+      ]
+    }
+  }
+}

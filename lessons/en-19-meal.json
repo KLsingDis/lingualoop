@@ -1,0 +1,88 @@
+{
+  "id": "en-19-meal",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "调整餐点配料",
+  "goal": "区分去掉和加量，替同伴改餐。",
+  "phrases": [
+    [
+      "onions",
+      "洋葱"
+    ],
+    [
+      "without",
+      "不加"
+    ]
+  ],
+  "example": "I'd like a burger without onions. — 我想要一个不加洋葱的汉堡。",
+  "tip": "without 表示不要，extra 表示多加。把洋葱换成奶酪 cheese，再分别提出两种相反要求。",
+  "practice": {
+    "listen": {
+      "source": "One sandwich without cheese and one with extra onions.",
+      "prompt": "第一份三明治不要什么？",
+      "options": [
+        "奶酪",
+        "洋葱",
+        "番茄"
+      ],
+      "answer": "奶酪"
+    },
+    "speak": {
+      "prompt": "向店员要一个多加奶酪的汉堡。",
+      "model": "I'd like a burger with extra cheese.",
+      "criteria": "说清汉堡、奶酪和加量。"
+    },
+    "read": {
+      "source": "Order A: no onions. Order B: extra cheese. Order C: no cheese.",
+      "prompt": "谁不要奶酪？",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": "C"
+    },
+    "write": {
+      "prompt": "给店家写不要洋葱的简短备注。用 No 开头，礼貌收尾。",
+      "answers": [
+        "No onions, please.",
+        "No onions please."
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Keep the cheese, but leave out the onions and tomatoes.",
+      "prompt": "哪样保留？",
+      "options": [
+        "洋葱",
+        "奶酪",
+        "番茄"
+      ],
+      "answer": "奶酪"
+    },
+    "speak": {
+      "prompt": "点一份不加番茄的三明治。",
+      "model": "Can I get a sandwich without tomatoes?",
+      "criteria": "点明三明治和去掉番茄。"
+    },
+    "read": {
+      "source": "Sam wants extra onions. Lee wants extra tomatoes. Both want cheese.",
+      "prompt": "谁要多加洋葱？",
+      "options": [
+        "Sam",
+        "Lee",
+        "两人"
+      ],
+      "answer": "Sam"
+    },
+    "write": {
+      "prompt": "写多加洋葱的简短备注。用 Extra 开头，礼貌收尾。",
+      "answers": [
+        "Extra onions, please.",
+        "Extra onions please."
+      ]
+    }
+  }
+}

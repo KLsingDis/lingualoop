@@ -1,0 +1,88 @@
+{
+  "id": "en-22-mail",
+  "lang": "en",
+  "level": "入门",
+  "license": "原创 · MIT",
+  "title": "选择寄件方式",
+  "goal": "核对费用和送达日，选择合适的服务。",
+  "phrases": [
+    [
+      "standard",
+      "普通的"
+    ],
+    [
+      "express",
+      "加急的"
+    ]
+  ],
+  "example": "How much is express delivery? — 加急配送多少钱？",
+  "tip": "How much 问价钱，How long 问时长。把加急换成普通配送，再分别问价钱和时长。",
+  "practice": {
+    "listen": {
+      "source": "Standard delivery is four dollars. Express is nine.",
+      "prompt": "加急多少钱？",
+      "options": [
+        "九美元",
+        "四美元",
+        "五美元"
+      ],
+      "answer": "九美元"
+    },
+    "speak": {
+      "prompt": "询问普通配送需要多久。",
+      "model": "How long does standard delivery take?",
+      "criteria": "问的是时长，指定普通配送。"
+    },
+    "read": {
+      "source": "Standard: Friday, $5. Express: Wednesday, $8.",
+      "prompt": "哪天能收到加急件？",
+      "options": [
+        "周五",
+        "周三",
+        "周四"
+      ],
+      "answer": "周三"
+    },
+    "write": {
+      "prompt": "给邮局客服写消息，用 How much is 询问普通配送的价格。",
+      "answers": [
+        "How much is standard delivery?",
+        "How much is standard delivery, please?"
+      ]
+    }
+  },
+  "retest": {
+    "listen": {
+      "source": "Express takes one day. Standard takes three days.",
+      "prompt": "普通配送需几天？",
+      "options": [
+        "一天",
+        "两天",
+        "三天"
+      ],
+      "answer": "三天"
+    },
+    "speak": {
+      "prompt": "说明想用加急并询问能否明天到。",
+      "model": "I'd like express delivery. Can it arrive tomorrow?",
+      "criteria": "说明加急，确认明天能否到。"
+    },
+    "read": {
+      "source": "Express orders placed before noon arrive tomorrow. Later orders take three days.",
+      "prompt": "要明天到，何时前下单？",
+      "options": [
+        "中午",
+        "下午三点",
+        "晚上"
+      ],
+      "answer": "中午"
+    },
+    "write": {
+      "prompt": "给客服写消息，用 How long 和 take 问加急配送需要多久。",
+      "answers": [
+        "How long does express delivery take?",
+        "How long does express delivery take, please?"
+      ]
+    }
+  }
+}
